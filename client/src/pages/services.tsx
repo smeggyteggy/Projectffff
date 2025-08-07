@@ -56,7 +56,7 @@ export default function Services() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="absolute inset-0 hero-glass-bg"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -105,12 +105,12 @@ export default function Services() {
                     </div>
                   </div>
                 </div>
-                
+
                 <CardHeader>
                   <CardTitle className="text-2xl text-clentra-navy">{service.title}</CardTitle>
                   <CardDescription className="text-lg">{service.description}</CardDescription>
                 </CardHeader>
-                
+
                 <CardContent>
                   <div className="mb-6">
                     <h4 className="font-semibold text-gray-900 mb-3">{t.servicesPage.availableServices}:</h4>
@@ -123,7 +123,7 @@ export default function Services() {
                       ))}
                     </div>
                   </div>
-                  
+
                   <div className="mb-6">
                     <h4 className="font-semibold text-gray-900 mb-3">{t.servicesPage.keyFeatures}:</h4>
                     <div className="grid grid-cols-1 gap-2">
@@ -135,7 +135,7 @@ export default function Services() {
                       ))}
                     </div>
                   </div>
-                  
+
                   <div className="flex gap-3">
                     <Link href={`/services/${service.id}`} className="flex-1">
                       <Button className="w-full bg-clentra-accent hover:bg-clentra-accent/90 text-white">
