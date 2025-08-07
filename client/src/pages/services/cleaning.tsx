@@ -114,7 +114,7 @@ export default function CleaningService() {
                 From regular house cleaning to specialized commercial services, we provide comprehensive cleaning solutions tailored to your needs.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {cleaningServices.map((service, index) => (
+                {cleaningServices?.map((service, index) => (
                   <div key={index} className="flex items-center gap-3">
                     <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
                     <span className="text-gray-700">{service}</span>

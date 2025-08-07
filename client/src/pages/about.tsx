@@ -70,7 +70,7 @@ export default function About() {
     <div className="min-h-screen">
       <Header />
       
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-clentra-navy via-clentra-light-navy to-clentra-accent overflow-hidden">
+      <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
         </div>
