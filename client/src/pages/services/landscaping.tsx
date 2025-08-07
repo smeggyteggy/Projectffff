@@ -180,6 +180,17 @@ export default function LandscapingService() {
               { title: "Others on Request", description: "Custom landscaping services tailored to your needs", route: "/services/landscaping-others" }
             ].map((service, index) => (
               <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div className="aspect-video overflow-hidden rounded-t-lg">
+                  <img
+                    src={`https://images.unsplash.com/photo-${[
+                      '1416879595882-3373a0480b5b',
+                      '1585320806297-9794b3e3d72c',
+                      '1588417792896-7b3d90ca8e3b'
+                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
                 <CardHeader>
                   <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
                   <CardDescription>{service.description}</CardDescription>
@@ -278,7 +289,7 @@ export default function LandscapingService() {
                 {t.freeConsultation || "Get Free Consultation"}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
               {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>

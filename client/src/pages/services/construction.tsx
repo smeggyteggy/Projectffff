@@ -93,7 +93,7 @@ export default function ConstructionService() {
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold">
+              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2 text-white" />
                 <span className="text-white font-semibold">Call Now</span>
               </Button>
@@ -218,6 +218,19 @@ export default function ConstructionService() {
               { title: "Others on Request", description: "Custom construction services tailored to your needs", route: "/services/construction-others" }
             ].map((service, index) => (
               <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div className="aspect-video overflow-hidden rounded-t-lg">
+                  <img
+                    src={`https://images.unsplash.com/photo-${[
+                      '1504307651254-35680f356dfd',
+                      '1581091226825-a6a2a5aee158', 
+                      '1589939705384-5185137a7f0f',
+                      '1562259949-e8e7c40d6ad6',
+                      '1541888946425-d81bb19240f5'
+                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
                 <CardHeader>
                   <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
                   <CardDescription>{service.description}</CardDescription>
@@ -281,7 +294,7 @@ export default function ConstructionService() {
                 {t.getQuote}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
               Call Now: +31 20 123 4567
             </Button>
           </div>

@@ -59,7 +59,7 @@ export default function BathroomRemodelService() {
                   <ArrowRight className="h-5 w-5 ml-2 text-white" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold">
+              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2 text-white" />
                 <span className="text-white font-semibold">Call Now</span>
               </Button>

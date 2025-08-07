@@ -53,7 +53,7 @@ export default function TilingService() {
                   Get Quote
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold" data-testid="button-call-now">
+              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold" data-testid="button-call-now">
                 <Phone className="h-5 w-5 mr-2 text-white" />
                 <span className="text-white font-semibold">Call Now</span>
               </Button>
@@ -135,7 +135,7 @@ export default function TilingService() {
                 {t.getQuote}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3" data-testid="button-call-now-cta">
+            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3" data-testid="button-call-now-cta">
               Call Now: +31 20 123 4567
             </Button>
           </div>

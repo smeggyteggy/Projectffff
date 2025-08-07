@@ -172,6 +172,19 @@ export default function MovingService() {
               { title: "Packing, Furniture Disassembly & Reassembly", description: "Complete packing and furniture services", route: "/services/packing-furniture-services" }
             ].map((service, index) => (
               <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
+                <div className="aspect-video overflow-hidden rounded-t-lg">
+                  <img
+                    src={`https://images.unsplash.com/photo-${[
+                      '1558618885-fbd51aa2ecb1',
+                      '1521791136064-9d62738b637a',
+                      '1541888946425-d81bb19240f5',
+                      '1527515637462-cff94eecc1ac',
+                      '1581578731548-c64695cc6952'
+                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
                 <CardHeader>
                   <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
                   <CardDescription>{service.description}</CardDescription>
@@ -267,7 +280,7 @@ export default function MovingService() {
                 {t.freeMovingQuote || "Get Free Moving Quote"}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
               {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>

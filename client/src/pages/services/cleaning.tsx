@@ -93,7 +93,7 @@ export default function CleaningService() {
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold">
+              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold">
                 <Sparkles className="h-5 w-5 mr-2 text-white" />
                 <span className="text-white font-semibold">View Services</span>
               </Button>
@@ -196,6 +196,23 @@ export default function CleaningService() {
               { title: "Others on Request", description: "Custom cleaning services tailored to your needs", route: "/services/cleaning-others" }
             ].map((service, index) => (
               <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                <div className="aspect-video overflow-hidden rounded-t-lg">
+                  <img
+                    src={`https://images.unsplash.com/photo-${[
+                      '1581578731548-c64695cc6952',
+                      '1527515637462-cff94eecc1ac',
+                      '1558618047-3c8c76ca7d13',
+                      '1584464491033-06628f3a6b7b',
+                      '1516975080664-ed2fc6a32937',
+                      '1504307651254-35680f356dfd',
+                      '1581091226825-a6a2a5aee158',
+                      '1503652601-557d5e24c52f',
+                      '1559548331-f9cb98001426'
+                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
                 <CardHeader>
                   <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
                   <CardDescription>{service.description}</CardDescription>
@@ -262,7 +279,7 @@ export default function CleaningService() {
                 Book Cleaning Service
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
               {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>
