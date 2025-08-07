@@ -261,6 +261,64 @@ button span, button svg {
   opacity: 1 !important;
 }
 
+/* Prevent icons from changing color on hover */
+svg, .lucide {
+  color: inherit !important;
+  fill: currentColor !important;
+}
+
+button:hover svg, .btn:hover svg, [role="button"]:hover svg {
+  color: inherit !important;
+  fill: currentColor !important;
+}
+
+/* Specific icon color preservation */
+.text-white svg, .text-white .lucide {
+  color: white !important;
+  fill: white !important;
+}
+
+.text-clentra-navy svg, .text-clentra-navy .lucide {
+  color: var(--clentra-navy) !important;
+  fill: var(--clentra-navy) !important;
+}
+
+.text-clentra-accent svg, .text-clentra-accent .lucide {
+  color: var(--clentra-accent) !important;
+  fill: var(--clentra-accent) !important;
+}
+
+.text-clentra-orange svg, .text-clentra-orange .lucide {
+  color: var(--clentra-orange) !important;
+  fill: var(--clentra-orange) !important;
+}
+
+.text-green-500 svg, .text-green-500 .lucide {
+  color: #10b981 !important;
+  fill: #10b981 !important;
+}
+
+.text-yellow-500 svg, .text-yellow-500 .lucide {
+  color: #eab308 !important;
+  fill: #eab308 !important;
+}
+
+.text-blue-500 svg, .text-blue-500 .lucide {
+  color: #3b82f6 !important;
+  fill: #3b82f6 !important;
+}
+
+.text-gray-700 svg, .text-gray-700 .lucide {
+  color: #374151 !important;
+  fill: #374151 !important;
+}
+
+/* Prevent hover state icon color changes */
+*:hover svg, *:hover .lucide {
+  color: inherit !important;
+  fill: currentColor !important;
+}
+
 /* Language switching animation */
 .animate-language-switch {
   animation: fade-in 0.2s ease-in-out;

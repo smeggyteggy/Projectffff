@@ -42,21 +42,50 @@ export default function About() {
           </p>
         </div>
 
-        {/* Features */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-          {features.map((feature, index) => (
-            <div
-              key={feature.title}
-              className="card card-hover text-center p-8"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              <feature.icon className="h-12 w-12 text-clentra-accent mx-auto mb-4" />
-              <h3 className="text-xl font-bold text-gray-900 mb-2">
-                {feature.title}
-              </h3>
-              <p className="text-gray-600">{feature.description}</p>
+        {/* Why Choose Clentra? */}
+        <div className="text-center mb-12">
+          <h3 className="text-3xl font-bold text-clentra-navy mb-8 flex items-center justify-center gap-2">
+            <span className="text-green-500">✅</span>
+            Why Choose Clentra?
+          </h3>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            <div className="card card-hover p-6 text-left">
+              <div className="flex items-start gap-4">
+                <span className="text-2xl">🧰</span>
+                <div>
+                  <h4 className="font-semibold text-gray-900 mb-2">One contractor for all essential facility & property needs</h4>
+                </div>
+              </div>
             </div>
-          ))}
+            
+            <div className="card card-hover p-6 text-left">
+              <div className="flex items-start gap-4">
+                <span className="text-2xl">🤝</span>
+                <div>
+                  <h4 className="font-semibold text-gray-900 mb-2">Trusted partner for private clients, landlords, and companies</h4>
+                </div>
+              </div>
+            </div>
+            
+            <div className="card card-hover p-6 text-left">
+              <div className="flex items-start gap-4">
+                <span className="text-2xl">📍</span>
+                <div>
+                  <h4 className="font-semibold text-gray-900 mb-2">Operating throughout the Netherlands</h4>
+                </div>
+              </div>
+            </div>
+            
+            <div className="card card-hover p-6 text-left">
+              <div className="flex items-start gap-4">
+                <span className="text-2xl">🧑‍🔧</span>
+                <div>
+                  <h4 className="font-semibold text-gray-900 mb-2">Flexible team, competitive pricing, and on-request customization</h4>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
 

@@ -34,7 +34,14 @@ export default function LocalResidentialMovesService() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-clentra-navy to-blue-900 text-white overflow-hidden">
+      <section className="relative py-20 text-white overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50 z-10"></div>
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage: 'url(https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          }}
+        ></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">

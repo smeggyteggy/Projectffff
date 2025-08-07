@@ -145,48 +145,27 @@ export default function Contact() {
 
             {/* Quick Stats & Features */}
             <div>
-              <h2 className="text-4xl font-bold text-clentra-navy mb-8">
-                Why Choose Clentra B.V.?
+              <h2 className="text-4xl font-bold text-clentra-navy mb-8 flex items-center gap-2">
+                <span className="text-green-500">✅</span>
+                Why Choose Clentra?
               </h2>
               
-              <div className="grid grid-cols-2 gap-4 mb-8">
-                <Card className="text-center p-6 glass-card">
-                  <div className="text-3xl font-bold text-clentra-orange mb-2">500+</div>
-                  <div className="text-gray-700">{t.stats.projects}</div>
-                </Card>
-                <Card className="text-center p-6 glass-card">
-                  <div className="text-3xl font-bold text-clentra-accent mb-2">200+</div>
-                  <div className="text-gray-700">{t.stats.clients}</div>
-                </Card>
-                <Card className="text-center p-6 glass-card">
-                  <div className="text-3xl font-bold text-clentra-navy mb-2">5+</div>
-                  <div className="text-gray-700">{t.stats.years}</div>
-                </Card>
-                <Card className="text-center p-6 glass-card">
-                  <div className="flex items-center justify-center gap-1 mb-2">
-                    <Star className="h-5 w-5 text-yellow-500 fill-current" />
-                    <span className="text-3xl font-bold text-yellow-500">4.9</span>
-                  </div>
-                  <div className="text-gray-700">Rating</div>
-                </Card>
-              </div>
-
-              <div className="space-y-4">
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-500" />
-                  <span className="text-gray-700">Licensed & Insured Contractor</span>
+              <div className="space-y-4 mb-8">
+                <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
+                  <span className="text-2xl">🧰</span>
+                  <span className="text-gray-700 font-medium">One contractor for all essential facility & property needs</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-500" />
-                  <span className="text-gray-700">Free Consultations & Quotes</span>
+                <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
+                  <span className="text-2xl">🤝</span>
+                  <span className="text-gray-700 font-medium">Trusted partner for private clients, landlords, and companies</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-500" />
-                  <span className="text-gray-700">24/7 Emergency Service Available</span>
+                <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
+                  <span className="text-2xl">📍</span>
+                  <span className="text-gray-700 font-medium">Operating throughout the Netherlands</span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-500" />
-                  <span className="text-gray-700">Satisfaction Guarantee</span>
+                <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
+                  <span className="text-2xl">🧑‍🔧</span>
+                  <span className="text-gray-700 font-medium">Flexible team, competitive pricing, and on-request customization</span>
                 </div>
               </div>
 
@@ -229,10 +208,10 @@ export default function Contact() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              {t.ourServices || "Our Professional Services"}
+              Our Professional Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              {t.expertService || "Get expert service across construction, cleaning, landscaping, and moving"}
+              Get expert service across construction, cleaning, landscaping, and moving
             </p>
           </div>
           
