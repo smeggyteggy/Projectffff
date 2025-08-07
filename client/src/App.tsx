@@ -12,6 +12,9 @@ import ConstructionService from "@/pages/services/construction";
 import CleaningService from "@/pages/services/cleaning";
 import LandscapingService from "@/pages/services/landscaping";
 import MovingService from "@/pages/services/moving";
+import HouseCleaningService from "@/pages/services/house-cleaning";
+import OfficeCleaningService from "@/pages/services/office-cleaning";
+import DeepCleaningService from "@/pages/services/deep-cleaning";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -31,6 +34,9 @@ function Router() {
         <Route path="/services/cleaning" component={CleaningService} />
         <Route path="/services/landscaping" component={LandscapingService} />
         <Route path="/services/moving" component={MovingService} />
+        <Route path="/services/house-cleaning" component={HouseCleaningService} />
+        <Route path="/services/office-cleaning" component={OfficeCleaningService} />
+        <Route path="/services/deep-cleaning" component={DeepCleaningService} />
         <Route path="/about" component={About} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />

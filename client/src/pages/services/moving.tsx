@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Truck, Check, Star, ArrowRight, Shield, Clock, Users, Award, Package, Home } from "lucide-react";
+import { Truck, Check, Star, ArrowRight, Shield, Clock, Users, Award, Package, Home, Phone } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -94,8 +94,8 @@ export default function MovingService() {
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-orange-700 px-8 py-4 font-semibold">
-                <Truck className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">View Services</span>
+                <Phone className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -174,8 +174,12 @@ export default function MovingService() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-4 left-4 right-4">
-                    <h3 className="text-xl font-semibold text-white mb-2">{type.title}</h3>
-                    <p className="text-white/90 text-sm">{type.description}</p>
+                    <h3 className="text-xl font-semibold text-white mb-2">
+                    {typeof type.title === 'string' ? type.title : 'Service'}
+                  </h3>
+                    <p className="text-white/90 text-sm">
+                      {typeof type.description === 'string' ? type.description : 'Professional service'}
+                    </p>
                   </div>
                 </div>
               </Card>
@@ -203,10 +207,10 @@ export default function MovingService() {
                     <feature.icon className="h-8 w-8 text-white" />
                   </div>
                   <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                    {feature.title}
+                    {typeof feature.title === 'string' ? feature.title : 'Feature'}
                   </h3>
                   <p className="text-gray-600">
-                    {feature.description}
+                    {typeof feature.description === 'string' ? feature.description : 'Professional feature'}
                   </p>
                 </CardContent>
               </Card>

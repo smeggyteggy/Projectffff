@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Trees, Check, Star, ArrowRight, Shield, Clock, Users, Award } from "lucide-react";
+import { Trees, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -94,8 +94,8 @@ export default function LandscapingService() {
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-emerald-700 px-8 py-4 font-semibold">
-                <Trees className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">View Portfolio</span>
+                <Phone className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
