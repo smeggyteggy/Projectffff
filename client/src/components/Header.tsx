@@ -27,49 +27,50 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "glass-nav"
-          : "glass-nav"
+          ? "bg-white/90 backdrop-blur-md shadow-lg"
+          : "bg-white/80 backdrop-blur-sm"
       }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <nav className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center animate-fade-in-left">
-            <img
-              src="@assets/Clentra (1)_1754556300342.png"
-              alt="Clentra B.V. Logo"
-              className="h-12 w-auto hover:scale-105 transition-transform duration-300"
-            />
+          <div className="flex items-center">
+            <div className="flex items-center space-x-3">
+              <div className="w-10 h-10 bg-clentra-navy rounded-lg flex items-center justify-center">
+                <span className="text-white font-bold text-xl">C</span>
+              </div>
+              <span className="text-xl font-bold text-clentra-navy">Clentra B.V.</span>
+            </div>
           </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <button
               onClick={() => scrollToSection("home")}
-              className="text-gray-700 hover:text-clentra-navy transition-colors duration-300 font-medium"
+              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
               data-testid="nav-home"
             >
               {t.home}
             </button>
             <button
               onClick={() => scrollToSection("services")}
-              className="text-gray-700 hover:text-clentra-navy transition-colors duration-300 font-medium"
+              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
               data-testid="nav-services"
             >
               {t.services}
             </button>
             <button
               onClick={() => scrollToSection("about")}
-              className="text-gray-700 hover:text-clentra-navy transition-colors duration-300 font-medium"
+              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
               data-testid="nav-about"
             >
               {t.about}
             </button>
             <button
               onClick={() => scrollToSection("contact")}
-              className="text-gray-700 hover:text-clentra-navy transition-colors duration-300 font-medium"
+              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
               data-testid="nav-contact"
             >
               {t.contact}
