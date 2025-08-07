@@ -39,15 +39,14 @@ export default function BathroomRemodelService() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50 z-10"></div>
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: 'url(https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1920&h=1080&q=80)',
-          }}
-        ></div>
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <section className="relative pt-32 pb-20 overflow-hidden"
+        style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}>
+        <div className="absolute inset-0 bg-gradient-to-r from-clentra-navy/80 to-clentra-navy/60"></div>
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Bath className="h-4 w-4 mr-2" />
