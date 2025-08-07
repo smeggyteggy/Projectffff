@@ -1,6 +1,7 @@
 import { useLanguage } from "@/hooks/useLanguage";
 import { Button } from "@/components/ui/button";
 import { Building2, Sparkles, Home, Truck, ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Services() {
   const { t } = useLanguage();
@@ -16,26 +17,30 @@ export default function Services() {
     {
       icon: Building2,
       title: t.construction.title,
-      services: t.construction.services,
+      description: t.construction.description,
       image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
+      href: "/services/construction"
     },
     {
       icon: Sparkles,
       title: t.cleaning.title,
-      services: t.cleaning.services,
+      description: t.cleaning.description,
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
+      href: "/services/cleaning"
     },
     {
       icon: Home,
       title: t.landscaping.title,
-      services: t.landscaping.services,
+      description: t.landscaping.description,
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
+      href: "/services/landscaping"
     },
     {
       icon: Truck,
       title: t.moving.title,
-      services: t.moving.services,
+      description: t.moving.description,
       image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
+      href: "/services/moving"
     },
   ];
 
@@ -76,23 +81,19 @@ export default function Services() {
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
                   {service.title}
                 </h3>
-                <ul className="space-y-2 mb-6">
-                  {service.services.map((item, idx) => (
-                    <li key={idx} className="text-gray-600 flex items-center">
-                      <span className="w-2 h-2 bg-clentra-accent rounded-full mr-3 flex-shrink-0"></span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-                <Button
-                  onClick={scrollToContact}
-                  variant="outline"
-                  className="w-full border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white"
-                  data-testid={`button-learn-more-${service.title.toLowerCase()}`}
-                >
-                  {t.learnMore}
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                <p className="text-gray-600 mb-6">
+                  {service.description}
+                </p>
+                <Link href={service.href}>
+                  <Button
+                    variant="outline"
+                    className="w-full border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white"
+                    data-testid={`button-learn-more-${service.title.toLowerCase()}`}
+                  >
+                    {t.learnMore}
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Button>
+                </Link>
               </div>
             </div>
           ))}

@@ -34,7 +34,46 @@
   --clentra-yellow: hsl(45, 100%, 50%);
   --clentra-gray: hsl(220, 10%, 50%);
   --clentra-light-gray: hsl(220, 15%, 95%);
-  
+}
+
+/* Page transition animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+/* Language switching animation */
+.animate-language-switch {
+  animation: fade-in 0.2s ease-in-out;
+}
+
+/* Navbar animations */
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:root {
   /* Clean Professional Effects */
   --card-bg: rgba(255, 255, 255, 0.9);
   --card-border: rgba(220, 220, 220, 0.3);

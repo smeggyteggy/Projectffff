@@ -73,10 +73,7 @@ export default function MovingService() {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-orange-600 via-orange-700 to-red-800 overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
-        </div>
+      <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
@@ -202,7 +199,7 @@ export default function MovingService() {
             {features.map((feature, index) => (
               <Card key={index} className="text-center hover:shadow-xl transition-shadow group">
                 <CardContent className="p-8">
-                  <div className="bg-orange-500 p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
                     <feature.icon className="h-8 w-8 text-white" />
                   </div>
                   <h3 className="text-xl font-semibold text-clentra-navy mb-3">
@@ -219,112 +216,53 @@ export default function MovingService() {
       </section>
 
       {/* Moving Process */}
-      <section className="py-20 bg-gradient-to-r from-orange-600 to-orange-700">
+      <section className="py-20 bg-clentra-light-gray">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-white mb-4">
-              Our Moving Process
+            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+              {t.movingProcess || "Our Moving Process"}
             </h2>
-            <p className="text-xl text-white/90 max-w-3xl mx-auto">
-              Simple, organized, and stress-free moving process from start to finish
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              {t.movingProcessDesc || "Simple, organized, and stress-free moving process from start to finish"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { step: "01", icon: Home, title: "Assessment", description: "Free in-home estimate and planning" },
-              { step: "02", icon: Package, title: "Packing", description: "Professional packing and preparation" },
-              { step: "03", icon: Truck, title: "Moving", description: "Safe transport to your new location" },
-              { step: "04", icon: Check, title: "Setup", description: "Unpacking and furniture placement" }
+              { step: "01", icon: Home, title: t.assessment || "Assessment", description: t.assessmentDesc || "Free in-home estimate and planning" },
+              { step: "02", icon: Package, title: t.packing || "Packing", description: t.packingDesc || "Professional packing and preparation" },
+              { step: "03", icon: Truck, title: t.moving || "Moving", description: t.movingDesc || "Safe transport to your new location" },
+              { step: "04", icon: Check, title: t.setup || "Setup", description: t.setupDesc || "Unpacking and furniture placement" }
             ].map((phase, index) => (
               <div key={index} className="text-center">
-                <div className="bg-white/20 backdrop-blur-sm p-6 rounded-xl">
-                  <div className="text-3xl font-bold text-clentra-orange mb-4">{phase.step}</div>
-                  <phase.icon className="h-12 w-12 text-white mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-white mb-3">{phase.title}</h3>
-                  <p className="text-white/90">{phase.description}</p>
-                </div>
+                <Card className="p-6 hover:shadow-xl transition-shadow">
+                  <div className="text-3xl font-bold text-clentra-accent mb-4">{phase.step}</div>
+                  <phase.icon className="h-12 w-12 text-clentra-navy mx-auto mb-4" />
+                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">{phase.title}</h3>
+                  <p className="text-gray-600">{phase.description}</p>
+                </Card>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Pricing */}
-      <section className="py-20 bg-gray-50">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Transparent Moving Pricing
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              No hidden fees - get upfront pricing for your moving needs
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            {[
-              { 
-                title: "Local Move", 
-                price: "From €89/hour", 
-                features: ["2-3 professional movers", "Moving truck included", "Basic packing materials", "Local moves only"] 
-              },
-              { 
-                title: "Full Service", 
-                price: "From €149/hour", 
-                features: ["Complete packing service", "Furniture disassembly/assembly", "Loading & unloading", "Insurance included"], 
-                popular: true 
-              },
-              { 
-                title: "Long Distance", 
-                price: "Custom Quote", 
-                features: ["Cross-country moves", "Storage options", "Tracking service", "Dedicated coordinator"] 
-              }
-            ].map((plan, index) => (
-              <Card key={index} className={`p-8 relative ${plan.popular ? 'ring-2 ring-clentra-orange' : ''}`}>
-                {plan.popular && (
-                  <Badge className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-clentra-orange text-white">
-                    Most Popular
-                  </Badge>
-                )}
-                <div className="text-center mb-6">
-                  <h3 className="text-2xl font-bold text-clentra-navy mb-2">{plan.title}</h3>
-                  <div className="text-3xl font-bold text-clentra-accent">{plan.price}</div>
-                </div>
-                <ul className="space-y-3 mb-8">
-                  {plan.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center gap-3">
-                      <Check className="h-5 w-5 text-green-500" />
-                      <span className="text-gray-700">{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Link href="/contact">
-                  <Button className="w-full bg-clentra-accent hover:bg-clentra-accent/90 text-white">
-                    Get Quote
-                  </Button>
-                </Link>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA Section */}
-      <section className="py-16 bg-clentra-accent">
+      <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Make Your Move?
+            {t.readyToMove || "Ready to Make Your Move?"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Get a free moving quote today and let our professionals handle your relocation with care.
+            {t.movingQuoteDesc || "Get a free moving quote today and let our professionals handle your relocation with care."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-white text-clentra-accent hover:bg-gray-100 px-8 py-3">
-                Get Free Moving Quote
+              <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
+                {t.freeMovingQuote || "Get Free Moving Quote"}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-accent px-8 py-3">
-              Call: {t.contactInfo.phone}
+            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+              {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>
         </div>

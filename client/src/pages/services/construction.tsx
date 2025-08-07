@@ -73,10 +73,7 @@ export default function ConstructionService() {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
-        </div>
+      <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
@@ -91,14 +88,14 @@ export default function ConstructionService() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-orange hover:bg-clentra-orange/90 text-white px-8 py-4">
-                  Get Free Quote
+                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4">
+                  {t.getQuote}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-700 px-8 py-4">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4">
                 <Building2 className="h-5 w-5 mr-2" />
-                View Portfolio
+                {t.viewPortfolio || "View Portfolio"}
               </Button>
             </div>
           </div>
@@ -170,7 +167,7 @@ export default function ConstructionService() {
             {features.map((feature, index) => (
               <Card key={index} className="text-center hover:shadow-xl transition-shadow group">
                 <CardContent className="p-8">
-                  <div className="bg-blue-500 p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
                     <feature.icon className="h-8 w-8 text-white" />
                   </div>
                   <h3 className="text-xl font-semibold text-clentra-navy mb-3">
@@ -219,29 +216,29 @@ export default function ConstructionService() {
       </section>
 
       {/* Process */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700">
+      <section className="py-20 bg-clentra-light-gray">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-white mb-4">
-              Our Construction Process
+            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+              {t.constructionProcess || "Our Construction Process"}
             </h2>
-            <p className="text-xl text-white/90 max-w-3xl mx-auto">
-              From consultation to completion, we ensure a smooth and professional experience
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              {t.processDescription || "From consultation to completion, we ensure a smooth and professional experience"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { step: "01", title: "Consultation", description: "Free consultation and project assessment" },
-              { step: "02", title: "Planning", description: "Detailed planning and design phase" },
-              { step: "03", title: "Construction", description: "Professional construction execution" },
-              { step: "04", title: "Completion", description: "Final inspection and project handover" }
+              { step: "01", title: t.consultation || "Consultation", description: t.consultationDesc || "Free consultation and project assessment" },
+              { step: "02", title: t.planning || "Planning", description: t.planningDesc || "Detailed planning and design phase" },
+              { step: "03", title: t.construction || "Construction", description: t.constructionDesc || "Professional construction execution" },
+              { step: "04", title: t.completion || "Completion", description: t.completionDesc || "Final inspection and project handover" }
             ].map((phase, index) => (
               <div key={index} className="text-center">
-                <div className="bg-white/20 backdrop-blur-sm p-6 rounded-xl">
-                  <div className="text-3xl font-bold text-clentra-orange mb-4">{phase.step}</div>
-                  <h3 className="text-xl font-semibold text-white mb-3">{phase.title}</h3>
-                  <p className="text-white/90">{phase.description}</p>
-                </div>
+                <Card className="p-6 hover:shadow-xl transition-shadow">
+                  <div className="text-3xl font-bold text-clentra-accent mb-4">{phase.step}</div>
+                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">{phase.title}</h3>
+                  <p className="text-gray-600">{phase.description}</p>
+                </Card>
               </div>
             ))}
           </div>
@@ -249,22 +246,22 @@ export default function ConstructionService() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-clentra-accent">
+      <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Start Your Construction Project?
+            {t.readyToStart || "Ready to Start Your Construction Project?"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for a free consultation and detailed quote for your construction needs.
+            {t.contactForQuote || "Contact us today for a free consultation and detailed quote for your construction needs."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-white text-clentra-accent hover:bg-gray-100 px-8 py-3">
-                Get Free Quote
+              <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
+                {t.getQuote}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-accent px-8 py-3">
-              Call: {t.contactInfo.phone}
+            <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
+              {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>
         </div>

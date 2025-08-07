@@ -22,22 +22,22 @@ export interface TranslationStrings {
   
   construction: {
     title: string;
-    services: string[];
+    description: string;
   };
   
   cleaning: {
     title: string;
-    services: string[];
+    description: string;
   };
   
   landscaping: {
     title: string;
-    services: string[];
+    description: string;
   };
   
   moving: {
     title: string;
-    services: string[];
+    description: string;
   };
   
   // About
@@ -232,42 +232,22 @@ export const translations: Record<string, TranslationStrings> = {
     
     construction: {
       title: "Construction",
-      services: [
-        "Construction Work Helpers",
-        "Renovations",
-        "Painting & Tiling",
-        "Custom Solutions"
-      ],
+      description: "Professional construction & renovation services"
     },
     
     cleaning: {
       title: "Cleaning",
-      services: [
-        "Office & Commercial",
-        "Residential & Schools",
-        "Solar Panel & Glass",
-        "Move-in/Move-out"
-      ],
+      description: "Comprehensive cleaning solutions"
     },
     
     landscaping: {
       title: "Landscaping",
-      services: [
-        "Garden Design",
-        "Garden Maintenance",
-        "Seasonal Care",
-        "Custom Projects"
-      ],
+      description: "Expert landscaping & garden care"
     },
     
     moving: {
       title: "Moving",
-      services: [
-        "Residential Moves",
-        "Office Relocations",
-        "Student & Senior Moves",
-        "Packing Services"
-      ],
+      description: "Stress-free relocation services"
     },
     
     aboutTitle: "Why Choose Clentra B.V.?",
@@ -339,9 +319,24 @@ export const translations: Record<string, TranslationStrings> = {
     },
     
     companyDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services. Professional, reliable, and comprehensive.",
+    footerDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services.",
     quickLinks: "Quick Links",
+    allServices: "All Services",
+    rating: "Rating",
+    licensed: "Licensed & Insured",
+    available247: "24/7 Available",
     rights: "© 2025 Clentra B.V. All rights reserved.",
-    licensed: "Licensed & Insured Contractor - Netherlands",
+    allRightsReserved: "All rights reserved.",
+    privacyPolicy: "Privacy Policy",
+    termsOfService: "Terms of Service",
+    
+    readyToStart: "Ready to Start Your Construction Project?",
+    contactForQuote: "Contact us today for a free consultation and detailed quote for your construction needs.",
+    ourGallery: "Our Project Gallery",
+    viewProject: "View Project",
+    qualityFeatures: "Quality Features",
+    processTitle: "Our Construction Process",
+    processSubtitle: "From initial consultation to project completion, we follow a proven process to ensure exceptional results.",
 
     servicesPage: {
       title: "Our Professional Services",
@@ -454,6 +449,7 @@ export const translations: Record<string, TranslationStrings> = {
       }
     }
   },
+  
   nl: {
     home: "Home",
     services: "Diensten",
@@ -462,72 +458,52 @@ export const translations: Record<string, TranslationStrings> = {
     getQuote: "Offerte Aanvragen",
     
     hero: {
-      title: "Uw Alles-in-Één Partner",
+      title: "Uw All-in-One Partner",
       subtitle: "voor Bouw, Schoonmaak, Tuinonderhoud & Verhuizingen",
-      description: "Clentra B.V. is een betrouwbare Nederlandse multiservice aannemer die premium oplossingen levert in vier essentiële sectoren. Professioneel, betrouwbaar en uitgebreide diensten op maat voor uw behoeften.",
+      description: "Clentra B.V. is een vertrouwde Nederlandse multidienst aannemer die premium oplossingen levert in vier essentiële sectoren. Professioneel, betrouwbaar en uitgebreide diensten afgestemd op uw behoeften.",
       exploreServices: "Ontdek Diensten",
       getQuote: "Offerte Aanvragen",
     },
     
     servicesTitle: "Onze Professionele Diensten",
-    servicesSubtitle: "Uitgebreide oplossingen in vier kerngebieden, geleverd met expertise en betrouwbaarheid waarop u kunt vertrouwen.",
+    servicesSubtitle: "Uitgebreide oplossingen in vier belangrijke sectoren, geleverd met expertise en betrouwbaarheid waar u op kunt vertrouwen.",
     learnMore: "Meer Informatie",
     
     construction: {
       title: "Bouw",
-      services: [
-        "Bouwvakkers",
-        "Renovaties",
-        "Schilderen & Tegelen",
-        "Op Maat Gemaakte Oplossingen"
-      ],
+      description: "Professionele bouw- en renovatiediensten"
     },
     
     cleaning: {
       title: "Schoonmaak",
-      services: [
-        "Kantoor & Commercieel",
-        "Woningen & Scholen",
-        "Zonnepanelen & Glas",
-        "In-/Uithuisschoonmaak"
-      ],
+      description: "Uitgebreide schoonmaakoplossingen"
     },
     
     landscaping: {
       title: "Tuinonderhoud",
-      services: [
-        "Tuinontwerp",
-        "Tuinonderhoud",
-        "Seizoensverzorging",
-        "Op Maat Gemaakte Projecten"
-      ],
+      description: "Deskundige tuinonderhoud & -verzorging"
     },
     
     moving: {
       title: "Verhuizen",
-      services: [
-        "Woningverhuizingen",
-        "Kantoorverhuizingen",
-        "Student- & Seniorenverhuizingen",
-        "Inpakservice"
-      ],
+      description: "Stressvrije verhuisdiensten"
     },
     
     aboutTitle: "Waarom Kiezen voor Clentra B.V.?",
-    aboutDescription: "Als betrouwbare Nederlandse multiservice aannemer zijn we trots op het leveren van uitzonderlijke kwaliteit in al onze servicebereiken. Onze uitgebreide aanpak betekent dat u één betrouwbare partner krijgt voor al uw behoeften.",
+    aboutDescription: "Als vertrouwde Nederlandse multidienst aannemer zijn we er trots op uitzonderlijke kwaliteit te leveren in al onze dienstensectoren. Onze uitgebreide aanpak betekent dat u één betrouwbare partner krijgt voor al uw behoeften.",
     
     features: {
       excellence: {
         title: "Professionele Excellentie",
-        description: "Gecertificeerde professionals met jaren ervaring in het leveren van premium kwaliteitswerk in alle servicebereiken."
+        description: "Gecertificeerde professionals met jarenlange ervaring in het leveren van premium kwaliteit werk in alle servicegebieden."
       },
       oneStop: {
-        title: "Alles-in-Één Oplossing",
-        description: "Vier gespecialiseerde diensten onder één dak betekent eenvoudigere coördinatie, betere communicatie en consistente kwaliteit."
+        title: "Eén-Stop Oplossing",
+        description: "Vier gespecialiseerde diensten onder één dak betekent eenvoudiger coördinatie, betere communicatie en consistente kwaliteit."
       },
       trusted: {
-        title: "Betrouwbaar & Vertrouwd",
-        description: "Volledig verzekerd en gebonden met een bewezen track record van betrouwbaarheid en klanttevredenheid door heel Nederland."
+        title: "Vertrouwd & Betrouwbaar",
+        description: "Volledig verzekerd en gebonden met bewezen track record van betrouwbaarheid en klanttevredenheid door heel Nederland."
       },
     },
     
@@ -546,18 +522,18 @@ export const translations: Record<string, TranslationStrings> = {
       lastName: "Achternaam",
       email: "E-mail",
       phone: "Telefoon",
-      service: "Gewenste Dienst",
+      service: "Benodigde Dienst",
       message: "Projectdetails",
-      sendMessage: "Verstuur Bericht",
+      sendMessage: "Bericht Versturen",
       servicePlaceholder: "Selecteer een dienst",
-      messagePlaceholder: "Beschrijf alstublieft uw projectvereisten..."
+      messagePlaceholder: "Beschrijf uw projectvereisten..."
     },
     
     services_options: {
       construction: "Bouw",
       cleaning: "Schoonmaak",
       landscaping: "Tuinonderhoud",
-      moving: "Verhuizen & Relocatie",
+      moving: "Verhuizing & Relocatie",
       multiple: "Meerdere Diensten"
     },
     
@@ -570,8 +546,8 @@ export const translations: Record<string, TranslationStrings> = {
     
     businessHours: {
       title: "Openingstijden",
-      weekdays: "Maandag - Vrijdag: 08:00 - 18:00",
-      saturday: "Zaterdag: 09:00 - 16:00",
+      weekdays: "Maandag - Vrijdag: 8:00 - 18:00",
+      saturday: "Zaterdag: 9:00 - 16:00",
       sunday: "Zondag: Alleen Spoedgevallen"
     },
     
@@ -581,48 +557,63 @@ export const translations: Record<string, TranslationStrings> = {
       callNow: "Bel Nu"
     },
     
-    companyDescription: "Clentra B.V. is uw betrouwbare Nederlandse multiservice aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten. Professioneel, betrouwbaar en uitgebreid.",
+    companyDescription: "Clentra B.V. is uw vertrouwde Nederlandse multidienst aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten. Professioneel, betrouwbaar en uitgebreid.",
+    footerDescription: "Clentra B.V. is uw vertrouwde Nederlandse multidienst aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten.",
     quickLinks: "Snelle Links",
+    allServices: "Alle Diensten",
+    rating: "Beoordeling",
+    licensed: "Gelicentieerd & Verzekerd",
+    available247: "24/7 Beschikbaar",
     rights: "© 2025 Clentra B.V. Alle rechten voorbehouden.",
-    licensed: "Gelicenseerd & Verzekerd Aannemer - Nederland",
-
+    allRightsReserved: "Alle rechten voorbehouden.",
+    privacyPolicy: "Privacybeleid",
+    termsOfService: "Servicevoorwaarden",
+    
+    readyToStart: "Klaar om Uw Bouwproject te Starten?",
+    contactForQuote: "Neem vandaag contact met ons op voor een gratis consultatie en gedetailleerde offerte voor uw bouwbehoeften.",
+    ourGallery: "Onze Projectgalerij",
+    viewProject: "Project Bekijken",
+    qualityFeatures: "Kwaliteitskenmerken",
+    processTitle: "Ons Bouwproces",
+    processSubtitle: "Van eerste consultatie tot projectafronding, volgen we een bewezen proces om uitzonderlijke resultaten te garanderen.",
+    
     servicesPage: {
       title: "Onze Professionele Diensten",
-      subtitle: "Uitgebreide oplossingen in vier kerngebieden, geleverd met expertise en betrouwbaarheid waarop u kunt vertrouwen.",
+      subtitle: "Uitgebreide oplossingen in vier belangrijke sectoren, geleverd met expertise en betrouwbaarheid waar u op kunt vertrouwen.",
       availableServices: "Beschikbare Diensten",
-      keyFeatures: "Belangrijkste Kenmerken",
+      keyFeatures: "Belangrijke Kenmerken",
       construction: {
-        description: "Professionele bouwdiensten van ervaren vaklieden met jarenlange ervaring in residentiële en commerciële projecten.",
+        description: "Professionele bouwdiensten van ervaren vakmensen met jarenlange ervaring in residentiële en commerciële projecten.",
         features: [
           "Gecertificeerde bouwprofessionals",
           "Kwaliteitsmaterialen en vakmanschap",
-          "Projectbeheer van begin tot eind",
+          "Projectmanagement van begin tot eind",
           "Volledig verzekerd en gelicentieerd werk"
         ]
       },
       cleaning: {
-        description: "Uitgebreide schoonmaakoplossingen voor woningen, kantoren en gespecialiseerde oppervlakken met milieuvriendelijke producten.",
+        description: "Uitgebreide schoonmaakoplossingen voor huizen, kantoren en gespecialiseerde oppervlakken met milieuvriendelijke producten.",
         features: [
           "Milieuvriendelijke schoonmaakproducten",
-          "Flexibele planningsopties",
-          "Opgeleid en verzekerd personeel",
+          "Flexibele planning opties",
+          "Getraind en verzekerd personeel",
           "Tevredenheidsgarantie"
         ]
       },
       landscaping: {
-        description: "Transformeer uw buitenruimtes met onze expert tuinonderhoud en landschapsarchitectuur diensten.",
+        description: "Transformeer uw buitenruimtes met onze deskundige tuinonderhoud en tuinverzorgingsdiensten.",
         features: [
-          "Op maat gemaakte tuinontwerpen",
+          "Aangepast tuinontwerp",
           "Seizoensgebonden onderhoudsprogramma's",
           "Duurzame praktijken",
-          "Expertise in plantenverzorging"
+          "Plantenverzorging expertise"
         ]
       },
       moving: {
-        description: "Stressvrije verhuisdiensten met zorgvuldige behandeling van uw bezittingen en professionele inpakservice.",
+        description: "Stressvrije verhuisdiensten met zorgvuldige behandeling van uw bezittingen en professionele verpakking.",
         features: [
           "Professionele verpakkingsmaterialen",
-          "Zorgvuldige behandeling van waardevolle items",
+          "Zorgvuldige behandeling van waardevolle spullen",
           "Opslagoplossingen beschikbaar",
           "Tijdige en betrouwbare service"
         ]
@@ -635,65 +626,65 @@ export const translations: Record<string, TranslationStrings> = {
 
     aboutPage: {
       title: "Over Clentra B.V.",
-      subtitle: "Uw betrouwbare Nederlandse multiservice aannemer met een toewijding aan excellentie, betrouwbaarheid en klanttevredenheid.",
+      subtitle: "Uw vertrouwde Nederlandse multidienst aannemer met een toewijding aan excellentie, betrouwbaarheid en klanttevredenheid.",
       experience: "Jaar Ervaring",
       badges: {
-        certified: "Gecertificeerde Professional",
+        certified: "Gecertificeerd Professional",
         insured: "Volledig Verzekerd",
         rated: "5-Sterren Beoordeeld"
       },
       story: {
         title: "Ons Verhaal",
-        paragraph1: "Opgericht in het hart van Amsterdam, werd Clentra B.V. geboren uit een eenvoudige visie: het bieden van uitgebreide, betrouwbare diensten die voldoen aan alle behoeften van onze klanten onder één dak. Wat begon als een klein team van toegewijde professionals is uitgegroeid tot een vertrouwde multiservice aannemer die klanten door heel Nederland bedient.",
-        paragraph2: "Onze reis begon met bouwdiensten, maar we erkenden al snel de behoefte aan geïntegreerde oplossingen. Vandaag bieden we bouw-, schoonmaak-, tuinonderhoud- en verhuisdiensten, allemaal geleverd met dezelfde toewijding aan kwaliteit en klanttevredenheid die ons vanaf het begin heeft gedefinieerd.",
-        paragraph3: "Met meer dan 500 voltooide projecten en 200+ tevreden klanten hebben we onze reputatie opgebouwd op vertrouwen, kwaliteit en betrouwbaarheid. Elk lid van ons team deelt onze toewijding aan excellentie, wat ervoor zorgt dat elk project, ongeacht de grootte, de aandacht en expertise krijgt die het verdient.",
-        cta: "Partner met Ons"
+        paragraph1: "Opgericht in het hart van Amsterdam, werd Clentra B.V. geboren uit een eenvoudige visie: uitgebreide, betrouwbare diensten leveren die alle behoeften van onze klanten onder één dak vervullen. Wat begon als een klein team van toegewijde professionals is uitgegroeid tot een vertrouwde multidienst aannemer die klanten door heel Nederland bedient.",
+        paragraph2: "Onze reis begon met bouwdiensten, maar we herkenden al snel de behoefte aan geïntegreerde oplossingen. Vandaag bieden we bouw-, schoonmaak-, tuinonderhoud- en verhuisdiensten, allemaal geleverd met dezelfde toewijding aan kwaliteit en klanttevredenheid die ons vanaf het begin heeft gedefinieerd.",
+        paragraph3: "Met meer dan 500 afgeronde projecten en 200+ tevreden klanten hebben we onze reputatie opgebouwd op vertrouwen, kwaliteit en betrouwbaarheid. Elk lid van ons team deelt onze toewijding aan excellentie, waardoor elk project, ongeacht de grootte, de aandacht en expertise krijgt die het verdient.",
+        cta: "Partner Met Ons"
       },
       achievements: {
         title: "Onze Prestaties",
-        subtitle: "Cijfers die spreken tot onze toewijding aan excellentie en klanttevredenheid.",
+        subtitle: "Cijfers die spreken van onze toewijding aan excellentie en klanttevredenheid.",
         satisfaction: "Klanttevredenheid"
       },
       values: {
         title: "Onze Kernwaarden",
-        subtitle: "De principes die elk aspect van ons werk leiden en definiëren wie we zijn als bedrijf.",
+        subtitle: "De principes die elk aspect van ons werk begeleiden en definiëren wie we zijn als bedrijf.",
         excellence: {
           title: "Professionele Excellentie",
           description: "We handhaven de hoogste standaarden in elk project, met kwaliteitsmaterialen en bewezen technieken."
         },
         reliability: {
           title: "Vertrouwen & Betrouwbaarheid",
-          description: "Onze klanten vertrouwen erop dat we op tijd, binnen budget en volgens hun exacte specificaties leveren."
+          description: "Onze klanten rekenen op ons om op tijd, binnen budget en volgens hun exacte specificaties te leveren."
         },
         customer: {
-          title: "Klantfocus",
-          description: "Elke beslissing die we nemen is gericht op het bieden van uitzonderlijke waarde en service aan onze klanten."
+          title: "Klantgerichtheid",
+          description: "Onze klanten staan centraal in alles wat we doen, van eerste contact tot projectafronding."
         },
         innovation: {
-          title: "Innovatie",
-          description: "We omarmen nieuwe technologieën en methoden om betere, efficiëntere oplossingen te leveren."
+          title: "Innovatie & Kwaliteit",
+          description: "We blijven op de hoogte van de nieuwste technieken en materialen om de beste resultaten te garanderen."
         }
       },
       team: {
         title: "Ontmoet Ons Team",
-        subtitle: "De ervaren professionals die Clentra B.V. tot uw vertrouwde partner maken voor al uw servicebehœften.",
+        subtitle: "De professionals achter onze succesvolle projecten",
         founder: {
           role: "Oprichter & CEO",
-          description: "Met meer dan 15 jaar ervaring in de industrie leidt Jan ons team met een visie op excellentie en klanttevredenheid."
+          description: "Leidt het bedrijf met visie en toewijding aan excellentie in alle servicegebieden."
         },
         operations: {
-          role: "Operations Manager",
-          description: "Maria zorgt voor soepele operaties binnen al onze diensten, waarbij kwaliteit en efficiëntie behouden blijven."
+          role: "Operationeel Manager",
+          description: "Zorgt voor soepele projectuitvoering en klanttevredenheid in alle diensten."
         },
         construction: {
-          role: "Bouwmanager",
-          description: "Pieter brengt 20+ jaar bouwexpertise mee en leidt onze bouw- en renovatieprojecten."
+          role: "Hoofdaannemer",
+          description: "Brengt jarenlange expertise in bouw en renovatie naar elk project."
         }
       },
       cta: {
         title: "Klaar om Samen te Werken?",
-        description: "Sluit je aan bij de 200+ tevreden klanten die Clentra B.V. vertrouwen voor hun servicebehœften.",
-        services: "Bekijk Diensten"
+        description: "Ontdek waarom honderden klanten Clentra B.V. vertrouwen voor hun project behoeften.",
+        services: "Bekijk Onze Diensten"
       }
     }
   }

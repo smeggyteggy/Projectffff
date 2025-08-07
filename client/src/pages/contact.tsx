@@ -36,10 +36,7 @@ export default function Contact() {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-clentra-navy via-clentra-light-navy to-clentra-accent overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
-        </div>
+      <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
@@ -232,10 +229,10 @@ export default function Contact() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Our Professional Services
+              {t.ourServices || "Our Professional Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Get expert service across construction, cleaning, landscaping, and moving
+              {t.expertService || "Get expert service across construction, cleaning, landscaping, and moving"}
             </p>
           </div>
           
@@ -243,13 +240,13 @@ export default function Contact() {
             <Link href="/services/construction">
               <Card className="hover:shadow-xl transition-all duration-300 group">
                 <CardContent className="p-6 text-center">
-                  <div className="bg-blue-500 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
                     <svg className="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" />
                     </svg>
                   </div>
                   <h3 className="font-semibold text-clentra-navy mb-2">{t.construction.title}</h3>
-                  <p className="text-gray-600 text-sm">Professional construction & renovation services</p>
+                  <p className="text-gray-600 text-sm">{t.construction.description || "Professional construction & renovation services"}</p>
                 </CardContent>
               </Card>
             </Link>
@@ -257,13 +254,13 @@ export default function Contact() {
             <Link href="/services/cleaning">
               <Card className="hover:shadow-xl transition-all duration-300 group">
                 <CardContent className="p-6 text-center">
-                  <div className="bg-green-500 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
                     <svg className="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clipRule="evenodd" />
                     </svg>
                   </div>
                   <h3 className="font-semibold text-clentra-navy mb-2">{t.cleaning.title}</h3>
-                  <p className="text-gray-600 text-sm">Comprehensive cleaning solutions</p>
+                  <p className="text-gray-600 text-sm">{t.cleaning.description || "Comprehensive cleaning solutions"}</p>
                 </CardContent>
               </Card>
             </Link>
@@ -271,13 +268,13 @@ export default function Contact() {
             <Link href="/services/landscaping">
               <Card className="hover:shadow-xl transition-all duration-300 group">
                 <CardContent className="p-6 text-center">
-                  <div className="bg-emerald-500 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
                     <svg className="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clipRule="evenodd" />
                     </svg>
                   </div>
                   <h3 className="font-semibold text-clentra-navy mb-2">{t.landscaping.title}</h3>
-                  <p className="text-gray-600 text-sm">Expert landscaping & garden care</p>
+                  <p className="text-gray-600 text-sm">{t.landscaping.description || "Expert landscaping & garden care"}</p>
                 </CardContent>
               </Card>
             </Link>
@@ -285,13 +282,13 @@ export default function Contact() {
             <Link href="/services/moving">
               <Card className="hover:shadow-xl transition-all duration-300 group">
                 <CardContent className="p-6 text-center">
-                  <div className="bg-orange-500 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
+                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform">
                     <svg className="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path d="M8 5a1 1 0 100 2h5.586l-1.293 1.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L13.586 5H8zM12 15a1 1 0 100-2H6.414l1.293-1.293a1 1 0 10-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L6.414 15H12z" />
                     </svg>
                   </div>
                   <h3 className="font-semibold text-clentra-navy mb-2">{t.moving.title}</h3>
-                  <p className="text-gray-600 text-sm">Stress-free relocation services</p>
+                  <p className="text-gray-600 text-sm">{t.moving.description || "Stress-free relocation services"}</p>
                 </CardContent>
               </Card>
             </Link>

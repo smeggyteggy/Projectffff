@@ -39,14 +39,14 @@ export default function Header() {
         <nav className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/">
-            <div className="flex items-center cursor-pointer">
-              <div className="flex items-center space-x-3">
+            <div className="flex items-center cursor-pointer hover:opacity-80 transition-opacity">
+              <div className="flex items-center space-x-4">
                 <img 
                   src="/favicon.png" 
                   alt="Clentra B.V. Logo" 
-                  className="w-10 h-10 rounded-lg"
+                  className="w-12 h-12 rounded-lg"
                 />
-                <span className="text-xl font-bold text-clentra-navy">Clentra B.V.</span>
+                <span className="text-2xl font-bold text-clentra-navy">Clentra B.V.</span>
               </div>
             </div>
           </Link>
