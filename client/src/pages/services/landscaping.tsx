@@ -162,32 +162,36 @@ export default function LandscapingService() {
         </div>
       </section>
 
-      {/* Portfolio Gallery */}
+      {/* Our Services */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Recent Landscaping Projects
+              Our Landscaping Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Explore our beautiful landscaping transformations and garden designs
+              Expert landscaping and garden maintenance services to transform your outdoor space
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {portfolioProjects.map((project, index) => (
-              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow group">
-                <div className="relative h-64">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-4 right-4">
-                    <h3 className="text-xl font-semibold text-white mb-2">{project.title}</h3>
-                    <p className="text-white/90 text-sm">{project.description}</p>
-                  </div>
-                </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { title: "Garden Design", description: "Custom garden design and planning services", route: "/services/garden-design" },
+              { title: "Garden Maintenance", description: "Regular maintenance to keep your garden beautiful", route: "/services/garden-maintenance" },
+              { title: "Others on Request", description: "Custom landscaping services tailored to your needs", route: "/services/landscaping-others" }
+            ].map((service, index) => (
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <CardHeader>
+                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
+                  <CardDescription>{service.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <Link href={service.route}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                      <ArrowRight className="mr-2 h-4 w-4" />
+                      {t.learnMore}
+                    </Button>
+                  </Link>
+                </CardContent>
               </Card>
             ))}
           </div>

@@ -152,36 +152,38 @@ export default function MovingService() {
         </div>
       </section>
 
-      {/* Service Types */}
+      {/* Our Services */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold text-clentra-navy mb-4">
-              Moving Service Types
+              Our Moving Services
             </h2>
             <p className="text-lg text-gray-600 mb-6">
               Comprehensive moving solutions for all your relocation needs
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {serviceTypes.map((type, index) => (
-              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow group">
-                <div className="relative h-64">
-                  <img
-                    src={type.image}
-                    alt={type.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-4 right-4">
-                    <h3 className="text-xl font-semibold text-white mb-2">
-                      {type.title}
-                    </h3>
-                    <p className="text-white/90 text-sm">
-                      {type.description}
-                    </p>
-                  </div>
-                </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { title: "Local Residential Moves", description: "Professional local home moving services", route: "/services/local-residential-moves" },
+              { title: "Office / Business Relocations", description: "Commercial relocation with minimal downtime", route: "/services/office-business-relocations" },
+              { title: "Student Moves", description: "Affordable moving services for students", route: "/services/student-moves" },
+              { title: "Senior Relocation / Assisted Moves", description: "Specialized moving assistance for seniors", route: "/services/senior-relocation-assisted-moves" },
+              { title: "Packing, Furniture Disassembly & Reassembly", description: "Complete packing and furniture services", route: "/services/packing-furniture-services" }
+            ].map((service, index) => (
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
+                <CardHeader>
+                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
+                  <CardDescription>{service.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <Link href={service.route}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
+                      <ArrowRight className="mr-2 h-4 w-4" />
+                      {t.learnMore}
+                    </Button>
+                  </Link>
+                </CardContent>
               </Card>
             ))}
           </div>
@@ -234,7 +236,7 @@ export default function MovingService() {
             {[
               { step: "01", icon: Home, title: t.assessment || "Assessment", description: t.assessmentDesc || "Free in-home estimate and planning" },
               { step: "02", icon: Package, title: t.packing || "Packing", description: t.packingDesc || "Professional packing and preparation" },
-              { step: "03", icon: Truck, title: t.moving || "Moving", description: t.movingDesc || "Safe transport to your new location" },
+              { step: "03", icon: Truck, title: "Moving", description: t.movingDesc || "Safe transport to your new location" },
               { step: "04", icon: Check, title: t.setup || "Setup", description: t.setupDesc || "Unpacking and furniture placement" }
             ].map((phase, index) => (
               <div key={index} className="text-center">

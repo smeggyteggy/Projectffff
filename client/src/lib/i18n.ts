@@ -39,6 +39,43 @@ export interface TranslationStrings {
     title: string;
     description: string;
   };
+
+  // Moving service specific translations
+  movingProcess: string;
+  movingProcessDesc: string;
+  assessment: string;
+  assessmentDesc: string;
+  packing: string;
+  packingDesc: string;
+  movingDesc: string;
+  setup: string;
+  setupDesc: string;
+  readyToMove: string;
+  movingQuoteDesc: string;
+  freeMovingQuote: string;
+
+  // Landscaping service specific translations
+  yearRoundCare: string;
+  seasonalMaintenance: string;
+  spring: string;
+  gardenCleanup: string;
+  plantingPrep: string;
+  fertilization: string;
+  summer: string;
+  irrigationSetup: string;
+  lawnCare: string;
+  pestControl: string;
+  fall: string;
+  leafRemoval: string;
+  plantProtection: string;
+  winterPrep: string;
+  winter: string;
+  treeCare: string;
+  gardenPlanning: string;
+  hardscapeMaintenance: string;
+  transformOutdoorSpace: string;
+  landscapingConsultation: string;
+  freeConsultation: string;
   
   // About
   aboutTitle: string;
@@ -113,6 +150,7 @@ export interface TranslationStrings {
   // Footer
   companyDescription: string;
   quickLinks: string;
+  allServices: string;
   rights: string;
   licensed: string;
 
@@ -384,6 +422,43 @@ export const translations: Record<string, TranslationStrings> = {
         description: "Contact us today for a free consultation and personalized quote for your project."
       }
     },
+
+    // Moving service specific translations
+    movingProcess: "Our Moving Process",
+    movingProcessDesc: "We follow a systematic approach to ensure your move is stress-free and efficient.",
+    assessment: "Assessment",
+    assessmentDesc: "We evaluate your moving needs and provide a detailed plan.",
+    packing: "Packing",
+    packingDesc: "Professional packing using quality materials to protect your belongings.",
+    movingDesc: "Safe transportation of your items to the new location.",
+    setup: "Setup",
+    setupDesc: "Unpacking and arranging your belongings in your new space.",
+    readyToMove: "Ready to Move?",
+    movingQuoteDesc: "Contact us today for a personalized moving quote and consultation.",
+    freeMovingQuote: "Get Free Moving Quote",
+
+    // Landscaping service specific translations
+    yearRoundCare: "Year-Round Garden Care",
+    seasonalMaintenance: "Seasonal Maintenance Programs",
+    spring: "Spring",
+    gardenCleanup: "Garden Cleanup",
+    plantingPrep: "Planting Preparation",
+    fertilization: "Fertilization",
+    summer: "Summer",
+    irrigationSetup: "Irrigation Setup",
+    lawnCare: "Lawn Care",
+    pestControl: "Pest Control",
+    fall: "Fall",
+    leafRemoval: "Leaf Removal",
+    plantProtection: "Plant Protection",
+    winterPrep: "Winter Preparation",
+    winter: "Winter",
+    treeCare: "Tree Care",
+    gardenPlanning: "Garden Planning",
+    hardscapeMaintenance: "Hardscape Maintenance",
+    transformOutdoorSpace: "Transform Your Outdoor Space",
+    landscapingConsultation: "Contact us today for expert landscaping consultation and design services.",
+    freeConsultation: "Get Free Consultation",
 
     aboutPage: {
       title: "About Clentra B.V.",
@@ -685,6 +760,43 @@ export const translations: Record<string, TranslationStrings> = {
         description: "Ontdek waarom honderden klanten Clentra B.V. vertrouwen voor hun project behoeften.",
         services: "Bekijk Onze Diensten"
       }
-    }
+    },
+
+    // Moving service specific translations (Dutch)
+    movingProcess: "Ons Verhuisproces",
+    movingProcessDesc: "We volgen een systematische aanpak om ervoor te zorgen dat uw verhuis stressvrij en efficiënt verloopt.",
+    assessment: "Beoordeling",
+    assessmentDesc: "We evalueren uw verhuisbehoeften en verstrekken een gedetailleerd plan.",
+    packing: "Inpakken",
+    packingDesc: "Professioneel inpakken met kwaliteitsmaterialen om uw bezittingen te beschermen.",
+    movingDesc: "Veilig transport van uw spullen naar de nieuwe locatie.",
+    setup: "Inrichting",
+    setupDesc: "Uitpakken en arrangeren van uw bezittingen in uw nieuwe ruimte.",
+    readyToMove: "Klaar om te Verhuizen?",
+    movingQuoteDesc: "Neem vandaag contact met ons op voor een gepersonaliseerde verhuisofferte en consultatie.",
+    freeMovingQuote: "Krijg Gratis Verhuisofferte",
+
+    // Landscaping service specific translations (Dutch)
+    yearRoundCare: "Jaarrond Tuinverzorging",
+    seasonalMaintenance: "Seizoensgebonden Onderhoudsprogramma's",
+    spring: "Lente",
+    gardenCleanup: "Tuinopruiming",
+    plantingPrep: "Plantvoorbereiding",
+    fertilization: "Bemesting",
+    summer: "Zomer",
+    irrigationSetup: "Irrigatie Installatie",
+    lawnCare: "Gazonverzorging",
+    pestControl: "Ongediertebestrijding",
+    fall: "Herfst",
+    leafRemoval: "Bladverwijdering",
+    plantProtection: "Plantbescherming",
+    winterPrep: "Wintervoorbereiding",
+    winter: "Winter",
+    treeCare: "Boomverzorging",
+    gardenPlanning: "Tuinplanning",
+    hardscapeMaintenance: "Hardscape Onderhoud",
+    transformOutdoorSpace: "Transformeer Uw Buitenruimte",
+    landscapingConsultation: "Neem vandaag contact met ons op voor deskundige tuinarchitectuur consultatie en ontwerpservices.",
+    freeConsultation: "Krijg Gratis Consultatie"
   }
 };

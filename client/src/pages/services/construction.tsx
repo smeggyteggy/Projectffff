@@ -198,32 +198,38 @@ export default function ConstructionService() {
         </div>
       </section>
 
-      {/* Project Gallery */}
+      {/* Our Services */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Recent Projects
+              Our Construction Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Take a look at some of our completed construction and renovation projects
+              Comprehensive construction solutions with expert craftsmanship and attention to detail
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {projectGallery.map((project, index) => (
-              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow group">
-                <div className="relative h-64">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-4 right-4">
-                    <h3 className="text-xl font-semibold text-white mb-2">{project.title}</h3>
-                    <p className="text-white/90 text-sm">{project.description}</p>
-                  </div>
-                </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { title: "Construction Work Helpers", description: "Professional assistance for all construction projects", route: "/services/construction-work-helpers" },
+              { title: "Renovations", description: "Complete home and office renovation services", route: "/services/renovations" },
+              { title: "Painting", description: "Interior and exterior painting with premium materials", route: "/services/painting" },
+              { title: "Tiling", description: "Expert tiling for walls, floors, bathrooms, and kitchens", route: "/services/tiling" },
+              { title: "Others on Request", description: "Custom construction services tailored to your needs", route: "/services/construction-others" }
+            ].map((service, index) => (
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <CardHeader>
+                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
+                  <CardDescription>{service.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <Link href={service.route}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                      <ArrowRight className="mr-2 h-4 w-4" />
+                      {t.learnMore}
+                    </Button>
+                  </Link>
+                </CardContent>
               </Card>
             ))}
           </div>
