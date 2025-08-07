@@ -93,6 +93,26 @@ button span {
   opacity: 1 !important;
 }
 
+/* Additional button text fixes for outline variants */
+button[data-variant="outline"] {
+  color: currentColor !important;
+}
+
+button[data-variant="outline"]:hover {
+  color: currentColor !important;
+}
+
+/* Ensure all text is visible */
+.btn-text-visible {
+  color: inherit !important;
+  opacity: 1 !important;
+}
+
+.btn-text-visible * {
+  color: inherit !important;
+  opacity: 1 !important;
+}
+
 /* Specific button variant fixes */
 .bg-clentra-accent {
   color: white !important;
@@ -486,30 +506,7 @@ button:hover {
   color: white !important;
 }
 
-.hero-section {
-  position: relative;
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-  overflow: hidden;
-}
-
-.hero-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(255, 135, 135, 0.3) 0%, transparent 50%),
-    radial-gradient(circle at 40% 40%, rgba(120, 119, 198, 0.2) 0%, transparent 50%);
-  z-index: 1;
-}
-
-.hero-section > * {
-  position: relative;
-  z-index: 2;
-}
+/* Hero section styles removed from home page */
 
 .ready-to-start-section {
   background-color: #1a1a2e !important;
