@@ -77,6 +77,7 @@
 button {
   color: currentColor !important;
   text-shadow: none !important;
+  font-weight: 500 !important;
 }
 
 button:hover {
@@ -85,6 +86,11 @@ button:hover {
 
 button * {
   color: inherit !important;
+}
+
+button span {
+  color: inherit !important;
+  opacity: 1 !important;
 }
 
 /* Specific button variant fixes */
@@ -139,6 +145,11 @@ button * {
   color: white !important;
 }
 
+/* Additional button text fixes */
+button[variant="outline"] {
+  border: 2px solid currentColor !important;
+}
+
 /* Ensure text is always visible */
 * {
   transition: all 0.2s ease;
@@ -147,6 +158,7 @@ button * {
 /* Remove any conflicting text colors */
 button span, button svg {
   color: inherit !important;
+  opacity: 1 !important;
 }
 
 /* Language switching animation */

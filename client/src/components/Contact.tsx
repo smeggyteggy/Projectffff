@@ -1,8 +1,9 @@
+
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Phone, Mail, MapPin, Clock, Star, Quote } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Star, Quote, Shield, Award, Users, CheckCircle } from "lucide-react";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -12,7 +13,7 @@ export default function Contact() {
       id: 1,
       name: "Maria van der Berg",
       role: "Homeowner",
-      image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=200&h=200&q=80",
+      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
       text: "Clentra transformed our home with their excellent construction work. Professional, reliable, and the quality exceeded our expectations!"
     },
@@ -50,6 +51,29 @@ export default function Contact() {
     }
   ];
 
+  const trustFeatures = [
+    {
+      icon: Shield,
+      title: "Fully Licensed & Insured",
+      description: "Complete protection for your peace of mind"
+    },
+    {
+      icon: Award,
+      title: "5-Star Rated Service",
+      description: "Consistently excellent customer satisfaction"
+    },
+    {
+      icon: Users,
+      title: "Experienced Professionals",
+      description: "Years of expertise across all service areas"
+    },
+    {
+      icon: CheckCircle,
+      title: "Satisfaction Guarantee",
+      description: "We stand behind our work 100%"
+    }
+  ];
+
   return (
     <section id="contact" className="py-20 bg-gradient-to-br from-gray-50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -62,7 +86,7 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Testimonials Grid */}
+        {/* Testimonials Grid with Diamond Shapes */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {testimonials.map((testimonial) => (
             <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group">
@@ -79,7 +103,7 @@ export default function Contact() {
 
                 <div className="flex items-center gap-4">
                   <div className="relative">
-                    <div className="w-12 h-12 rounded-full overflow-hidden transform rotate-45 border-2 border-clentra-accent">
+                    <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
                       <img
                         src={testimonial.image}
                         alt={testimonial.name}
@@ -98,58 +122,32 @@ export default function Contact() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Contact Information */}
+          {/* Trust Building Section */}
           <div>
             <h3 className="text-2xl font-semibold text-clentra-navy mb-8">
-              Get In Touch
+              Why Choose Clentra?
             </h3>
 
             <div className="space-y-6">
-              <Card className="glass-card hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-clentra-accent p-3 rounded-full">
-                      <Phone className="h-6 w-6 text-white" />
+              {trustFeatures.map((feature, index) => (
+                <Card key={index} className="glass-card hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-clentra-accent p-3 rounded-full">
+                        <feature.icon className="h-6 w-6 text-white" />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{feature.title}</h4>
+                        <p className="text-gray-700">{feature.description}</p>
+                      </div>
                     </div>
-                    <div>
-                      <h4 className="font-semibold text-clentra-navy">Call Us</h4>
-                      <p className="text-gray-700">{t.contactInfo?.phone || "+31 20 123 4567"}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card className="glass-card hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-clentra-orange p-3 rounded-full">
-                      <Mail className="h-6 w-6 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-clentra-navy">Email Us</h4>
-                      <p className="text-gray-700">{t.contactInfo?.email || "info@clentra.nl"}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card className="glass-card hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-clentra-navy p-3 rounded-full">
-                      <MapPin className="h-6 w-6 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-clentra-navy">Visit Us</h4>
-                      <p className="text-gray-700">{t.contactInfo?.location || "Amsterdam, Netherlands"}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </div>
 
-          {/* Business Hours & CTA */}
+          {/* Contact Information & Business Hours */}
           <div>
             <Card className="glass-card hover:shadow-lg transition-shadow mb-8">
               <CardHeader>
@@ -167,18 +165,62 @@ export default function Contact() {
               </CardContent>
             </Card>
 
+            <div className="space-y-4 mb-8">
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-accent p-3 rounded-full">
+                      <Phone className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Call Us</h4>
+                      <p className="text-gray-700">+31 20 123 4567</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-orange p-3 rounded-full">
+                      <Mail className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Email Us</h4>
+                      <p className="text-gray-700">info@clentra.nl</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-navy p-3 rounded-full">
+                      <MapPin className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Visit Us</h4>
+                      <p className="text-gray-700">Amsterdam, Netherlands</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+
             <Card className="glass-card bg-gradient-to-r from-clentra-accent to-clentra-orange text-white shadow-2xl">
               <CardContent className="p-8 text-center">
                 <h3 className="text-2xl font-bold mb-4 text-white">Ready to Start Your Project?</h3>
                 <p className="text-lg mb-6 text-white/90">Contact us today for a free consultation and detailed quote.</p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link href="/contact">
-                    <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 text-clentra-navy">
+                    <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold">
                       Get Free Quote
                     </Button>
                   </Link>
                   <Link href="/services">
-                    <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy border-white text-white">
+                    <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy border-white font-semibold">
                       View Our Services
                     </Button>
                   </Link>

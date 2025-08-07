@@ -58,7 +58,7 @@ export default function Services() {
       <Header />
       
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
-        <div className="absolute inset-0 bg-clentra-navy/90 backdrop-blur-sm"></div>
+        <div className="absolute inset-0 bg-clentra-navy/90 backdrop-blur-sm glass-card-dark"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
@@ -84,7 +84,7 @@ export default function Services() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {mainServices && mainServices.map((service, index) => (
+            {mainServices.map((service, index) => (
               <Card key={service.id} className="overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-300 group">
                 <div className="relative h-64">
                   <img
@@ -159,19 +159,19 @@ export default function Services() {
       <section className="py-16 bg-gradient-to-r from-clentra-accent to-clentra-orange">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.servicesPage.cta.title}
+            Ready to Start Your Project?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.servicesPage.cta.description}
+            Contact us today for a free consultation and detailed quote for your service needs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 px-8 py-3">
-                {t.getQuote}
+              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 px-8 py-3 font-semibold">
+                Get Free Quote
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-3">
-              {t.urgentService.callNow}: {t.contactInfo.phone}
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-3 font-semibold">
+              Call Now: +31 20 123 4567
             </Button>
           </div>
         </div>
