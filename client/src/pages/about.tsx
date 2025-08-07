@@ -69,7 +69,7 @@ export default function About() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="absolute inset-0 hero-glass-bg"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -82,15 +82,15 @@ export default function About() {
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-4 py-2">
-                <Award className="h-4 w-4 mr-2" />
+                <Award className="h-4 w-4 mr-2 text-white" />
                 {t.aboutPage.badges.certified}
               </Badge>
               <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-4 py-2">
-                <Shield className="h-4 w-4 mr-2" />
+                <Shield className="h-4 w-4 mr-2 text-white" />
                 {t.aboutPage.badges.insured}
               </Badge>
               <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-4 py-2">
-                <Star className="h-4 w-4 mr-2" />
+                <Star className="h-4 w-4 mr-2 text-white" />
                 {t.aboutPage.badges.rated}
               </Badge>
             </div>

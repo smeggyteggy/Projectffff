@@ -509,7 +509,11 @@ button:hover {
 /* Hero section styles removed from home page */
 
 .ready-to-start-section {
-  background-color: #1a1a2e !important;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important;
+  color: white !important;
+}
+
+.ready-to-start-section * {
   color: white !important;
 }
 
@@ -523,8 +527,28 @@ button:hover {
 
 .ready-to-start-section .bg-clentra-navy {
   background-color: #ff8c42 !important;
+  color: white !important;
 }
 
 .ready-to-start-section .text-clentra-navy {
   color: white !important;
+}
+
+.ready-to-start-section button {
+  color: white !important;
+}
+
+.ready-to-start-section button:hover {
+  color: inherit !important;
+}
+
+/* Fix stats section font consistency */
+.stats-section .stat-number {
+  font-size: 2.5rem !important;
+  font-weight: 700 !important;
+}
+
+.stats-section .stat-label {
+  font-size: 1rem !important;
+  font-weight: 500 !important;
 }

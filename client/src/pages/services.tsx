@@ -2,7 +2,7 @@ import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Building2, Sparkles, Home, Truck, ArrowRight, Check, Star } from "lucide-react";
+import { Building2, Sparkles, Home, Truck, ArrowRight, Check, Star, Phone, Mail } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -57,31 +57,22 @@ export default function Services() {
     <div className="min-h-screen">
       <Header />
 
+      {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="absolute inset-0 hero-glass-bg"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
+          <div className="text-center mb-16">
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
               {t.servicesPage.title}
             </h1>
-            <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">
+            <p className="text-xl text-white/90 max-w-3xl mx-auto">
               {t.servicesPage.subtitle}
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              {mainServices.map((service) => (
-                <Link key={service.id} href={`/services/${service.id}`}>
-                  <Button className="glass-card text-white hover:bg-white/20 border-white/30">
-                    <service.icon className="h-5 w-5 mr-2" />
-                    {service.title}
-                  </Button>
-                </Link>
-              ))}
-            </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {mainServices.map((service, index) => (
@@ -156,29 +147,33 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="py-16 gradient-section">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Start Your Project?
-          </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for a free consultation and detailed quote for your service needs.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact">
-              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 px-8 py-3 font-semibold btn-text-fix">
-                Get Free Quote
+      {/* Ready to Get Started Section */}
+      <section className="ready-to-start-section py-20">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-4xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              Ready to Get Started?
+            </h2>
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+              Contact us today for a free consultation and detailed quote for your project needs.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-6 justify-center">
+              <Link href="/contact">
+                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg btn-text-visible">
+                  <Phone className="h-5 w-5 mr-2" />
+                  <span className="text-white">Get Free Quote</span>
+                </Button>
+              </Link>
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg btn-text-visible">
+                <Mail className="h-5 w-5 mr-2" />
+                <span className="text-white hover:text-clentra-navy">Learn More</span>
               </Button>
-            </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-3 font-semibold btn-text-fix">
-              Call Now: +31 20 123 4567
-            </Button>
+            </div>
           </div>
         </div>
       </section>
 
       <Footer />
-      <ScrollToTop />
     </div>
   );
 }
