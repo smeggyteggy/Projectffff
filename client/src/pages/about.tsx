@@ -246,7 +246,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="py-16 bg-gradient-to-r from-clentra-navy to-clentra-light-navy">
+      <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Ready to Work Together?
@@ -256,13 +256,13 @@ export default function About() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/services">
-              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold btn-text-visible">
-                <span className="text-clentra-navy">View Our Services</span>
+              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold">
+                <span className="text-clentra-navy font-semibold">View Our Services</span>
               </Button>
             </Link>
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold btn-text-visible">
-                <span className="text-white hover:text-clentra-navy">Get Free Quote</span>
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold">
+                <span className="text-white font-semibold">Get Free Quote</span>
               </Button>
             </Link>
           </div>

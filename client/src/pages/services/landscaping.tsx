@@ -93,9 +93,9 @@ export default function LandscapingService() {
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-emerald-700 px-8 py-4">
-                <Trees className="h-5 w-5 mr-2" />
-                View Portfolio
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-emerald-700 px-8 py-4 font-semibold">
+                <Trees className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">View Portfolio</span>
               </Button>
             </div>
           </div>
@@ -128,8 +128,8 @@ export default function LandscapingService() {
                   </Button>
                 </Link>
                 <Link href="/about">
-                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white">
-                    Learn More
+                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                    <span className="text-clentra-navy font-semibold">Learn More</span>
                   </Button>
                 </Link>
               </div>

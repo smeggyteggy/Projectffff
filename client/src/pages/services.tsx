@@ -135,8 +135,8 @@ export default function Services() {
                       </Button>
                     </Link>
                     <Link href="/contact">
-                      <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white">
-                        {t.getQuote}
+                      <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                        <span className="text-clentra-navy font-semibold">{t.getQuote}</span>
                       </Button>
                     </Link>
                   </div>
@@ -148,7 +148,7 @@ export default function Services() {
       </section>
 
       {/* Ready to Get Started Section */}
-      <section className="ready-to-start-section py-20">
+      <section className="py-20 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
@@ -159,14 +159,14 @@ export default function Services() {
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg btn-text-visible">
-                  <Phone className="h-5 w-5 mr-2" />
-                  <span className="text-white">Get Free Quote</span>
+                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg">
+                  <Phone className="h-5 w-5 mr-2 text-white" />
+                  <span className="text-white font-semibold">Get Free Quote</span>
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg btn-text-visible">
-                <Mail className="h-5 w-5 mr-2" />
-                <span className="text-white hover:text-clentra-navy">Learn More</span>
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg">
+                <Mail className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Learn More</span>
               </Button>
             </div>
           </div>

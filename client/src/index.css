@@ -526,7 +526,7 @@ button:hover {
 /* Hero section styles removed from home page */
 
 .ready-to-start-section {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important;
+  background: var(--clentra-navy) !important;
   color: white !important;
 }
 

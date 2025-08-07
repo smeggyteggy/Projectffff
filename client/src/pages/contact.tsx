@@ -58,10 +58,10 @@ export default function Contact() {
                 size="lg" 
                 variant="outline" 
                 onClick={handleEmailUs}
-                className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4"
+                className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold"
               >
-                <Mail className="h-5 w-5 mr-2" />
-                Email Us
+                <Mail className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Email Us</span>
               </Button>
             </div>
           </div>

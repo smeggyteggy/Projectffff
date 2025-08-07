@@ -93,14 +93,14 @@ export default function Services() {
                     </div>
                   ))}
                 </div>
-                <Link href={service.href}>
+                <Link href={`/services/${service.id}`}>
                   <Button
                     variant="outline"
-                    className="w-full mt-6 border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white"
+                    className="w-full mt-6 border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold"
                     data-testid={`button-learn-more-${service.title.toLowerCase()}`}
                   >
-                    {t.learnMore}
-                    <ArrowRight className="ml-2 h-4 w-4" />
+                    <span className="text-clentra-navy font-semibold">{t.learnMore}</span>
+                    <ArrowRight className="ml-2 h-4 w-4 text-clentra-navy" />
                   </Button>
                 </Link>
               </div>

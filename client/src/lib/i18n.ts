@@ -271,7 +271,7 @@ export const translations: Record<string, TranslationStrings> = {
     stats: {
       projects: "500+ Projects",
       clients: "200+ Happy Clients",
-      years: "5+ Years"
+      years: "10+ Years"
     },
     
     contactTitle: "Get Your Free Quote",
@@ -509,7 +509,7 @@ export const translations: Record<string, TranslationStrings> = {
     stats: {
       projects: "500+ Projecten",
       clients: "200+ Tevreden Klanten",
-      years: "5+ Jaar"
+      years: "10+ Jaar"
     },
     
     contactTitle: "Krijg Uw Gratis Offerte",
