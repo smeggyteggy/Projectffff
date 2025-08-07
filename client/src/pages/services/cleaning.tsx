@@ -13,7 +13,7 @@ export default function CleaningService() {
 
   const cleaningServices = [
     "Regular House Cleaning",
-    "Deep Cleaning Services", 
+    "Deep Cleaning Services",
     "Office Cleaning",
     "Post-Construction Cleanup",
     "Window Cleaning",
@@ -71,7 +71,7 @@ export default function CleaningService() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -81,7 +81,7 @@ export default function CleaningService() {
               Professional Cleaning Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              {t.cleaning.title}
+              {typeof t.cleaning.title === 'string' ? t.cleaning.title : 'Cleaning Services'}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
               Professional cleaning services for homes and businesses across the Netherlands. Reliable, thorough, and eco-friendly.

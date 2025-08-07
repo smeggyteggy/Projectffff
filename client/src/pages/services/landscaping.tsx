@@ -13,7 +13,7 @@ export default function LandscapingService() {
 
   const landscapingServices = [
     "Garden Design & Planning",
-    "Lawn Installation & Care", 
+    "Lawn Installation & Care",
     "Tree & Shrub Planting",
     "Irrigation Systems",
     "Outdoor Lighting",
@@ -71,7 +71,7 @@ export default function LandscapingService() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -81,7 +81,7 @@ export default function LandscapingService() {
               Professional Landscaping Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              {t.landscaping.title}
+              {typeof t.landscaping.title === 'string' ? t.landscaping.title : 'Landscaping Services'}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
               Transform your outdoor space with our professional landscaping and garden design services throughout the Netherlands.

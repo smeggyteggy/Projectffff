@@ -58,9 +58,7 @@ export default function Services() {
       <Header />
       
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
-        </div>
+        <div className="absolute inset-0 bg-gradient-to-br from-clentra-navy/95 to-clentra-navy/85 backdrop-blur-sm"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
@@ -86,7 +84,7 @@ export default function Services() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {mainServices?.map((service, index) => (
+            {mainServices && mainServices.map((service, index) => (
               <Card key={service.id} className="overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-300 group">
                 <div className="relative h-64">
                   <img

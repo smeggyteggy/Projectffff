@@ -13,7 +13,7 @@ export default function ConstructionService() {
 
   const constructionServices = [
     "Kitchen Renovations",
-    "Bathroom Remodeling", 
+    "Bathroom Remodeling",
     "Home Extensions",
     "Roofing & Repairs",
     "Flooring Installation",
@@ -71,7 +71,7 @@ export default function ConstructionService() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -81,7 +81,7 @@ export default function ConstructionService() {
               Premium Construction Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              {t.construction.title}
+              {typeof t.construction.title === 'string' ? t.construction.title : 'Construction Services'}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
               Professional construction and renovation services for residential and commercial projects in the Netherlands.
@@ -223,7 +223,7 @@ export default function ConstructionService() {
               {t.constructionProcess || "Our Construction Process"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              {t.processDescription || "From consultation to completion, we ensure a smooth and professional experience"}
+              {typeof t.processDescription === 'string' ? t.processDescription : 'Professional construction services'}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">

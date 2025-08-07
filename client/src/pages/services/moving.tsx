@@ -13,7 +13,7 @@ export default function MovingService() {
 
   const movingServices = [
     "Residential Moving",
-    "Commercial Relocation", 
+    "Commercial Relocation",
     "Local & Long Distance",
     "Packing Services",
     "Storage Solutions",
@@ -71,7 +71,7 @@ export default function MovingService() {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -156,12 +156,12 @@ export default function MovingService() {
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Complete Moving Solutions
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From residential moves to commercial relocations, we handle every aspect of your move
-            </p>
+            <CardTitle className="text-3xl font-bold text-clentra-navy mb-4">
+              {typeof t.moving.title === 'string' ? t.moving.title : 'Moving Services'}
+            </CardTitle>
+            <CardDescription className="text-lg mb-6">
+              {typeof t.moving.description === 'string' ? t.moving.description : 'Professional moving services'}
+            </CardDescription>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {serviceTypes.map((type, index) => (
