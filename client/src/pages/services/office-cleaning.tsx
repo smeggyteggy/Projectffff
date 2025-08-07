@@ -39,7 +39,12 @@ export default function OfficeCleaningService() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
+      <section className="relative pt-32 pb-20 overflow-hidden text-white"
+        style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
