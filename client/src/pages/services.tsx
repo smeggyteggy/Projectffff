@@ -14,40 +14,40 @@ export default function Services() {
     {
       id: "construction",
       icon: Building2,
-      title: t.construction.title,
-      description: t.servicesPage.construction.description,
-      services: t.construction.services,
-      features: t.servicesPage.construction.features,
+      title: t.construction?.title || "Construction",
+      description: t.servicesPage?.construction?.description || "Professional construction services",
+      services: t.construction?.services || ["Renovations", "New Construction", "Repairs"],
+      features: t.servicesPage?.construction?.features || ["Quality Work", "Licensed", "Insured"],
       image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-blue-500"
     },
     {
       id: "cleaning",
       icon: Sparkles,
-      title: t.cleaning.title,
-      description: t.servicesPage.cleaning.description,
-      services: t.cleaning.services,
-      features: t.servicesPage.cleaning.features,
+      title: t.cleaning?.title || "Cleaning",
+      description: t.servicesPage?.cleaning?.description || "Professional cleaning services",
+      services: t.cleaning?.services || ["House Cleaning", "Office Cleaning", "Deep Cleaning"],
+      features: t.servicesPage?.cleaning?.features || ["Eco-Friendly", "Reliable", "Thorough"],
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-green-500"
     },
     {
       id: "landscaping",
       icon: Home,
-      title: t.landscaping.title,
-      description: t.servicesPage.landscaping.description,
-      services: t.landscaping.services,
-      features: t.servicesPage.landscaping.features,
+      title: t.landscaping?.title || "Landscaping",
+      description: t.servicesPage?.landscaping?.description || "Professional landscaping services",
+      services: t.landscaping?.services || ["Garden Design", "Lawn Care", "Tree Services"],
+      features: t.servicesPage?.landscaping?.features || ["Creative Design", "Sustainable", "Maintenance"],
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-emerald-500"
     },
     {
       id: "moving",
       icon: Truck,
-      title: t.moving.title,
-      description: t.servicesPage.moving.description,
-      services: t.moving.services,
-      features: t.servicesPage.moving.features,
+      title: t.moving?.title || "Moving",
+      description: t.servicesPage?.moving?.description || "Professional moving services",
+      services: t.moving?.services || ["Local Moving", "Long Distance", "Packing"],
+      features: t.servicesPage?.moving?.features || ["Careful Handling", "Fast Service", "Affordable"],
       image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-orange-500"
     }
@@ -58,7 +58,7 @@ export default function Services() {
       <Header />
       
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-clentra-navy/95 to-clentra-navy/85 backdrop-blur-sm"></div>
+        <div className="absolute inset-0 bg-clentra-navy/90 backdrop-blur-sm"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
@@ -115,7 +115,7 @@ export default function Services() {
                   <div className="mb-6">
                     <h4 className="font-semibold text-gray-900 mb-3">{t.servicesPage.availableServices}:</h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      {service.services.map((item, idx) => (
+                      {service.services && service.services.map((item, idx) => (
                         <div key={idx} className="flex items-center gap-2">
                           <Check className="h-4 w-4 text-green-500" />
                           <span className="text-sm text-gray-700">{item}</span>
@@ -127,7 +127,7 @@ export default function Services() {
                   <div className="mb-6">
                     <h4 className="font-semibold text-gray-900 mb-3">{t.servicesPage.keyFeatures}:</h4>
                     <div className="grid grid-cols-1 gap-2">
-                      {service.features.map((feature, idx) => (
+                      {service.features && service.features.map((feature, idx) => (
                         <div key={idx} className="flex items-center gap-2">
                           <div className="w-2 h-2 bg-clentra-accent rounded-full"></div>
                           <span className="text-sm text-gray-700">{feature}</span>

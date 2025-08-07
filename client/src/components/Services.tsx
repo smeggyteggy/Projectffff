@@ -6,42 +6,43 @@ import { Link } from "wouter";
 export default function Services() {
   const { t } = useLanguage();
 
-  const scrollToContact = () => {
-    const element = document.getElementById("contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   const services = [
     {
+      id: "construction",
       icon: Building2,
-      title: t.construction.title,
-      description: t.construction.description,
-      image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
-      href: "/services/construction"
+      title: t.construction?.title || "Construction",
+      description: t.construction?.description || "Professional construction services",
+      services: t.construction?.services || ["Renovations", "New Construction", "Repairs"],
+      image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&h=600&q=80",
+      color: "bg-blue-500"
     },
     {
+      id: "cleaning",
       icon: Sparkles,
-      title: t.cleaning.title,
-      description: t.cleaning.description,
+      title: t.cleaning?.title || "Cleaning",
+      description: t.cleaning?.description || "Professional cleaning services",
+      services: t.cleaning?.services || ["House Cleaning", "Office Cleaning", "Deep Cleaning"],
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
-      href: "/services/cleaning"
+      color: "bg-green-500"
     },
     {
+      id: "landscaping",
       icon: Home,
-      title: t.landscaping.title,
-      description: t.landscaping.description,
+      title: t.landscaping?.title || "Landscaping",
+      description: t.landscaping?.description || "Professional landscaping services",
+      services: t.landscaping?.services || ["Garden Design", "Lawn Care", "Tree Services"],
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
-      href: "/services/landscaping"
+      color: "bg-emerald-500"
     },
     {
+      id: "moving",
       icon: Truck,
-      title: t.moving.title,
-      description: t.moving.description,
+      title: t.moving?.title || "Moving",
+      description: t.moving?.description || "Professional moving services",
+      services: t.moving?.services || ["Local Moving", "Long Distance", "Packing"],
       image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
-      href: "/services/moving"
-    },
+      color: "bg-orange-500"
+    }
   ];
 
   return (
@@ -76,7 +77,7 @@ export default function Services() {
                   <service.icon className="h-8 w-8 text-white" />
                 </div>
               </div>
-              
+
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
                   {service.title}
@@ -84,10 +85,18 @@ export default function Services() {
                 <p className="text-gray-600 mb-6">
                   {service.description}
                 </p>
+                <div className="space-y-3">
+                  {service.services && service.services.map((item, idx) => (
+                    <div key={idx} className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-clentra-accent rounded-full"></div>
+                      <span className="text-sm text-gray-700">{item}</span>
+                    </div>
+                  ))}
+                </div>
                 <Link href={service.href}>
                   <Button
                     variant="outline"
-                    className="w-full border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white"
+                    className="w-full mt-6 border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white"
                     data-testid={`button-learn-more-${service.title.toLowerCase()}`}
                   >
                     {t.learnMore}

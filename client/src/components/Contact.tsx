@@ -1,261 +1,190 @@
 import { useLanguage } from "@/hooks/useLanguage";
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { useForm } from "react-hook-form";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
-import { z } from "zod";
-import { Phone, Mail, MapPin, Clock, AlertCircle } from "lucide-react";
-import { useToast } from "@/hooks/use-toast";
-
-const contactSchema = z.object({
-  firstName: z.string().min(2, "First name is required"),
-  lastName: z.string().min(2, "Last name is required"),
-  email: z.string().email("Please enter a valid email"),
-  phone: z.string().min(10, "Please enter a valid phone number"),
-  service: z.string().min(1, "Please select a service"),
-  message: z.string().min(10, "Please enter your message (minimum 10 characters)"),
-});
-
-type ContactFormData = z.infer<typeof contactSchema>;
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Phone, Mail, MapPin, Clock, Star, Quote } from "lucide-react";
 
 export default function Contact() {
   const { t } = useLanguage();
-  const { toast } = useToast();
 
-  const form = useForm<ContactFormData>({
-    resolver: zodResolver(contactSchema),
-    defaultValues: {
-      firstName: "",
-      lastName: "",
-      email: "",
-      phone: "",
-      service: "",
-      message: "",
+  const testimonials = [
+    {
+      id: 1,
+      name: "Maria van der Berg",
+      role: "Homeowner",
+      image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=200&h=200&q=80",
+      rating: 5,
+      text: "Clentra transformed our home with their excellent construction work. Professional, reliable, and the quality exceeded our expectations!"
     },
-  });
-
-  const onSubmit = async (data: ContactFormData) => {
-    try {
-      console.log("Form submitted:", data);
-      toast({
-        title: "Message Sent!",
-        description: "We'll get back to you within 24 hours.",
-      });
-      form.reset();
-    } catch (error) {
-      toast({
-        title: "Error",
-        description: "Failed to send message. Please try again.",
-        variant: "destructive",
-      });
+    {
+      id: 2,
+      name: "Jan Bakker",
+      role: "Business Owner",
+      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&h=200&q=80",
+      rating: 5,
+      text: "Their cleaning service is outstanding. My office has never looked better. The team is thorough and always on time."
+    },
+    {
+      id: 3,
+      name: "Sophie de Vries",
+      role: "Property Manager",
+      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&h=200&q=80",
+      rating: 5,
+      text: "From moving to landscaping, Clentra handles all our property needs. One call, multiple services - it's that simple!"
+    },
+    {
+      id: 4,
+      name: "Erik Jansen",
+      role: "Homeowner",
+      image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&h=200&q=80",
+      rating: 5,
+      text: "Their landscaping team created our dream garden. Beautiful design, quality work, and excellent customer service throughout."
+    },
+    {
+      id: 5,
+      name: "Lisa Vermeer",
+      role: "Restaurant Owner",
+      image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80",
+      rating: 5,
+      text: "Helped us relocate our restaurant efficiently. Professional moving service with care for our equipment. Highly recommended!"
     }
-  };
+  ];
 
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-20 bg-gradient-to-br from-gray-50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            {t.contactTitle}
+          <h2 className="text-4xl md:text-5xl font-bold text-clentra-navy mb-4">
+            What Our Clients Say
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            {t.contactDescription}
+            Don't just take our word for it - hear from our satisfied customers across the Netherlands
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {/* Contact Info */}
-          <div className="lg:col-span-1 space-y-8">
-            <div className="card p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                {t.contactInfo.title}
-              </h3>
-              
-              <div className="space-y-6">
-                <div className="flex items-start space-x-4">
-                  <Phone className="h-6 w-6 text-clentra-accent mt-1" />
-                  <div>
-                    <div className="font-semibold text-gray-900">Phone</div>
-                    <div className="text-gray-600">{t.contactInfo.phone}</div>
-                  </div>
+        {/* Testimonials Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          {testimonials.map((testimonial) => (
+            <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group">
+              <CardContent className="p-6">
+                <div className="flex items-center gap-1 mb-4">
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                  ))}
                 </div>
-                
-                <div className="flex items-start space-x-4">
-                  <Mail className="h-6 w-6 text-clentra-accent mt-1" />
-                  <div>
-                    <div className="font-semibold text-gray-900">Email</div>
-                    <div className="text-gray-600">{t.contactInfo.email}</div>
-                  </div>
-                </div>
-                
-                <div className="flex items-start space-x-4">
-                  <MapPin className="h-6 w-6 text-clentra-accent mt-1" />
-                  <div>
-                    <div className="font-semibold text-gray-900">Location</div>
-                    <div className="text-gray-600">{t.contactInfo.location}</div>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <div className="card p-8">
-              <h3 className="text-xl font-bold text-gray-900 mb-4">
-                {t.businessHours.title}
-              </h3>
-              <div className="space-y-2">
-                <div className="flex justify-between">
-                  <span className="text-gray-600">{t.businessHours.weekdays}</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-gray-600">{t.businessHours.saturday}</span>
-                </div>
-                <div className="flex justify-between">
-                  <span className="text-gray-600">{t.businessHours.sunday}</span>
-                </div>
-              </div>
-            </div>
+                <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
 
-            <div className="card p-8 bg-red-50 border-red-200">
-              <div className="flex items-start space-x-3">
-                <AlertCircle className="h-6 w-6 text-red-600 mt-1" />
-                <div>
-                  <h3 className="text-lg font-bold text-red-900 mb-2">
-                    {t.urgentService.title}
-                  </h3>
-                  <p className="text-red-700 mb-4">{t.urgentService.description}</p>
-                  <Button
-                    className="bg-red-600 hover:bg-red-700 text-white"
-                    data-testid="button-call-now"
-                  >
-                    {t.urgentService.callNow}
-                  </Button>
+                <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+
+                <div className="flex items-center gap-4">
+                  <div className="relative">
+                    <div className="w-12 h-12 rounded-full overflow-hidden transform rotate-45 border-2 border-clentra-accent">
+                      <img
+                        src={testimonial.image}
+                        alt={testimonial.name}
+                        className="w-full h-full object-cover transform -rotate-45 scale-150"
+                      />
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                    <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                  </div>
                 </div>
-              </div>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Contact Information */}
+          <div>
+            <h3 className="text-2xl font-semibold text-clentra-navy mb-8">
+              Get In Touch
+            </h3>
+
+            <div className="space-y-6">
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-accent p-3 rounded-full">
+                      <Phone className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Call Us</h4>
+                      <p className="text-gray-700">{t.contactInfo?.phone || "+31 20 123 4567"}</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-orange p-3 rounded-full">
+                      <Mail className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Email Us</h4>
+                      <p className="text-gray-700">{t.contactInfo?.email || "info@clentra.nl"}</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card className="glass-card hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-4">
+                    <div className="bg-clentra-navy p-3 rounded-full">
+                      <MapPin className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">Visit Us</h4>
+                      <p className="text-gray-700">{t.contactInfo?.location || "Amsterdam, Netherlands"}</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
 
-          {/* Contact Form */}
-          <div className="lg:col-span-2">
-            <div className="card p-8">
-              <Form {...form}>
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <FormField
-                      control={form.control}
-                      name="firstName"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>{t.form.firstName}</FormLabel>
-                          <FormControl>
-                            <Input {...field} data-testid="input-first-name" />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <FormField
-                      control={form.control}
-                      name="lastName"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>{t.form.lastName}</FormLabel>
-                          <FormControl>
-                            <Input {...field} data-testid="input-last-name" />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                  </div>
+          {/* Business Hours & CTA */}
+          <div>
+            <Card className="glass-card hover:shadow-lg transition-shadow mb-8">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2 text-clentra-navy">
+                  <Clock className="h-5 w-5" />
+                  Business Hours
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-2">
+                  <p className="text-gray-700">Monday - Friday: 8:00 AM - 6:00 PM</p>
+                  <p className="text-gray-700">Saturday: 9:00 AM - 4:00 PM</p>
+                  <p className="text-gray-700">Sunday: Emergency Services Only</p>
+                </div>
+              </CardContent>
+            </Card>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <FormField
-                      control={form.control}
-                      name="email"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>{t.form.email}</FormLabel>
-                          <FormControl>
-                            <Input type="email" {...field} data-testid="input-email" />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                    <FormField
-                      control={form.control}
-                      name="phone"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>{t.form.phone}</FormLabel>
-                          <FormControl>
-                            <Input type="tel" {...field} data-testid="input-phone" />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-                  </div>
-
-                  <FormField
-                    control={form.control}
-                    name="service"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>{t.form.service}</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
-                          <FormControl>
-                            <SelectTrigger data-testid="select-service">
-                              <SelectValue placeholder={t.form.servicePlaceholder} />
-                            </SelectTrigger>
-                          </FormControl>
-                          <SelectContent>
-                            <SelectItem value="construction">{t.services_options.construction}</SelectItem>
-                            <SelectItem value="cleaning">{t.services_options.cleaning}</SelectItem>
-                            <SelectItem value="landscaping">{t.services_options.landscaping}</SelectItem>
-                            <SelectItem value="moving">{t.services_options.moving}</SelectItem>
-                            <SelectItem value="multiple">{t.services_options.multiple}</SelectItem>
-                          </SelectContent>
-                        </Select>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-
-                  <FormField
-                    control={form.control}
-                    name="message"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>{t.form.message}</FormLabel>
-                        <FormControl>
-                          <Textarea
-                            placeholder={t.form.messagePlaceholder}
-                            className="resize-none h-32"
-                            {...field}
-                            data-testid="textarea-message"
-                          />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-
-                  <Button
-                    type="submit"
-                    className="w-full bg-clentra-navy hover:bg-clentra-light-navy text-white py-3 text-lg"
-                    disabled={form.formState.isSubmitting}
-                    data-testid="button-send-message"
-                  >
-                    {form.formState.isSubmitting ? "Sending..." : t.form.sendMessage}
-                  </Button>
-                </form>
-              </Form>
-            </div>
+            <Card className="glass-card bg-gradient-to-r from-clentra-accent to-clentra-orange text-white shadow-2xl">
+              <CardContent className="p-8 text-center">
+                <h3 className="text-2xl font-bold mb-4 text-white">Ready to Start Your Project?</h3>
+                <p className="text-lg mb-6 text-white/90">Contact us today for a free consultation and detailed quote.</p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Link href="/contact">
+                    <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 text-clentra-navy">
+                      Get Free Quote
+                    </Button>
+                  </Link>
+                  <Link href="/services">
+                    <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy border-white text-white">
+                      View Our Services
+                    </Button>
+                  </Link>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </div>
