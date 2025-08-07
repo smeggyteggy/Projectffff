@@ -113,6 +113,11 @@ button[data-variant="outline"]:hover {
   opacity: 1 !important;
 }
 
+.btn-text-visible span {
+  color: inherit !important;
+  opacity: 1 !important;
+}
+
 /* Specific button variant fixes */
 .bg-clentra-accent {
   color: white !important;
@@ -146,6 +151,14 @@ button[data-variant="outline"]:hover {
   color: var(--clentra-navy) !important;
 }
 
+.bg-white span {
+  color: var(--clentra-navy) !important;
+}
+
+.bg-white:hover span {
+  color: var(--clentra-navy) !important;
+}
+
 /* Outline button fixes */
 .border-white {
   color: white !important;
@@ -153,6 +166,10 @@ button[data-variant="outline"]:hover {
 
 .border-white:hover {
   background-color: white !important;
+  color: var(--clentra-navy) !important;
+}
+
+.border-white:hover span {
   color: var(--clentra-navy) !important;
 }
 

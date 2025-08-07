@@ -196,41 +196,57 @@ export default function About() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              {t.aboutPage.team.title}
+              Why Choose Clentra B.V.?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              {t.aboutPage.team.subtitle}
+              We are your trusted partner for comprehensive multiservice solutions across the Netherlands
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {team.map((member, index) => (
-              <Card key={index} className="text-center hover:shadow-xl transition-shadow overflow-hidden">
-                <div className="relative">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-full h-80 object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Card className="text-center hover:shadow-xl transition-shadow">
+              <CardContent className="p-8">
+                <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6">
+                  <Shield className="h-8 w-8 text-white" />
                 </div>
-                <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-clentra-navy mb-2">
-                    {member.name}
-                  </h3>
-                  <div className="text-clentra-accent font-medium mb-3">
-                    {member.role}
-                  </div>
-                  <p className="text-gray-600">
-                    {member.description}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
+                <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                  Licensed & Insured
+                </h3>
+                <p className="text-gray-600">
+                  Fully licensed contractor with comprehensive insurance coverage for complete peace of mind
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="text-center hover:shadow-xl transition-shadow">
+              <CardContent className="p-8">
+                <div className="bg-clentra-orange p-4 rounded-full w-16 h-16 mx-auto mb-6">
+                  <Users className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                  Expert Team
+                </h3>
+                <p className="text-gray-600">
+                  Skilled professionals with years of experience in construction, cleaning, landscaping, and moving services
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="text-center hover:shadow-xl transition-shadow">
+              <CardContent className="p-8">
+                <div className="bg-green-500 p-4 rounded-full w-16 h-16 mx-auto mb-6">
+                  <CheckCircle className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                  Quality Guarantee
+                </h3>
+                <p className="text-gray-600">
+                  100% satisfaction guarantee on all our services with transparent pricing and reliable delivery
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
-      <section className="py-16 gradient-section">
+      <section className="py-16 bg-gradient-to-r from-clentra-navy to-clentra-light-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Ready to Work Together?
@@ -240,13 +256,13 @@ export default function About() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/services">
-              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold btn-text-fix">
-                View Our Services
+              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold btn-text-visible">
+                <span className="text-clentra-navy">View Our Services</span>
               </Button>
             </Link>
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy font-semibold btn-text-fix">
-                Get Free Quote
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold btn-text-visible">
+                <span className="text-white hover:text-clentra-navy">Get Free Quote</span>
               </Button>
             </Link>
           </div>

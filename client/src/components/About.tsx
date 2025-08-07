@@ -27,12 +27,7 @@ export default function About() {
     },
   ];
 
-  const stats = [
-    { number: t.stats.projects, label: "Projects Completed" },
-    { number: t.stats.clients, label: "Happy Clients" },
-    { number: t.stats.years, label: "Years Experience" },
-    { number: "100%", label: "Satisfaction Rate" },
-  ];
+
 
   return (
     <section id="about" className="py-20 bg-gray-50">
@@ -64,21 +59,7 @@ export default function About() {
           ))}
         </div>
 
-        {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          {stats.map((stat, index) => (
-            <div
-              key={stat.label}
-              className="text-center card card-hover p-6"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              <div className="text-3xl md:text-4xl font-bold text-clentra-navy mb-2">
-                {stat.number}
-              </div>
-              <div className="text-gray-600 font-medium">{stat.label}</div>
-            </div>
-          ))}
-        </div>
+
       </div>
     </section>
   );

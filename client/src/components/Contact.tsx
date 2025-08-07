@@ -209,21 +209,21 @@ export default function Contact() {
 
         {/* CTA Section */}
         <div className="text-center">
-          <Card className="glass-card bg-gradient-to-r from-clentra-accent to-clentra-orange text-white shadow-2xl max-w-4xl mx-auto">
+          <Card className="bg-gradient-to-r from-clentra-accent to-clentra-orange text-white shadow-2xl max-w-4xl mx-auto">
             <CardContent className="p-12">
               <h3 className="text-4xl font-bold mb-6 text-white">Ready to Start Your Project?</h3>
               <p className="text-xl mb-8 text-white/90 max-w-2xl mx-auto">Contact us today for a free consultation and detailed quote for your project needs.</p>
               <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <Link href="/contact">
-                  <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold px-8 py-4 text-lg">
-                    <Phone className="h-5 w-5 mr-2" />
-                    Get Free Quote
+                  <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold px-8 py-4 text-lg btn-text-visible">
+                    <Phone className="h-5 w-5 mr-2 text-clentra-navy" />
+                    <span className="text-clentra-navy">Get Free Quote</span>
                   </Button>
                 </Link>
                 <Link href="/services">
-                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg">
-                    <Mail className="h-5 w-5 mr-2" />
-                    View Our Services
+                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg btn-text-visible">
+                    <Mail className="h-5 w-5 mr-2 text-white" />
+                    <span className="text-white">View Our Services</span>
                   </Button>
                 </Link>
               </div>

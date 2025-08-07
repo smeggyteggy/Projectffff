@@ -319,7 +319,6 @@ export const translations: Record<string, TranslationStrings> = {
     },
     
     companyDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services. Professional, reliable, and comprehensive.",
-    footerDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services.",
     quickLinks: "Quick Links",
     allServices: "All Services",
     rating: "Rating",
@@ -558,7 +557,6 @@ export const translations: Record<string, TranslationStrings> = {
     },
     
     companyDescription: "Clentra B.V. is uw vertrouwde Nederlandse multidienst aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten. Professioneel, betrouwbaar en uitgebreid.",
-    footerDescription: "Clentra B.V. is uw vertrouwde Nederlandse multidienst aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten.",
     quickLinks: "Snelle Links",
     allServices: "Alle Diensten",
     rating: "Beoordeling",
