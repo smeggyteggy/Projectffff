@@ -73,54 +73,117 @@
   backdrop-filter: blur(10px);
 }
 
-/* Fix button text visibility issues */
-button {
+/* Fix button text visibility issues - Comprehensive button fix */
+button, .btn, [role="button"] {
   color: currentColor !important;
   text-shadow: none !important;
   font-weight: 500 !important;
 }
 
-button:hover {
+button:hover, .btn:hover, [role="button"]:hover {
   color: currentColor !important;
 }
 
-button * {
-  color: inherit !important;
-}
-
-button span {
+button *, .btn *, [role="button"] * {
   color: inherit !important;
   opacity: 1 !important;
+  visibility: visible !important;
 }
 
-/* Additional button text fixes for outline variants */
-button[data-variant="outline"] {
-  color: currentColor !important;
-}
-
-button[data-variant="outline"]:hover {
-  color: currentColor !important;
-}
-
-/* Ensure all text is visible */
-.btn-text-visible {
+button span, .btn span, [role="button"] span {
   color: inherit !important;
   opacity: 1 !important;
+  visibility: visible !important;
+  display: inline !important;
 }
 
-.btn-text-visible * {
-  color: inherit !important;
-  opacity: 1 !important;
+/* White background buttons - force dark text */
+.bg-white, .bg-white:hover {
+  color: #1f2937 !important;
 }
 
-.btn-text-visible span {
-  color: inherit !important;
-  opacity: 1 !important;
+.bg-white *, .bg-white:hover * {
+  color: #1f2937 !important;
 }
 
-/* Specific button variant fixes */
-.bg-clentra-accent {
+.bg-white span, .bg-white:hover span {
+  color: #1f2937 !important;
+}
+
+/* Navy/dark buttons - force white text */
+.bg-clentra-navy, .bg-clentra-accent, .bg-blue-600 {
   color: white !important;
+}
+
+.bg-clentra-navy *, .bg-clentra-accent *, .bg-blue-600 * {
+  color: white !important;
+}
+
+.bg-clentra-navy span, .bg-clentra-accent span, .bg-blue-600 span {
+  color: white !important;
+}
+
+/* Outline buttons */
+.border-white {
+  color: white !important;
+}
+
+.border-white * {
+  color: white !important;
+}
+
+.border-white span {
+  color: white !important;
+}
+
+.border-clentra-navy {
+  color: var(--clentra-navy) !important;
+}
+
+.border-clentra-navy * {
+  color: var(--clentra-navy) !important;
+}
+
+.border-clentra-navy span {
+  color: var(--clentra-navy) !important;
+}
+
+/* Hover states for outline buttons */
+.border-white:hover {
+  background-color: white !important;
+  color: var(--clentra-navy) !important;
+}
+
+.border-white:hover * {
+  color: var(--clentra-navy) !important;
+}
+
+.border-white:hover span {
+  color: var(--clentra-navy) !important;
+}
+
+.border-clentra-navy:hover {
+  background-color: var(--clentra-navy) !important;
+  color: white !important;
+}
+
+.border-clentra-navy:hover * {
+  color: white !important;
+}
+
+.border-clentra-navy:hover span {
+  color: white !important;
+}
+
+/* Force visibility for all text elements */
+.text-white, .text-white * {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.text-clentra-navy, .text-clentra-navy * {
+  color: var(--clentra-navy) !important;
+  opacity: 1 !important;
 }
 
 .bg-clentra-accent:hover {

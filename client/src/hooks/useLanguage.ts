@@ -8,6 +8,9 @@ export function useLanguage() {
     return saved && (saved === 'en' || saved === 'nl') ? saved : 'en';
   });
 
+  // Force re-render when language changes
+  const [forceRender, setForceRender] = useState(0);
+
   // Ensure we always have valid translations
   const t: TranslationStrings = translations[currentLanguage] || translations['en'] || {
     home: 'Home',
@@ -66,6 +69,8 @@ export function useLanguage() {
         localStorage.setItem('clentra-language', lang);
         const langCode = lang === 'nl' ? 'nl-NL' : 'en-US';
         document.documentElement.lang = langCode;
+        // Force re-render by triggering a state change
+        window.dispatchEvent(new Event('languagechange'));
       }
     }
   };
@@ -73,6 +78,15 @@ export function useLanguage() {
   useEffect(() => {
     if (typeof window !== 'undefined') {
       document.documentElement.lang = currentLanguage === 'nl' ? 'nl-NL' : 'en-US';
+      
+      // Listen for language change events to force re-render
+      const handleLanguageChange = () => {
+        // Force component re-render by updating state
+        setForceRender(prev => prev + 1);
+      };
+      
+      window.addEventListener('languagechange', handleLanguageChange);
+      return () => window.removeEventListener('languagechange', handleLanguageChange);
     }
   }, [currentLanguage]);
 

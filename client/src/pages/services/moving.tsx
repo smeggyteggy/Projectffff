@@ -156,12 +156,12 @@ export default function MovingService() {
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <CardTitle className="text-3xl font-bold text-clentra-navy mb-4">
-              {typeof t.moving.title === 'string' ? t.moving.title : 'Moving Services'}
-            </CardTitle>
-            <CardDescription className="text-lg mb-6">
-              {typeof t.moving.description === 'string' ? t.moving.description : 'Professional moving services'}
-            </CardDescription>
+            <h2 className="text-3xl font-bold text-clentra-navy mb-4">
+              Moving Service Types
+            </h2>
+            <p className="text-lg text-gray-600 mb-6">
+              Comprehensive moving solutions for all your relocation needs
+            </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {serviceTypes.map((type, index) => (
@@ -175,10 +175,10 @@ export default function MovingService() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-4 left-4 right-4">
                     <h3 className="text-xl font-semibold text-white mb-2">
-                    {typeof type.title === 'string' ? type.title : 'Service'}
-                  </h3>
+                      {type.title}
+                    </h3>
                     <p className="text-white/90 text-sm">
-                      {typeof type.description === 'string' ? type.description : 'Professional service'}
+                      {type.description}
                     </p>
                   </div>
                 </div>
@@ -207,10 +207,10 @@ export default function MovingService() {
                     <feature.icon className="h-8 w-8 text-white" />
                   </div>
                   <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                    {typeof feature.title === 'string' ? feature.title : 'Feature'}
+                    {feature.title}
                   </h3>
                   <p className="text-gray-600">
-                    {typeof feature.description === 'string' ? feature.description : 'Professional feature'}
+                    {feature.description}
                   </p>
                 </CardContent>
               </Card>

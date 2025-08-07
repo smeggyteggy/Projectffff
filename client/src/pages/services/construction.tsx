@@ -121,6 +121,21 @@ export default function ConstructionService() {
                   </div>
                 ))}
               </div>
+              <div className="mb-6">
+                <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
+                <div className="flex flex-wrap gap-3">
+                  <Link href="/services/kitchen-renovation">
+                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                      <span className="text-clentra-navy font-semibold">Kitchen Renovation</span>
+                    </Button>
+                  </Link>
+                  <Link href="/services/bathroom-remodel">
+                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                      <span className="text-clentra-navy font-semibold">Bathroom Remodel</span>
+                    </Button>
+                  </Link>
+                </div>
+              </div>
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="bg-clentra-accent hover:bg-clentra-accent/90 text-white">

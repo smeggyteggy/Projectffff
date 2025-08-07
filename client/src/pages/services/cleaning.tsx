@@ -95,7 +95,7 @@ export default function CleaningService() {
               </Link>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold">
                 <Sparkles className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">{t.viewServices || "View Services"}</span>
+                <span className="text-white font-semibold">View Services</span>
               </Button>
             </div>
           </div>
@@ -120,6 +120,26 @@ export default function CleaningService() {
                     <span className="text-gray-700">{service}</span>
                   </div>
                 ))}
+              </div>
+              <div className="mb-6">
+                <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
+                <div className="flex flex-wrap gap-3">
+                  <Link href="/services/house-cleaning">
+                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                      <span className="text-clentra-navy font-semibold">House Cleaning</span>
+                    </Button>
+                  </Link>
+                  <Link href="/services/office-cleaning">
+                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                      <span className="text-clentra-navy font-semibold">Office Cleaning</span>
+                    </Button>
+                  </Link>
+                  <Link href="/services/deep-cleaning">
+                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
+                      <span className="text-clentra-navy font-semibold">Deep Cleaning</span>
+                    </Button>
+                  </Link>
+                </div>
               </div>
               <div className="flex gap-4">
                 <Link href="/contact">
@@ -221,15 +241,15 @@ export default function CleaningService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.readyForCleaning || "Ready for a Sparkling Clean Space?"}
+            Ready for a Sparkling Clean Space?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.bookCleaningService || "Book your cleaning service today and experience the difference professional cleaning makes."}
+            Book your cleaning service today and experience the difference professional cleaning makes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
-                {t.bookService || "Book Cleaning Service"}
+                Book Cleaning Service
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
