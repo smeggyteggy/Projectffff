@@ -26,10 +26,12 @@
   --ring: hsl(217, 91%, 60%);
   --radius: 1rem;
   
-  /* Professional Brand Colors */
-  --clentra-navy: hsl(220, 40%, 25%);
-  --clentra-light-navy: hsl(220, 35%, 35%);
-  --clentra-accent: hsl(220, 60%, 55%);
+  /* Professional Brand Colors - Updated with Logo Colors */
+  --clentra-navy: hsl(210, 54%, 17%);
+  --clentra-light-navy: hsl(210, 45%, 25%);
+  --clentra-accent: hsl(188, 85%, 40%);
+  --clentra-orange: hsl(25, 95%, 53%);
+  --clentra-yellow: hsl(45, 100%, 50%);
   --clentra-gray: hsl(220, 10%, 50%);
   --clentra-light-gray: hsl(220, 15%, 95%);
   
@@ -123,6 +125,52 @@
 }
 
 /* Brand Colors */
+.bg-clentra-navy { background-color: var(--clentra-navy); }
+.bg-clentra-light-navy { background-color: var(--clentra-light-navy); }
+.bg-clentra-accent { background-color: var(--clentra-accent); }
+.bg-clentra-orange { background-color: var(--clentra-orange); }
+.bg-clentra-yellow { background-color: var(--clentra-yellow); }
+.bg-clentra-gray { background-color: var(--clentra-gray); }
+.bg-clentra-light-gray { background-color: var(--clentra-light-gray); }
+
+.text-clentra-navy { color: var(--clentra-navy); }
+.text-clentra-light-navy { color: var(--clentra-light-navy); }
+.text-clentra-accent { color: var(--clentra-accent); }
+.text-clentra-orange { color: var(--clentra-orange); }
+.text-clentra-yellow { color: var(--clentra-yellow); }
+.text-clentra-gray { color: var(--clentra-gray); }
+
+.border-clentra-navy { border-color: var(--clentra-navy); }
+.border-clentra-accent { border-color: var(--clentra-accent); }
+.border-clentra-orange { border-color: var(--clentra-orange); }
+
+/* Glassy Effects */
+.glass-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.glass-card-dark {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glassy-button {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.glassy-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
 .bg-clentra-navy {
   background-color: var(--clentra-navy);
 }

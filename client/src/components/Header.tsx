@@ -2,11 +2,13 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/hooks/useLanguage";
+import { Link, useLocation } from "wouter";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const { currentLanguage, t, switchLanguage } = useLanguage();
+  const [location] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,45 +38,49 @@ export default function Header() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <nav className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center">
-            <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-clentra-navy rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">C</span>
+          <Link href="/">
+            <div className="flex items-center cursor-pointer">
+              <div className="flex items-center space-x-3">
+                <img 
+                  src="/favicon.png" 
+                  alt="Clentra B.V. Logo" 
+                  className="w-10 h-10 rounded-lg"
+                />
+                <span className="text-xl font-bold text-clentra-navy">Clentra B.V.</span>
               </div>
-              <span className="text-xl font-bold text-clentra-navy">Clentra B.V.</span>
             </div>
-          </div>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <button
-              onClick={() => scrollToSection("home")}
-              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
-              data-testid="nav-home"
-            >
-              {t.home}
-            </button>
-            <button
-              onClick={() => scrollToSection("services")}
-              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
-              data-testid="nav-services"
-            >
-              {t.services}
-            </button>
-            <button
-              onClick={() => scrollToSection("about")}
-              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
-              data-testid="nav-about"
-            >
-              {t.about}
-            </button>
-            <button
-              onClick={() => scrollToSection("contact")}
-              className="text-gray-600 hover:text-clentra-navy transition-colors duration-200 font-medium"
-              data-testid="nav-contact"
-            >
-              {t.contact}
-            </button>
+            <Link href="/">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-home">
+                {t.home}
+              </button>
+            </Link>
+            <Link href="/services">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/services" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-services">
+                {t.services}
+              </button>
+            </Link>
+            <Link href="/about">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/about" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-about">
+                {t.about}
+              </button>
+            </Link>
+            <Link href="/contact">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/contact" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-contact">
+                {t.contact}
+              </button>
+            </Link>
           </div>
 
           {/* Language Toggle & CTA */}
@@ -103,13 +109,12 @@ export default function Header() {
                 NL
               </button>
             </div>
-            <Button
-              onClick={() => scrollToSection("contact")}
-              className="hidden sm:inline-flex bg-clentra-orange hover:bg-orange-600 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl"
-              data-testid="cta-quote"
-            >
-              {t.getQuote}
-            </Button>
+            <Link href="/contact">
+              <Button className="hidden sm:inline-flex bg-clentra-accent hover:bg-clentra-accent/90 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl"
+                      data-testid="cta-quote">
+                {t.getQuote}
+              </Button>
+            </Link>
 
             {/* Mobile Menu Button */}
             <button
@@ -130,41 +135,59 @@ export default function Header() {
         {isMenuOpen && (
           <div className="md:hidden animate-slide-up">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
-              <button
-                onClick={() => scrollToSection("home")}
-                className="block w-full text-left px-3 py-2 text-gray-700 hover:text-clentra-navy transition-colors"
-                data-testid="mobile-nav-home"
-              >
-                {t.home}
-              </button>
-              <button
-                onClick={() => scrollToSection("services")}
-                className="block w-full text-left px-3 py-2 text-gray-700 hover:text-clentra-navy transition-colors"
-                data-testid="mobile-nav-services"
-              >
-                {t.services}
-              </button>
-              <button
-                onClick={() => scrollToSection("about")}
-                className="block w-full text-left px-3 py-2 text-gray-700 hover:text-clentra-navy transition-colors"
-                data-testid="mobile-nav-about"
-              >
-                {t.about}
-              </button>
-              <button
-                onClick={() => scrollToSection("contact")}
-                className="block w-full text-left px-3 py-2 text-gray-700 hover:text-clentra-navy transition-colors"
-                data-testid="mobile-nav-contact"
-              >
-                {t.contact}
-              </button>
-              <Button
-                onClick={() => scrollToSection("contact")}
-                className="block mx-3 mt-4 bg-clentra-orange hover:bg-orange-600 text-white px-6 py-2 rounded-full font-medium text-center"
-                data-testid="mobile-cta-quote"
-              >
-                {t.getQuote}
-              </Button>
+              <Link href="/">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-home"
+                >
+                  {t.home}
+                </button>
+              </Link>
+              <Link href="/services">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/services" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-services"
+                >
+                  {t.services}
+                </button>
+              </Link>
+              <Link href="/about">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/about" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-about"
+                >
+                  {t.about}
+                </button>
+              </Link>
+              <Link href="/contact">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/contact" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-contact"
+                >
+                  {t.contact}
+                </button>
+              </Link>
+              <Link href="/contact">
+                <Button
+                  onClick={() => setIsMenuOpen(false)}
+                  className="block mx-3 mt-4 bg-clentra-accent hover:bg-clentra-accent/90 text-white px-6 py-2 rounded-full font-medium text-center"
+                  data-testid="mobile-cta-quote"
+                >
+                  {t.getQuote}
+                </Button>
+              </Link>
             </div>
           </div>
         )}

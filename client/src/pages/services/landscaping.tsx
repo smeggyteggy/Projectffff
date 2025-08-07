@@ -1,0 +1,281 @@
+import { useLanguage } from "@/hooks/useLanguage";
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Trees, Check, Star, ArrowRight, Shield, Clock, Users, Award } from "lucide-react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
+
+export default function LandscapingService() {
+  const { t } = useLanguage();
+
+  const landscapingServices = [
+    "Garden Design & Planning",
+    "Lawn Installation & Care", 
+    "Tree & Shrub Planting",
+    "Irrigation Systems",
+    "Outdoor Lighting",
+    "Hardscaping & Patios",
+    "Seasonal Maintenance",
+    "Commercial Landscaping"
+  ];
+
+  const portfolioProjects = [
+    {
+      title: "Modern Garden Design",
+      image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
+      description: "Contemporary landscape design with sustainable plants"
+    },
+    {
+      title: "Backyard Transformation",
+      image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
+      description: "Complete backyard renovation with entertainment area"
+    },
+    {
+      title: "Commercial Landscaping",
+      image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&h=600&q=80",
+      description: "Professional landscaping for business premises"
+    },
+    {
+      title: "Water Feature Installation",
+      image: "https://images.unsplash.com/photo-1544966503-7cc5ac882d2f?auto=format&fit=crop&w=800&h=600&q=80",
+      description: "Beautiful water features and pond installations"
+    }
+  ];
+
+  const features = [
+    {
+      icon: Shield,
+      title: "Sustainable Design",
+      description: "Eco-friendly landscaping with native and drought-resistant plants"
+    },
+    {
+      icon: Award,
+      title: "Expert Knowledge",
+      description: "Certified landscapers with horticultural expertise"
+    },
+    {
+      icon: Clock,
+      title: "Year-Round Service",
+      description: "Seasonal maintenance and care programs available"
+    },
+    {
+      icon: Users,
+      title: "Custom Solutions",
+      description: "Tailored designs to match your style and budget"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen">
+      <Header />
+      
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 bg-gradient-to-br from-emerald-600 via-green-700 to-emerald-800 overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="w-full h-full bg-repeat bg-center" style={{backgroundImage: "radial-gradient(circle, white 2px, transparent 2px)", backgroundSize: "60px 60px"}}></div>
+        </div>
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
+          <div className="max-w-4xl mx-auto text-center">
+            <Badge className="bg-white/20 text-white border-white/30 mb-6">
+              <Trees className="h-4 w-4 mr-2" />
+              Professional Landscaping Services
+            </Badge>
+            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
+              {t.landscaping.title}
+            </h1>
+            <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
+              Transform your outdoor space with our professional landscaping and garden design services throughout the Netherlands.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="/contact">
+                <Button size="lg" className="bg-clentra-orange hover:bg-clentra-orange/90 text-white px-8 py-4">
+                  Get Free Consultation
+                  <ArrowRight className="h-5 w-5 ml-2" />
+                </Button>
+              </Link>
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-emerald-700 px-8 py-4">
+                <Trees className="h-5 w-5 mr-2" />
+                View Portfolio
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-4xl font-bold text-clentra-navy mb-6">
+                Our Landscaping Services
+              </h2>
+              <p className="text-lg text-gray-700 mb-8">
+                From concept to completion, we create beautiful outdoor spaces that enhance your property value and provide years of enjoyment.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                {landscapingServices.map((service, index) => (
+                  <div key={index} className="flex items-center gap-3">
+                    <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
+                    <span className="text-gray-700">{service}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="flex gap-4">
+                <Link href="/contact">
+                  <Button className="bg-clentra-accent hover:bg-clentra-accent/90 text-white">
+                    Get Started
+                  </Button>
+                </Link>
+                <Link href="/about">
+                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white">
+                    Learn More
+                  </Button>
+                </Link>
+              </div>
+            </div>
+            <div className="relative">
+              <img
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80"
+                alt="Beautiful landscaping project"
+                className="rounded-2xl shadow-2xl"
+              />
+              <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl">
+                <div className="flex items-center gap-2 mb-2">
+                  <Star className="h-5 w-5 text-yellow-500 fill-current" />
+                  <span className="font-bold text-2xl text-clentra-navy">4.9</span>
+                </div>
+                <div className="text-sm text-gray-600">Client Rating</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Portfolio Gallery */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+              Recent Landscaping Projects
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Explore our beautiful landscaping transformations and garden designs
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {portfolioProjects.map((project, index) => (
+              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow group">
+                <div className="relative h-64">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <h3 className="text-xl font-semibold text-white mb-2">{project.title}</h3>
+                    <p className="text-white/90 text-sm">{project.description}</p>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+              Why Choose Our Landscaping Services?
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Professional design, quality plants, and sustainable practices for lasting beauty
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {features.map((feature, index) => (
+              <Card key={index} className="text-center hover:shadow-xl transition-shadow group">
+                <CardContent className="p-8">
+                  <div className="bg-emerald-500 p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                    <feature.icon className="h-8 w-8 text-white" />
+                  </div>
+                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                    {feature.title}
+                  </h3>
+                  <p className="text-gray-600">
+                    {feature.description}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Seasonal Services */}
+      <section className="py-20 bg-gradient-to-r from-emerald-600 to-green-700">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-white mb-4">
+              Year-Round Garden Care
+            </h2>
+            <p className="text-xl text-white/90 max-w-3xl mx-auto">
+              Professional maintenance services to keep your landscape beautiful throughout all seasons
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            {[
+              { season: "Spring", tasks: ["Garden cleanup", "Planting prep", "Fertilization"], icon: "🌱" },
+              { season: "Summer", tasks: ["Irrigation setup", "Lawn care", "Pest control"], icon: "☀️" },
+              { season: "Fall", tasks: ["Leaf removal", "Plant protection", "Preparation"], icon: "🍂" },
+              { season: "Winter", tasks: ["Tree care", "Planning", "Hardscape maintenance"], icon: "❄️" }
+            ].map((season, index) => (
+              <div key={index} className="text-center">
+                <div className="bg-white/20 backdrop-blur-sm p-6 rounded-xl">
+                  <div className="text-4xl mb-4">{season.icon}</div>
+                  <h3 className="text-xl font-semibold text-white mb-4">{season.season}</h3>
+                  <ul className="space-y-2">
+                    {season.tasks.map((task, idx) => (
+                      <li key={idx} className="text-white/90 text-sm">{task}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-16 bg-clentra-accent">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+            Ready to Transform Your Outdoor Space?
+          </h2>
+          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+            Contact us today for a free consultation and bring your landscaping vision to life.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/contact">
+              <Button size="lg" className="bg-white text-clentra-accent hover:bg-gray-100 px-8 py-3">
+                Get Free Consultation
+              </Button>
+            </Link>
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-accent px-8 py-3">
+              Call: {t.contactInfo.phone}
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+      <ScrollToTop />
+    </div>
+  );
+}
