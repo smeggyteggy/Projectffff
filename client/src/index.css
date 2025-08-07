@@ -490,30 +490,11 @@ button span, button svg {
 
 /* Ensure all buttons have proper text contrast */
 button {
-  color: inherit !important;
+  color: inherit;
 }
 
 button:hover {
-  color: inherit !important;
-}
-
-button span {
-  color: inherit !important;
-  opacity: 1 !important;
-}
-
-/* Fix outline button text visibility */
-.border-white.text-white {
-  color: white !important;
-}
-
-.border-white.text-white:hover {
-  color: var(--clentra-navy) !important;
-}
-
-/* Fix white icons in why choose section */
-.text-clentra-accent {
-  color: var(--clentra-accent) !important;
+  color: inherit;
 }
 
 /* Fix gradient section text visibility */

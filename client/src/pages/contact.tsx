@@ -37,7 +37,6 @@ export default function Contact() {
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
-        <div className="absolute inset-0 hero-glass-bg"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">

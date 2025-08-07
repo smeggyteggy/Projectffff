@@ -1,3 +1,4 @@
+
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -73,20 +74,14 @@ export default function Contact() {
     }
   ];
 
-  // Function to handle email us button click (assuming it's defined elsewhere or needs definition)
-  const handleEmailUs = () => {
-    // Placeholder for email functionality
-    console.log("Email Us button clicked");
-  };
-
   return (
-    <section id="contact" className="py-20 bg-gradient-to-r from-clentra-accent to-clentra-blue-dark">
+    <section id="contact" className="py-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-clentra-navy mb-4">
             What Our Clients Say
           </h2>
-          <p className="text-xl text-white/90 max-w-3xl mx-auto">
+          <p className="text-xl text-clentra-gray max-w-3xl mx-auto">
             Don't just take our word for it - hear from our satisfied customers across the Netherlands
           </p>
         </div>
@@ -193,7 +188,7 @@ export default function Contact() {
 
         {/* Why Choose Clentra Section */}
         <div className="mb-16">
-          <h3 className="text-3xl font-bold text-center text-white mb-12">
+          <h3 className="text-3xl font-bold text-center text-clentra-navy mb-12">
             Why Choose Clentra?
           </h3>
 
@@ -214,9 +209,9 @@ export default function Contact() {
 
         {/* CTA Section */}
         <div className="text-center">
-          <Card className="glass-card bg-gradient-to-r from-clentra-accent to-clentra-blue-dark text-white shadow-2xl max-w-4xl mx-auto">
+          <Card className="glass-card bg-gradient-to-r from-clentra-accent to-clentra-orange text-white shadow-2xl max-w-4xl mx-auto">
             <CardContent className="p-12">
-              <h3 className="text-4xl font-bold mb-6 text-white">Ready to Get Started?</h3>
+              <h3 className="text-4xl font-bold mb-6 text-white">Ready to Start Your Project?</h3>
               <p className="text-xl mb-8 text-white/90 max-w-2xl mx-auto">Contact us today for a free consultation and detailed quote for your project needs.</p>
               <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <Link href="/contact">
@@ -226,14 +221,9 @@ export default function Contact() {
                   </Button>
                 </Link>
                 <Link href="/services">
-                  <Button 
-                    size="lg" 
-                    variant="outline" 
-                    onClick={handleEmailUs}
-                    className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4 btn-text-fix"
-                  >
-                    <Mail className="h-5 w-5 mr-2 text-white" />
-                    <span className="text-white">Email Us</span>
+                  <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg">
+                    <Mail className="h-5 w-5 mr-2" />
+                    View Our Services
                   </Button>
                 </Link>
               </div>
