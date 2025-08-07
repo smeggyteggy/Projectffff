@@ -71,7 +71,7 @@ export default function About() {
       <Header />
       
       <section className="relative pt-32 pb-20 bg-clentra-navy overflow-hidden">
-        <div className="absolute inset-0 bg-clentra-navy/90 backdrop-blur-sm glass-card-dark"></div>
+        <div className="absolute inset-0 hero-glass-bg"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
@@ -230,7 +230,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="py-16 bg-gradient-to-r from-clentra-accent to-clentra-orange">
+      <section className="py-16 gradient-section">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             Ready to Work Together?
@@ -240,12 +240,12 @@ export default function About() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/services">
-              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold">
+              <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold btn-text-fix">
                 View Our Services
               </Button>
             </Link>
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy font-semibold">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy font-semibold btn-text-fix">
                 Get Free Quote
               </Button>
             </Link>

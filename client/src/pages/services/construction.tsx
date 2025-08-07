@@ -81,7 +81,7 @@ export default function ConstructionService() {
               Premium Construction Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              {typeof t.construction.title === 'string' ? t.construction.title : 'Construction Services'}
+              Construction Services
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
               Professional construction and renovation services for residential and commercial projects in the Netherlands.
@@ -220,18 +220,18 @@ export default function ConstructionService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              {t.constructionProcess || "Our Construction Process"}
+              Our Construction Process
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              {typeof t.processDescription === 'string' ? t.processDescription : 'Professional construction services'}
+              From initial consultation to project completion, we ensure quality and professionalism at every step
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { step: "01", title: t.consultation || "Consultation", description: t.consultationDesc || "Free consultation and project assessment" },
-              { step: "02", title: t.planning || "Planning", description: t.planningDesc || "Detailed planning and design phase" },
-              { step: "03", title: t.construction || "Construction", description: t.constructionDesc || "Professional construction execution" },
-              { step: "04", title: t.completion || "Completion", description: t.completionDesc || "Final inspection and project handover" }
+              { step: "01", title: "Consultation", description: "Free consultation and project assessment" },
+              { step: "02", title: "Planning", description: "Detailed planning and design phase" },
+              { step: "03", title: "Construction", description: "Professional construction execution" },
+              { step: "04", title: "Completion", description: "Final inspection and project handover" }
             ].map((phase, index) => (
               <div key={index} className="text-center">
                 <Card className="p-6 hover:shadow-xl transition-shadow">
@@ -249,10 +249,10 @@ export default function ConstructionService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.readyToStart || "Ready to Start Your Construction Project?"}
+            Ready to Start Your Construction Project?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.contactForQuote || "Contact us today for a free consultation and detailed quote for your construction needs."}
+            Contact us today for a free consultation and detailed quote for your construction needs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
@@ -261,7 +261,7 @@ export default function ConstructionService() {
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white px-8 py-3">
-              {t.urgentService.callNow}: {t.contactInfo.phone}
+              Call Now: +31 20 123 4567
             </Button>
           </div>
         </div>

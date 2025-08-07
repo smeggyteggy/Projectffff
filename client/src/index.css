@@ -25,7 +25,7 @@
   --input: hsl(214.3, 31.8%, 91.4%);
   --ring: hsl(217, 91%, 60%);
   --radius: 1rem;
-  
+
   /* Professional Brand Colors - Updated with Logo Colors */
   --clentra-navy: hsl(210, 54%, 17%);
   --clentra-light-navy: hsl(210, 45%, 25%);
@@ -61,9 +61,9 @@
 }
 
 .glass-card-dark {
-  background: rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
@@ -166,7 +166,7 @@ button span, button svg {
   animation: fade-in 0.2s ease-in-out;
 }
 
-/* Navbar animations */
+/*Navbar animations */
 .animate-slide-up {
   animation: slide-up 0.3s ease-out;
 }
@@ -187,7 +187,7 @@ button span, button svg {
   --card-bg: rgba(255, 255, 255, 0.9);
   --card-border: rgba(220, 220, 220, 0.3);
   --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-  
+
   /* Typography */
   --font-family: 'Poppins', sans-serif;
 }
@@ -218,32 +218,32 @@ button span, button svg {
   * {
     @apply border-border;
   }
-  
+
   html {
     scroll-behavior: smooth;
   }
-  
+
   body {
     @apply bg-background text-foreground antialiased;
     font-family: 'Poppins', sans-serif;
     background: linear-gradient(135deg, hsl(220, 15%, 95%) 0%, hsl(220, 20%, 98%) 100%);
     min-height: 100vh;
   }
-  
+
   /* Premium scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
   }
-  
+
   ::-webkit-scrollbar-track {
     background: rgba(255, 255, 255, 0.1);
   }
-  
+
   ::-webkit-scrollbar-thumb {
     background: var(--clentra-accent);
     border-radius: 20px;
   }
-  
+
   ::-webkit-scrollbar-thumb:hover {
     background: var(--clentra-navy);
   }
@@ -253,7 +253,7 @@ button span, button svg {
   .text-balance {
     text-wrap: balance;
   }
-  
+
   /* Professional Card Style */
   .card {
     background: var(--card-bg);
@@ -261,11 +261,11 @@ button span, button svg {
     box-shadow: var(--card-shadow);
     border-radius: 16px;
   }
-  
+
   .card-hover {
     transition: all 0.3s ease;
   }
-  
+
   .card-hover:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
@@ -301,10 +301,9 @@ button span, button svg {
 }
 
 .glass-card-dark {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(12px);
+  background: rgba(13, 29, 52, 0.85);
+  backdrop-filter: blur(15px);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
 }
 
 .glassy-button {
@@ -451,4 +450,38 @@ button span, button svg {
 .focus-visible:focus-visible {
   @apply outline-2 outline-offset-2;
   outline-color: var(--clentra-navy);
+}
+
+/* Glassy hero backgrounds */
+.hero-glass-bg {
+  background: rgba(13, 29, 52, 0.9);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Fix button text visibility */
+.btn-text-fix {
+  color: white !important;
+}
+
+.btn-text-fix:hover {
+  color: inherit !important;
+}
+
+/* Ensure all buttons have proper text contrast */
+button {
+  color: inherit;
+}
+
+button:hover {
+  color: inherit;
+}
+
+/* Fix gradient section text visibility */
+.gradient-section {
+  background: linear-gradient(135deg, #2563eb 0%, #f97316 100%);
+}
+
+.gradient-section * {
+  color: white !important;
 }

@@ -75,56 +75,123 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-gray-50 to-white">
+    <section id="contact" className="py-20 bg-clentra-navy">
+      <div className="absolute inset-0 hero-glass-bg"></div>
+      <div className="relative">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-clentra-navy mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
             What Our Clients Say
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-white/90 max-w-3xl mx-auto">
             Don't just take our word for it - hear from our satisfied customers across the Netherlands
           </p>
         </div>
 
         {/* Testimonials Grid with Diamond Shapes */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-          {testimonials.map((testimonial) => (
-            <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-1 mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
-                  ))}
-                </div>
-
-                <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
-
-                <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
-
-                <div className="flex items-center gap-4">
-                  <div className="relative">
-                    <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
-                      <img
-                        src={testimonial.image}
-                        alt={testimonial.name}
-                        className="w-full h-full object-cover transform -rotate-45 scale-150"
-                      />
+        <div className="relative mb-16">
+          {/* Diamond layout */}
+          <div className="flex flex-col items-center space-y-8">
+            {/* Top row - 1 testimonial */}
+            <div className="flex justify-center">
+              <Card className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-1 mb-4">
+                    {[...Array(testimonials[0].rating)].map((_, i) => (
+                      <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                    ))}
+                  </div>
+                  <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                  <p className="text-gray-700 mb-6 italic">"{testimonials[0].text}"</p>
+                  <div className="flex items-center gap-4">
+                    <div className="relative">
+                      <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
+                        <img
+                          src={testimonials[0].image}
+                          alt={testimonials[0].name}
+                          className="w-full h-full object-cover transform -rotate-45 scale-150"
+                        />
+                      </div>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-clentra-navy">{testimonials[0].name}</h4>
+                      <p className="text-gray-600 text-sm">{testimonials[0].role}</p>
                     </div>
                   </div>
-                  <div>
-                    <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
-                    <p className="text-gray-600 text-sm">{testimonial.role}</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
+                </CardContent>
+              </Card>
+            </div>
+
+            {/* Middle row - 2 testimonials */}
+            <div className="flex justify-center gap-8">
+              {testimonials.slice(1, 3).map((testimonial) => (
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-1 mb-4">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                      ))}
+                    </div>
+                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+                    <div className="flex items-center gap-4">
+                      <div className="relative">
+                        <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
+                          <img
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                            className="w-full h-full object-cover transform -rotate-45 scale-150"
+                          />
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+
+            {/* Bottom row - 2 testimonials */}
+            <div className="flex justify-center gap-8">
+              {testimonials.slice(3, 5).map((testimonial) => (
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-1 mb-4">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                      ))}
+                    </div>
+                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+                    <div className="flex items-center gap-4">
+                      <div className="relative">
+                        <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
+                          <img
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                            className="w-full h-full object-cover transform -rotate-45 scale-150"
+                          />
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Trust Building Section */}
           <div>
-            <h3 className="text-2xl font-semibold text-clentra-navy mb-8">
+            <h3 className="text-2xl font-semibold text-white mb-8">
               Why Choose Clentra?
             </h3>
 
@@ -229,6 +296,7 @@ export default function Contact() {
             </Card>
           </div>
         </div>
+      </div>
       </div>
     </section>
   );
