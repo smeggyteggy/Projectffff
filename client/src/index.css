@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(218, 91%, 47%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(222.2, 84%, 4.9%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --accent: hsl(210, 40%, 96%);
+  --accent-foreground: hsl(222.2, 84%, 4.9%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --input: hsl(214.3, 31.8%, 91.4%);
+  --ring: hsl(218, 91%, 47%);
+  --radius: 0.5rem;
+  
+  /* Clentra Brand Colors */
+  --clentra-navy: hsl(218, 91%, 47%);
+  --clentra-teal: hsl(174, 84%, 40%);
+  --clentra-orange: hsl(20, 91%, 48%);
+  --clentra-yellow: hsl(45, 93%, 47%);
+  
+  /* Typography */
+  --font-inter: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.dark {
+  --background: hsl(222.2, 84%, 4.9%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222.2, 84%, 4.9%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(218, 91%, 47%);
+  --primary-foreground: hsl(222.2, 84%, 4.9%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --accent: hsl(217.2, 32.6%, 17.5%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(217.2, 32.6%, 17.5%);
+  --input: hsl(217.2, 32.6%, 17.5%);
+  --ring: hsl(218, 91%, 47%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom brand color utilities */
+.bg-clentra-navy {
+  background-color: hsl(218, 91%, 47%);
+}
+
+.bg-clentra-teal {
+  background-color: hsl(174, 84%, 40%);
+}
+
+.bg-clentra-orange {
+  background-color: hsl(20, 91%, 48%);
+}
+
+.bg-clentra-yellow {
+  background-color: hsl(45, 93%, 47%);
+}
+
+.text-clentra-navy {
+  color: hsl(218, 91%, 47%);
+}
+
+.text-clentra-teal {
+  color: hsl(174, 84%, 40%);
+}
+
+.text-clentra-orange {
+  color: hsl(20, 91%, 48%);
+}
+
+.text-clentra-yellow {
+  color: hsl(45, 93%, 47%);
+}
+
+.border-clentra-navy {
+  border-color: hsl(218, 91%, 47%);
+}
+
+.border-clentra-teal {
+  border-color: hsl(174, 84%, 40%);
+}
+
+.border-clentra-orange {
+  border-color: hsl(20, 91%, 48%);
+}
+
+.border-clentra-yellow {
+  border-color: hsl(45, 93%, 47%);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles */
+.focus-visible:focus-visible {
+  @apply outline-2 outline-offset-2 outline-clentra-navy;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-clentra {
+  background: linear-gradient(135deg, hsl(218, 91%, 47%) 0%, hsl(174, 84%, 40%) 100%);
+}
+
+.bg-gradient-clentra-warm {
+  background: linear-gradient(135deg, hsl(20, 91%, 48%) 0%, hsl(45, 93%, 47%) 100%);
+}
+
+/* Animation utilities */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
