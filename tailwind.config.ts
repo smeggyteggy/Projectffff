@@ -58,8 +58,9 @@ export default {
         'clentra-yellow': 'hsl(45, 93%, 47%)',
       },
       fontFamily: {
-        inter: ['Inter', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'serif'],
+        body: ['Poppins', 'system-ui', 'sans-serif'],
+        sans: ['Poppins', 'system-ui', 'sans-serif'],
       },
       keyframes: {
         "accordion-down": {

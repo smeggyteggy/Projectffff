@@ -68,6 +68,7 @@ export interface TranslationStrings {
   // Contact
   contactTitle: string;
   contactSubtitle: string;
+  contactDescription: string;
   
   form: {
     firstName: string;
@@ -101,7 +102,6 @@ export interface TranslationStrings {
     weekdays: string;
     saturday: string;
     sunday: string;
-    emergency: string;
   };
   
   urgentService: {
@@ -203,6 +203,7 @@ export const translations: Record<string, TranslationStrings> = {
     
     contactTitle: "Get Your Free Quote",
     contactSubtitle: "Ready to start your project? Contact us today for a personalized quote and consultation.",
+    contactDescription: "Ready to start your project? Contact us today for a personalized quote and consultation.",
     
     form: {
       firstName: "First Name",
@@ -246,138 +247,139 @@ export const translations: Record<string, TranslationStrings> = {
     
     companyDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services. Professional, reliable, and comprehensive.",
     quickLinks: "Quick Links",
-    rights: "© 2024 Clentra B.V. All rights reserved.",
+    rights: "© 2025 Clentra B.V. All rights reserved.",
     licensed: "Licensed & Insured Contractor - Netherlands"
   },
-  da: {
-    home: "Hjem",
-    services: "Tjenester",
-    about: "Om os",
-    contact: "Kontakt",
-    getQuote: "Få Tilbud",
+  nl: {
+    home: "Home",
+    services: "Diensten",
+    about: "Over Ons",
+    contact: "Contact",
+    getQuote: "Offerte Aanvragen",
     
     hero: {
-      title: "Din Alt-i-Én Partner",
-      subtitle: "til Byggeri, Rengøring, Haveanlæg og Flytning",
-      description: "Clentra B.V. er en pålidelig hollandsk multiservice entreprenør, der leverer premium løsninger på tværs af fire væsentlige sektorer. Professionelle, pålidelige og omfattende tjenester skræddersyet til dine behov.",
-      exploreServices: "Udforsk Tjenester",
-      getQuote: "Få Tilbud",
+      title: "Uw Alles-in-Één Partner",
+      subtitle: "voor Bouw, Schoonmaak, Tuinonderhoud & Verhuizingen",
+      description: "Clentra B.V. is een betrouwbare Nederlandse multiservice aannemer die premium oplossingen levert in vier essentiële sectoren. Professioneel, betrouwbaar en uitgebreide diensten op maat voor uw behoeften.",
+      exploreServices: "Ontdek Diensten",
+      getQuote: "Offerte Aanvragen",
     },
     
-    servicesTitle: "Vores Professionelle Tjenester",
-    servicesSubtitle: "Omfattende løsninger på tværs af fire nøglesektorer, leveret med ekspertise og pålidelighed, du kan stole på.",
-    learnMore: "Læs Mere",
+    servicesTitle: "Onze Professionele Diensten",
+    servicesSubtitle: "Uitgebreide oplossingen in vier kerngebieden, geleverd met expertise en betrouwbaarheid waarop u kunt vertrouwen.",
+    learnMore: "Meer Informatie",
     
     construction: {
-      title: "Byggeri",
+      title: "Bouw",
       services: [
-        "Byggearbejdshjælpere",
-        "Renoveringer",
-        "Maleri og Flisering",
-        "Skræddersyede Løsninger"
+        "Bouwvakkers",
+        "Renovaties",
+        "Schilderen & Tegelen",
+        "Op Maat Gemaakte Oplossingen"
       ],
     },
     
     cleaning: {
-      title: "Rengøring",
+      title: "Schoonmaak",
       services: [
-        "Kontor og Erhverv",
-        "Bolig og Skoler",
-        "Solpanel og Glas",
-        "Ind-/Udflytningsrengøring"
+        "Kantoor & Commercieel",
+        "Woningen & Scholen",
+        "Zonnepanelen & Glas",
+        "In-/Uithuisschoonmaak"
       ],
     },
     
     landscaping: {
-      title: "Haveanlæg",
+      title: "Tuinonderhoud",
       services: [
-        "Havedesign",
-        "Havevedligeholdelse",
-        "Sæsonpleje",
-        "Skræddersyede Projekter"
+        "Tuinontwerp",
+        "Tuinonderhoud",
+        "Seizoensverzorging",
+        "Op Maat Gemaakte Projecten"
       ],
     },
     
     moving: {
-      title: "Flytning",
+      title: "Verhuizen",
       services: [
-        "Boligflytninger",
-        "Kontorflytninger",
-        "Student- og Seniorflytninger",
-        "Pakketjenester"
+        "Woningverhuizingen",
+        "Kantoorverhuizingen",
+        "Student- & Seniorenverhuizingen",
+        "Inpakservice"
       ],
     },
     
-    aboutTitle: "Hvorfor Vælge Clentra B.V.?",
-    aboutDescription: "Som en pålidelig hollandsk multiservice entreprenør er vi stolte af at levere enestående kvalitet på tværs af alle vores servicesektorer. Vores omfattende tilgang betyder, at du får én pålidelig partner til alle dine behov.",
+    aboutTitle: "Waarom Kiezen voor Clentra B.V.?",
+    aboutDescription: "Als betrouwbare Nederlandse multiservice aannemer zijn we trots op het leveren van uitzonderlijke kwaliteit in al onze servicebereiken. Onze uitgebreide aanpak betekent dat u één betrouwbare partner krijgt voor al uw behoeften.",
     
     features: {
       excellence: {
-        title: "Professionel Ekspertise",
-        description: "Certificerede fagfolk med års erfaring i at levere førsteklasses kvalitetsarbejde på tværs af alle serviceområder."
+        title: "Professionele Excellentie",
+        description: "Gecertificeerde professionals met jaren ervaring in het leveren van premium kwaliteitswerk in alle servicebereiken."
       },
       oneStop: {
-        title: "Alt-i-Én Løsning",
-        description: "Fire specialiserede tjenester under ét tag betyder lettere koordinering, bedre kommunikation og konsekvent kvalitet."
+        title: "Alles-in-Één Oplossing",
+        description: "Vier gespecialiseerde diensten onder één dak betekent eenvoudigere coördinatie, betere communicatie en consistente kwaliteit."
       },
       trusted: {
-        title: "Pålidelig og Troværdig",
-        description: "Fuldt forsikret og obligeret med en dokumenteret track record for pålidelighed og kundetilfredshed i hele Holland."
+        title: "Betrouwbaar & Vertrouwd",
+        description: "Volledig verzekerd en gebonden met een bewezen track record van betrouwbaarheid en klanttevredenheid door heel Nederland."
       },
     },
     
     stats: {
-      projects: "500+ Projekter",
-      clients: "200+ Tilfredse Kunder",
-      years: "5+ År"
+      projects: "500+ Projecten",
+      clients: "200+ Tevreden Klanten",
+      years: "5+ Jaar"
     },
     
-    contactTitle: "Få Dit Gratis Tilbud",
-    contactSubtitle: "Klar til at starte dit projekt? Kontakt os i dag for et personligt tilbud og konsultation.",
+    contactTitle: "Krijg Uw Gratis Offerte",
+    contactSubtitle: "Klaar om uw project te starten? Neem vandaag contact met ons op voor een gepersonaliseerde offerte en consultatie.",
+    contactDescription: "Klaar om uw project te starten? Neem vandaag contact met ons op voor een gepersonaliseerde offerte en consultatie.",
     
     form: {
-      firstName: "Fornavn",
-      lastName: "Efternavn",
+      firstName: "Voornaam",
+      lastName: "Achternaam",
       email: "E-mail",
-      phone: "Telefon",
-      service: "Ønsket Tjeneste",
-      message: "Projektdetaljer",
-      sendMessage: "Send Besked",
-      servicePlaceholder: "Vælg en tjeneste",
-      messagePlaceholder: "Beskriv venligst dine projektkrav..."
+      phone: "Telefoon",
+      service: "Gewenste Dienst",
+      message: "Projectdetails",
+      sendMessage: "Verstuur Bericht",
+      servicePlaceholder: "Selecteer een dienst",
+      messagePlaceholder: "Beschrijf alstublieft uw projectvereisten..."
     },
     
     services_options: {
-      construction: "Byggeri",
-      cleaning: "Rengøring",
-      landscaping: "Haveanlæg",
-      moving: "Flytning og Relokation",
-      multiple: "Flere Tjenester"
+      construction: "Bouw",
+      cleaning: "Schoonmaak",
+      landscaping: "Tuinonderhoud",
+      moving: "Verhuizen & Relocatie",
+      multiple: "Meerdere Diensten"
     },
     
     contactInfo: {
-      title: "Kontaktinformation",
+      title: "Contactinformatie",
       phone: "+31 20 123 4567",
       email: "info@clentra.nl",
-      location: "Amsterdam, Holland"
+      location: "Amsterdam, Nederland"
     },
     
     businessHours: {
-      title: "Åbningstider",
-      weekdays: "Mandag - Fredag: 08:00 - 18:00",
-      saturday: "Lørdag: 09:00 - 16:00",
-      sunday: "Søndag: Kun Akutservice"
+      title: "Openingstijden",
+      weekdays: "Maandag - Vrijdag: 08:00 - 18:00",
+      saturday: "Zaterdag: 09:00 - 16:00",
+      sunday: "Zondag: Alleen Spoedgevallen"
     },
     
     urgentService: {
-      title: "Brug for Øjeblikkelig Service?",
-      description: "For hastesager eller akutservice, ring til os direkte. Vi er her for at hjælpe!",
-      callNow: "Ring Nu"
+      title: "Directe Service Nodig?",
+      description: "Voor urgente verzoeken of spoeddiensten, bel ons direct. We zijn er om te helpen!",
+      callNow: "Bel Nu"
     },
     
-    companyDescription: "Clentra B.V. er din pålidelige hollandske multiservice entreprenør, der leverer premium løsninger inden for byggeri, rengøring, haveanlæg og flyttetjenester. Professionel, pålidelig og omfattende.",
-    quickLinks: "Hurtige Links",
-    rights: "© 2024 Clentra B.V. Alle rettigheder forbeholdes.",
-    licensed: "Licenseret og Forsikret Entreprenør - Holland"
+    companyDescription: "Clentra B.V. is uw betrouwbare Nederlandse multiservice aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten. Professioneel, betrouwbaar en uitgebreid.",
+    quickLinks: "Snelle Links",
+    rights: "© 2025 Clentra B.V. Alle rechten voorbehouden.",
+    licensed: "Gelicenseerd & Verzekerd Aannemer - Nederland"
   }
 };

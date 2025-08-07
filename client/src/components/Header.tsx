@@ -27,20 +27,20 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? "bg-white/98 backdrop-blur-md shadow-md"
-          : "bg-white/95 backdrop-blur-md shadow-sm"
+          ? "glass-nav"
+          : "glass-nav"
       }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <nav className="flex items-center justify-between h-16">
+        <nav className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center">
+          <div className="flex items-center animate-fade-in-left">
             <img
               src="@assets/Clentra (1)_1754556300342.png"
               alt="Clentra B.V. Logo"
-              className="h-10 w-auto"
+              className="h-12 w-auto hover:scale-105 transition-transform duration-300"
             />
           </div>
 
@@ -91,15 +91,15 @@ export default function Header() {
                 EN
               </button>
               <button
-                onClick={() => switchLanguage("da")}
+                onClick={() => switchLanguage("nl")}
                 className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
-                  currentLanguage === "da"
+                  currentLanguage === "nl"
                     ? "text-white bg-clentra-navy"
                     : "text-gray-600 hover:text-clentra-navy"
                 }`}
-                data-testid="lang-da"
+                data-testid="lang-nl"
               >
-                DA
+                NL
               </button>
             </div>
             <Button

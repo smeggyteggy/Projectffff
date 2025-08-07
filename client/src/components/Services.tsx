@@ -17,48 +17,56 @@ export default function Services() {
       icon: Building,
       title: t.construction.title,
       services: t.construction.services,
-      image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250",
-      alt: "Professional construction workers on a building site",
-      color: "bg-clentra-orange",
+      image: "https://images.unsplash.com/photo-1577495508048-b635879837f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+      alt: "Professional construction and renovation services",
+      gradient: "bg-gradient-secondary",
       textColor: "text-clentra-orange"
     },
     {
       icon: Sparkles,
       title: t.cleaning.title,
       services: t.cleaning.services,
-      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250",
-      alt: "Professional cleaning service worker in modern office",
-      color: "bg-clentra-teal",
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+      alt: "Professional cleaning services for offices and homes",
+      gradient: "bg-gradient-primary",
       textColor: "text-clentra-teal"
     },
     {
       icon: TreePine,
       title: t.landscaping.title,
       services: t.landscaping.services,
-      image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250",
-      alt: "Beautiful landscaped garden with professional design",
-      color: "bg-green-500",
+      image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+      alt: "Beautiful landscape design and garden maintenance",
+      gradient: "bg-green-500",
       textColor: "text-green-500"
     },
     {
       icon: Truck,
       title: t.moving.title,
       services: t.moving.services,
-      image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250",
-      alt: "Professional moving service with boxes and moving truck",
-      color: "bg-clentra-yellow",
+      image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+      alt: "Professional moving and relocation services",
+      gradient: "bg-clentra-yellow",
       textColor: "text-clentra-yellow"
     }
   ];
 
   return (
-    <section id="services" className="py-24 bg-gray-50">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 text-balance">
+    <section id="services" className="py-32 relative overflow-hidden">
+      {/* Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-indigo-100"></div>
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center mb-20 animate-fade-in-up">
+          <div className="inline-flex items-center gap-2 px-6 py-3 bg-white/60 backdrop-blur-sm rounded-full border border-white/40 mb-8">
+            <Sparkles className="w-5 h-5 text-clentra-navy" />
+            <span className="text-sm font-semibold text-clentra-dark-navy">Premium Services</span>
+          </div>
+          
+          <h2 className="text-5xl lg:text-6xl font-display font-bold text-clentra-dark-navy mb-8 text-balance">
             {t.servicesTitle}
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
             {t.servicesSubtitle}
           </p>
         </div>
@@ -69,40 +77,44 @@ export default function Services() {
             return (
               <div
                 key={service.title}
-                className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group hover-lift animate-slide-up"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="group glass-card rounded-3xl p-8 hover-glow animate-fade-in-up overflow-hidden"
+                style={{ animationDelay: `${index * 150}ms` }}
                 data-testid={`service-card-${service.title.toLowerCase()}`}
               >
-                <img
-                  src={service.image}
-                  alt={service.alt}
-                  className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-                <div className="p-6">
-                  <div className="flex items-center mb-4">
-                    <div className={`w-12 h-12 ${service.color} rounded-full flex items-center justify-center mr-4`}>
-                      <Icon className="w-6 h-6 text-white" />
-                    </div>
-                    <h3 className="text-2xl font-bold text-gray-900">{service.title}</h3>
-                  </div>
-                  <ul className="text-gray-600 space-y-2 mb-6">
-                    {service.services.map((item) => (
-                      <li key={item} className="flex items-center">
-                        <Check className={`w-4 h-4 ${service.textColor} mr-2 flex-shrink-0`} />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <Button
-                    variant="ghost"
-                    onClick={() => scrollToSection("contact")}
-                    className={`inline-flex items-center ${service.textColor} font-semibold hover:${service.textColor}/80 transition-colors p-0`}
-                    data-testid={`learn-more-${service.title.toLowerCase()}`}
-                  >
-                    {t.learnMore}
-                    <ArrowRight className="w-4 h-4 ml-2" />
-                  </Button>
+                <div className="relative mb-8 overflow-hidden rounded-2xl">
+                  <img
+                    src={service.image}
+                    alt={service.alt}
+                    className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
                 </div>
+                
+                <div className="flex items-center mb-6">
+                  <div className={`w-16 h-16 ${service.gradient} rounded-2xl flex items-center justify-center mr-4 shadow-lg`}>
+                    <Icon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-display font-bold text-gray-900">{service.title}</h3>
+                </div>
+                
+                <ul className="text-gray-600 space-y-3 mb-8">
+                  {service.services.map((item) => (
+                    <li key={item} className="flex items-center">
+                      <Check className={`w-5 h-5 ${service.textColor} mr-3 flex-shrink-0`} />
+                      <span className="font-medium">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <Button
+                  variant="ghost"
+                  onClick={() => scrollToSection("contact")}
+                  className={`group inline-flex items-center ${service.textColor} font-semibold hover:${service.textColor}/80 transition-colors p-0 text-lg`}
+                  data-testid={`learn-more-${service.title.toLowerCase()}`}
+                >
+                  {t.learnMore}
+                  <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+                </Button>
               </div>
             );
           })}

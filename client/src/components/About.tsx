@@ -1,5 +1,5 @@
 import { useLanguage } from "@/hooks/useLanguage";
-import { Award, CheckCircle, Shield } from "lucide-react";
+import { Award, CheckCircle, Shield, Users, Trophy, Clock } from "lucide-react";
 
 export default function About() {
   const { t } = useLanguage();
@@ -9,51 +9,82 @@ export default function About() {
       icon: Award,
       title: t.features.excellence.title,
       description: t.features.excellence.description,
-      color: "bg-clentra-navy"
+      gradient: "bg-gradient-primary"
     },
     {
       icon: CheckCircle,
       title: t.features.oneStop.title,
       description: t.features.oneStop.description,
-      color: "bg-clentra-teal"
+      gradient: "bg-gradient-secondary"
     },
     {
       icon: Shield,
       title: t.features.trusted.title,
       description: t.features.trusted.description,
-      color: "bg-clentra-orange"
+      gradient: "bg-clentra-teal"
+    }
+  ];
+
+  const stats = [
+    {
+      icon: Users,
+      number: "500+",
+      label: "Projects",
+      gradient: "bg-gradient-primary"
+    },
+    {
+      icon: Trophy,
+      number: "200+",
+      label: "Happy Clients",
+      gradient: "bg-gradient-secondary"
+    },
+    {
+      icon: Clock,
+      number: "5+",
+      label: "Years",
+      gradient: "bg-clentra-teal"
     }
   ];
 
   return (
-    <section id="about" className="py-24 bg-white">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div className="animate-fade-in">
-            <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-8 text-balance">
+    <section id="about" className="py-32 relative overflow-hidden">
+      {/* Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-white to-blue-50"></div>
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-20 items-center">
+          {/* Left Content */}
+          <div className="animate-fade-in-left">
+            <div className="inline-flex items-center gap-2 px-6 py-3 bg-white/60 backdrop-blur-sm rounded-full border border-white/40 mb-8">
+              <Award className="w-5 h-5 text-clentra-navy" />
+              <span className="text-sm font-semibold text-clentra-dark-navy">About Clentra</span>
+            </div>
+            
+            <h2 className="text-5xl lg:text-6xl font-display font-bold text-clentra-dark-navy mb-8 text-balance">
               {t.aboutTitle}
             </h2>
-            <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+            
+            <p className="text-xl text-gray-700 mb-12 leading-relaxed">
               {t.aboutDescription}
             </p>
 
-            <div className="space-y-6">
+            <div className="space-y-8">
               {features.map((feature, index) => {
                 const Icon = feature.icon;
                 return (
                   <div
                     key={feature.title}
-                    className="flex items-start animate-slide-up"
+                    className="flex items-start animate-fade-in-up"
                     style={{ animationDelay: `${index * 200}ms` }}
                   >
-                    <div className={`w-12 h-12 ${feature.color} rounded-full flex items-center justify-center mr-4 flex-shrink-0`}>
-                      <Icon className="w-6 h-6 text-white" />
+                    <div className={`w-16 h-16 ${feature.gradient} rounded-2xl flex items-center justify-center mr-6 flex-shrink-0 shadow-lg`}>
+                      <Icon className="w-8 h-8 text-white" />
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold text-gray-900 mb-2">
+                      <h3 className="text-2xl font-display font-semibold text-gray-900 mb-3">
                         {feature.title}
                       </h3>
-                      <p className="text-gray-600">
+                      <p className="text-gray-600 leading-relaxed">
                         {feature.description}
                       </p>
                     </div>
@@ -63,29 +94,32 @@ export default function About() {
             </div>
           </div>
 
-          <div className="relative animate-slide-up">
-            {/* Modern office buildings representing professional services */}
-            <img
-              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=800"
-              alt="Modern professional office representing quality business services"
-              className="rounded-2xl shadow-2xl w-full h-auto hover-lift"
-            />
+          {/* Right Content */}
+          <div className="relative animate-fade-in-right">
+            {/* Main Image */}
+            <div className="glass-card rounded-3xl p-8 hover-glow">
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800"
+                alt="Modern professional office representing quality business services"
+                className="rounded-2xl w-full h-auto shadow-2xl"
+              />
+            </div>
 
-            {/* Overlay Stats */}
-            <div className="absolute bottom-8 left-8 right-8 bg-white/95 backdrop-blur-sm rounded-xl p-6 shadow-lg">
-              <div className="grid grid-cols-3 gap-4 text-center">
-                <div data-testid="stat-projects">
-                  <div className="text-2xl font-bold text-clentra-navy">500+</div>
-                  <div className="text-sm text-gray-600">Projects</div>
-                </div>
-                <div data-testid="stat-clients">
-                  <div className="text-2xl font-bold text-clentra-navy">200+</div>
-                  <div className="text-sm text-gray-600">Happy Clients</div>
-                </div>
-                <div data-testid="stat-years">
-                  <div className="text-2xl font-bold text-clentra-navy">5+</div>
-                  <div className="text-sm text-gray-600">Years</div>
-                </div>
+            {/* Floating Stats */}
+            <div className="absolute -bottom-8 -left-8 right-8 glass-card rounded-2xl p-8 shadow-2xl">
+              <div className="grid grid-cols-3 gap-6 text-center">
+                {stats.map((stat, index) => {
+                  const Icon = stat.icon;
+                  return (
+                    <div key={stat.label} className="animate-fade-in-up" style={{ animationDelay: `${index * 100 + 400}ms` }}>
+                      <div className={`w-12 h-12 ${stat.gradient} rounded-xl flex items-center justify-center mx-auto mb-3`}>
+                        <Icon className="w-6 h-6 text-white" />
+                      </div>
+                      <div className="text-3xl font-display font-bold text-clentra-dark-navy">{stat.number}</div>
+                      <div className="text-sm font-medium text-gray-600">{stat.label}</div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           </div>

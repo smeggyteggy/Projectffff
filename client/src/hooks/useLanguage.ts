@@ -12,7 +12,9 @@ export function useLanguage() {
   const switchLanguage = (lang: string) => {
     setCurrentLanguage(lang);
     localStorage.setItem('clentra-language', lang);
-    document.documentElement.lang = lang;
+    // Set proper language codes for HTML lang attribute
+    const langCode = lang === 'nl' ? 'nl-NL' : 'en-US';
+    document.documentElement.lang = langCode;
   };
 
   useEffect(() => {
