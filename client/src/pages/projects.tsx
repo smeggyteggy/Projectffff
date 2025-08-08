@@ -216,17 +216,13 @@ export default function ProjectsPage() {
                   <p className="text-gray-600 mb-4 text-sm">
                     {project.description}
                   </p>
-                  <div className="flex flex-wrap gap-1 mb-4">
+                  <div className="flex flex-wrap gap-1">
                     {project.services.map((service, idx) => (
                       <Badge key={idx} variant="outline" className="text-xs">
                         {service}
                       </Badge>
                     ))}
                   </div>
-                  <Button variant="outline" size="sm" className="w-full group-hover:bg-clentra-navy group-hover:text-white transition-colors">
-                    <Eye className="h-4 w-4 mr-2" />
-                    View Details
-                  </Button>
                 </CardContent>
               </Card>
             ))}
@@ -245,7 +241,7 @@ export default function ProjectsPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4">
+              <Button size="lg" className="btn-primary px-8 py-4">
                 <Users className="h-5 w-5 mr-2" />
                 Start Your Project
               </Button>

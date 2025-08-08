@@ -129,14 +129,14 @@ export default function Services() {
 
                   <div className="flex gap-3">
                     <Link href={`/services/${service.id}`} className="flex-1">
-                      <Button className="w-full bg-clentra-accent hover:bg-clentra-accent/90 text-white">
+                      <Button className="w-full btn-primary">
                         {t.learnMore}
                         <ArrowRight className="h-4 w-4 ml-2" />
                       </Button>
                     </Link>
                     <Link href="/contact">
-                      <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                        <span className="text-clentra-navy font-semibold">{t.getQuote}</span>
+                      <Button variant="outline" className="btn-secondary font-semibold">
+                        <span className="font-semibold">{t.getQuote}</span>
                       </Button>
                     </Link>
                   </div>
@@ -159,9 +159,9 @@ export default function Services() {
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg">
-                  <Phone className="h-5 w-5 mr-2 text-white" />
-                  <span className="text-white font-semibold">Get Free Quote</span>
+                <Button size="lg" className="btn-primary font-semibold px-8 py-4 text-lg">
+                  <Phone className="h-5 w-5 mr-2" />
+                  <span className="font-semibold">Get Free Quote</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg">

@@ -74,7 +74,7 @@ export default function Services() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-lg"></div>
                 <div className="absolute bottom-4 left-4">
-                  <div className="bg-clentra-navy p-2 rounded-lg">
+                  <div className="bg-white/20 backdrop-blur-sm p-2 rounded-lg">
                     <service.icon className="h-6 w-6 text-white" />
                   </div>
                 </div>

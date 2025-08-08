@@ -68,7 +68,7 @@ export default function CareersPage() {
       department: "Construction",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€28,000 - €35,000",
+      salary: "€15-18/hour",
       icon: Building2,
       description: "Lead construction projects from planning to completion. Manage teams, coordinate with clients, and ensure quality delivery.",
       requirements: [
@@ -85,7 +85,7 @@ export default function CareersPage() {
       department: "Cleaning Services",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€22,000 - €26,000",
+      salary: "€12-15/hour",
       icon: Sparkles,
       description: "Provide high-quality cleaning services for commercial and residential clients. Train junior staff and maintain quality standards.",
       requirements: [
@@ -102,7 +102,7 @@ export default function CareersPage() {
       department: "Landscaping",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€24,000 - €30,000",
+      salary: "€13-16/hour",
       icon: Home,
       description: "Design and implement landscape projects. Work with clients to create beautiful and functional outdoor spaces.",
       requirements: [
@@ -119,7 +119,7 @@ export default function CareersPage() {
       department: "Moving Services",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€24,000 - €30,000",
+      salary: "€14-17/hour",
       icon: Truck,
       description: "Coordinate moving services, manage logistics, and ensure smooth relocations for residential and commercial clients.",
       requirements: [
@@ -136,7 +136,7 @@ export default function CareersPage() {
       department: "Administration",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€22,000 - €28,000",
+      salary: "€11-14/hour",
       icon: Users,
       description: "Handle customer inquiries, schedule services, and provide excellent customer support across all service departments.",
       requirements: [
@@ -153,7 +153,7 @@ export default function CareersPage() {
       department: "Quality Assurance",
       location: "Almere, Netherlands",
       type: "Part-time",
-      salary: "€20,000 - €25,000",
+      salary: "€10-13/hour",
       icon: Shield,
       description: "Inspect completed work across all departments to ensure quality standards are met and maintained.",
       requirements: [
@@ -343,7 +343,7 @@ export default function CareersPage() {
                   </div>
                   
                   <Button 
-                    className="w-full bg-clentra-navy hover:bg-clentra-light-navy text-white"
+                    className="w-full btn-primary"
                     onClick={handleEmailApplication}
                   >
                     <Send className="h-4 w-4 mr-2" />
