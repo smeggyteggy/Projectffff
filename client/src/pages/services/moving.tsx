@@ -90,18 +90,18 @@ export default function MovingService() {
               {t.moving.title}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Stress-free moving services across the Netherlands. Professional, reliable, and affordable relocation solutions.
+              {t.movingService.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4">
-                  Get Moving Quote
+                  {t.movingService.hero.getQuote}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.movingService.hero.callNow}</span>
               </Button>
             </div>
           </div>
@@ -114,13 +114,13 @@ export default function MovingService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Our Moving Services
+                {t.movingService.overview.title}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Whether you're moving across town or across the country, our professional team ensures your belongings arrive safely and on time.
+                {t.movingService.overview.description}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {movingServices?.map((service, index) => (
+                {t.movingService.services?.map((service, index) => (
                   <div key={index} className="flex items-center gap-3">
                     <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
                     <span className="text-gray-700">{service}</span>
@@ -130,12 +130,12 @@ export default function MovingService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary">
-                    Get Quote
+                    {t.movingService.overview.getQuote}
                   </Button>
                 </Link>
                 <Link href="/about">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Learn More</span>
+                    <span className="font-semibold">{t.movingService.overview.learnMore}</span>
                   </Button>
                 </Link>
               </div>
@@ -214,28 +214,32 @@ export default function MovingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Moving Services?
+              {t.aboutTitle}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional, reliable, and stress-free moving experience you can trust
+              {t.aboutDescription}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature, index) => (
-              <Card key={index} className="text-center hover:shadow-xl transition-shadow group">
-                <CardContent className="p-8">
-                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
-                    <feature.icon className="h-8 w-8 text-white" />
-                  </div>
-                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                    {feature.title}
-                  </h3>
-                  <p className="text-gray-600">
-                    {feature.description}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
+            {Object.entries(t.movingService.features).map(([key, feature], index) => {
+              const icons = [Shield, Award, Clock, Users];
+              const IconComponent = icons[index];
+              return (
+                <Card key={key} className="text-center hover:shadow-xl transition-shadow group">
+                  <CardContent className="p-8">
+                    <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                      <IconComponent className="h-8 w-8 text-white" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                      {feature.title}
+                    </h3>
+                    <p className="text-gray-600">
+                      {feature.description}
+                    </p>
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -275,15 +279,15 @@ export default function MovingService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.readyToMove || "Ready to Make Your Move?"}
+            {t.movingService.cta.title}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.movingQuoteDesc || "Get a free moving quote today and let our professionals handle your relocation with care."}
+            {t.movingService.cta.description}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
-                {t.freeMovingQuote || "Get Free Moving Quote"}
+                {t.movingService.cta.getQuote}
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">

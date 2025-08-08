@@ -22,8 +22,8 @@ export default function About() {
     },
     {
       icon: Clock,
-      title: "Reliable Service",
-      description: "On-time delivery and consistent quality",
+      title: t.homePage.whyChoose.reliableService.title,
+      description: t.homePage.whyChoose.reliableService.description,
     },
   ];
 

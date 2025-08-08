@@ -1,3 +1,4 @@
+import React from "react";
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -87,21 +88,21 @@ export default function ConstructionService() {
               Premium Construction Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              Construction Services
+              {t.constructionService.hero.title}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Professional construction and renovation services for residential and commercial projects in the Netherlands.
+              {t.constructionService.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4">
-                  {t.getQuote}
+                  {t.constructionService.hero.getQuote}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.constructionService.hero.callNow}</span>
               </Button>
             </div>
           </div>
@@ -114,13 +115,13 @@ export default function ConstructionService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Our Construction Services
+                {t.constructionService.overview.title}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                From small renovations to major construction projects, our experienced team delivers exceptional results with attention to detail and craftsmanship.
+                {t.constructionService.overview.description}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {constructionServices?.map((service, index) => (
+                {t.constructionService.services?.map((service, index) => (
                   <div key={index} className="flex items-center gap-3">
                     <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
                     <span className="text-gray-700">{service}</span>
@@ -128,16 +129,16 @@ export default function ConstructionService() {
                 ))}
               </div>
               <div className="mb-6">
-                <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
+                <h3 className="text-lg font-semibold text-clentra-navy mb-4">{t.constructionService.overview.specializedServices}</h3>
                 <div className="flex flex-wrap gap-3">
                   <Link href="/services/kitchen-renovation">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">Kitchen Renovation</span>
+                      <span className="font-semibold">{t.constructionService.overview.kitchenRenovation}</span>
                     </Button>
                   </Link>
                   <Link href="/services/bathroom-remodel">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">Bathroom Remodel</span>
+                      <span className="font-semibold">{t.constructionService.overview.bathroomRemodel}</span>
                     </Button>
                   </Link>
                 </div>
@@ -145,12 +146,12 @@ export default function ConstructionService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary">
-                    Get Started
+                    {t.constructionService.overview.getStarted}
                   </Button>
                 </Link>
                 <Link href="/about">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Learn More</span>
+                    <span className="font-semibold">{t.constructionService.overview.learnMore}</span>
                   </Button>
                 </Link>
               </div>
@@ -178,28 +179,32 @@ export default function ConstructionService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Construction Services?
+              {t.aboutTitle}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional expertise, quality materials, and commitment to excellence in every project
+              {t.aboutDescription}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature, index) => (
-              <Card key={index} className="text-center hover:shadow-xl transition-shadow group">
-                <CardContent className="p-8">
-                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
-                    <feature.icon className="h-8 w-8 text-white" />
-                  </div>
-                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                    {feature.title}
-                  </h3>
-                  <p className="text-gray-600">
-                    {feature.description}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
+            {Object.entries(t.constructionService.features).map(([key, feature], index) => {
+              const icons = [Shield, Award, Clock, Users];
+              const IconComponent = icons[index];
+              return (
+                <Card key={key} className="text-center hover:shadow-xl transition-shadow group">
+                  <CardContent className="p-8">
+                    <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                      <IconComponent className="h-8 w-8 text-white" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-clentra-navy mb-3">
+                      {feature.title}
+                    </h3>
+                    <p className="text-gray-600">
+                      {feature.description}
+                    </p>
+                  </CardContent>
+                </Card>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -260,10 +265,10 @@ export default function ConstructionService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Our Construction Process
+              {t.constructionService.process.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From initial consultation to project completion, we ensure quality and professionalism at every step
+              {t.constructionService.process.subtitle}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
@@ -289,15 +294,15 @@ export default function ConstructionService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Start Your Construction Project?
+            {t.constructionService.cta.title}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for a free consultation and detailed quote for your construction needs.
+            {t.constructionService.cta.description}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
-                {t.getQuote}
+                {t.constructionService.cta.getQuote}
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">

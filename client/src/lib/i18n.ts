@@ -797,6 +797,123 @@ export interface TranslationStrings {
     };
   };
 
+  // Home Page Specific Sections
+  homePage: {
+    whyChoose: {
+      title: string;
+      subtitle: string;
+      reliableService: {
+        title: string;
+        description: string;
+      };
+    };
+    testimonials: {
+      title: string;
+      subtitle: string;
+      clients: {
+        maria: {
+          name: string;
+          role: string;
+          text: string;
+        };
+        jan: {
+          name: string;
+          role: string;
+          text: string;
+        };
+        sophie: {
+          name: string;
+          role: string;
+          text: string;
+        };
+        erik: {
+          name: string;
+          role: string;
+          text: string;
+        };
+        lisa: {
+          name: string;
+          role: string;
+          text: string;
+        };
+      };
+    };
+    trustedPartner: {
+      title: string;
+      subtitle: string;
+      features: {
+        licensed: {
+          title: string;
+          description: string;
+        };
+        rated: {
+          title: string;
+          description: string;
+        };
+        experienced: {
+          title: string;
+          description: string;
+        };
+        guarantee: {
+          title: string;
+          description: string;
+        };
+      };
+      buttons: {
+        getFreeQuote: string;
+        viewServices: string;
+      };
+    };
+  };
+
+  // Contact Page Specific Sections
+  contactPage: {
+    contactMethods: {
+      callUs: {
+        title: string;
+        subtitle: string;
+        phone: string;
+      };
+      emailUs: {
+        title: string;
+        subtitle: string;
+        email: string;
+      };
+      location: {
+        title: string;
+        subtitle: string;
+        address: string;
+      };
+    };
+    whyChoose: {
+      title: string;
+      subtitle: string;
+      features: {
+        licensed: string;
+        rated: string;
+        experienced: string;
+        guarantee: string;
+      };
+    };
+    professionalServices: {
+      title: string;
+      subtitle: string;
+    };
+  };
+
+  // Common Buttons and Actions
+  commonButtons: {
+    getFreeQuote: string;
+    learnMore: string;
+    callNow: string;
+    emailUs: string;
+    viewServices: string;
+    getStarted: string;
+    contactUs: string;
+    requestQuote: string;
+    exploreServices: string;
+  };
+
   // About Page
   aboutPage: {
     title: string;
@@ -923,6 +1040,123 @@ export const translations: Record<string, TranslationStrings> = {
         title: "Trusted & Reliable",
         description: "Fully insured and bonded with a proven track record of reliability and customer satisfaction throughout the Netherlands."
       },
+    },
+
+    // Home Page Sections
+    homePage: {
+      whyChoose: {
+        title: "Why Choose Clentra?",
+        subtitle: "Discover what makes us the preferred choice for multiservice solutions",
+        reliableService: {
+          title: "Reliable Service",
+          description: "On-time delivery and consistent quality"
+        }
+      },
+      testimonials: {
+        title: "What Our Clients Say",
+        subtitle: "Don't just take our word for it - hear from our satisfied customers across the Netherlands",
+        clients: {
+          maria: {
+            name: "Maria van der Berg",
+            role: "Homeowner",
+            text: "Clentra transformed our home with their excellent construction work. Professional, reliable, and the quality exceeded our expectations!"
+          },
+          jan: {
+            name: "Jan Bakker",
+            role: "Business Owner",
+            text: "Their cleaning service is outstanding. My office has never looked better. The team is thorough and always on time."
+          },
+          sophie: {
+            name: "Sophie de Vries",
+            role: "Property Manager",
+            text: "From moving to landscaping, Clentra handles all our property needs. One call, multiple services - it's that simple!"
+          },
+          erik: {
+            name: "Erik Jansen",
+            role: "Homeowner",
+            text: "Their landscaping team created our dream garden. Beautiful design, quality work, and excellent customer service throughout."
+          },
+          lisa: {
+            name: "Lisa Vermeer",
+            role: "Restaurant Owner",
+            text: "Helped us relocate our restaurant efficiently. Professional moving service with care for our equipment. Highly recommended!"
+          }
+        }
+      },
+      trustedPartner: {
+        title: "Your Trusted Partner Since 2015",
+        subtitle: "With over 10 years of experience serving clients across the Netherlands, Clentra B.V. has built a reputation for excellence, reliability, and customer satisfaction.",
+        features: {
+          licensed: {
+            title: "Fully Licensed & Insured",
+            description: "Complete protection for your peace of mind"
+          },
+          rated: {
+            title: "5-Star Rated Service",
+            description: "Consistently excellent customer satisfaction"
+          },
+          experienced: {
+            title: "Experienced Professionals",
+            description: "Years of expertise across all service areas"
+          },
+          guarantee: {
+            title: "Satisfaction Guarantee",
+            description: "We stand behind our work 100%"
+          }
+        },
+        buttons: {
+          getFreeQuote: "Get Free Quote",
+          viewServices: "View Our Services"
+        }
+      }
+    },
+
+    // Contact Page Sections
+    contactPage: {
+      contactMethods: {
+        callUs: {
+          title: "Call Us Now",
+          subtitle: "Speak directly with our team",
+          phone: "+31 (6) 86131907"
+        },
+        emailUs: {
+          title: "Email Us",
+          subtitle: "Send us your project details",
+          email: "info@clentra.nl"
+        },
+        location: {
+          title: "Our Location",
+          subtitle: "Visit our office or service area",
+          address: "Operetteweg 21R, 1323 VK, Almere"
+        }
+      },
+      whyChoose: {
+        title: "Why Choose Clentra Complete Section",
+        subtitle: "Your reliable partner for all multiservice needs",
+        features: {
+          licensed: "Licensed & Insured",
+          rated: "5-Star Rated",
+          experienced: "10+ Years Experience",
+          guarantee: "100% Satisfaction Guarantee"
+        }
+      },
+      professionalServices: {
+        title: "Our Professional Services",
+        subtitle: "Comprehensive solutions across four key sectors"
+      }
+    },
+
+    // Common Buttons
+    commonButtons: {
+      getFreeQuote: "Get Free Quote",
+      learnMore: "Learn More",
+      callNow: "Call Now",
+      emailUs: "Email Us",
+      viewServices: "View Services",
+      getStarted: "Get Started",
+      contactUs: "Contact Us",
+      requestQuote: "Request Quote",
+      exploreServices: "Explore Services"
     },
     
     stats: {
@@ -1880,6 +2114,123 @@ export const translations: Record<string, TranslationStrings> = {
         title: "Vertrouwd & Betrouwbaar",
         description: "Volledig verzekerd en gebonden met bewezen track record van betrouwbaarheid en klanttevredenheid door heel Nederland."
       },
+    },
+
+    // Home Page Sections - Dutch
+    homePage: {
+      whyChoose: {
+        title: "Waarom Kiezen voor Clentra?",
+        subtitle: "Ontdek wat ons de voorkeurskeuze maakt voor multidienst oplossingen",
+        reliableService: {
+          title: "Betrouwbare Service",
+          description: "Op tijd levering en consistente kwaliteit"
+        }
+      },
+      testimonials: {
+        title: "Wat Onze Klanten Zeggen",
+        subtitle: "Geloof ons niet alleen op ons woord - hoor van onze tevreden klanten door heel Nederland",
+        clients: {
+          maria: {
+            name: "Maria van der Berg",
+            role: "Huiseigenaar",
+            text: "Clentra heeft ons huis getransformeerd met hun uitstekende bouwwerk. Professioneel, betrouwbaar, en de kwaliteit overtrof onze verwachtingen!"
+          },
+          jan: {
+            name: "Jan Bakker",
+            role: "Bedrijfseigenaar",
+            text: "Hun schoonmaakservice is uitstekend. Mijn kantoor heeft er nog nooit zo goed uitgezien. Het team is grondig en altijd op tijd."
+          },
+          sophie: {
+            name: "Sophie de Vries",
+            role: "Property Manager",
+            text: "Van verhuizen tot tuinonderhoud, Clentra regelt al onze vastgoedbehoeften. Één telefoontje, meerdere diensten - zo eenvoudig is het!"
+          },
+          erik: {
+            name: "Erik Jansen",
+            role: "Huiseigenaar",
+            text: "Hun tuinteam heeft onze droomtuin gecreëerd. Prachtig ontwerp, kwaliteitswerk, en uitstekende klantenservice."
+          },
+          lisa: {
+            name: "Lisa Vermeer",
+            role: "Restaurant Eigenaar",
+            text: "Hielp ons ons restaurant efficiënt te verhuizen. Professionele verhuisservice met zorg voor onze apparatuur. Zeer aanbevolen!"
+          }
+        }
+      },
+      trustedPartner: {
+        title: "Uw Vertrouwde Partner Sinds 2015",
+        subtitle: "Met meer dan 10 jaar ervaring in het bedienen van klanten door heel Nederland, heeft Clentra B.V. een reputatie opgebouwd van excellentie, betrouwbaarheid en klanttevredenheid.",
+        features: {
+          licensed: {
+            title: "Volledig Gelicentieerd & Verzekerd",
+            description: "Volledige bescherming voor uw gemoedsrust"
+          },
+          rated: {
+            title: "5-Sterren Beoordeelde Service",
+            description: "Consistent uitstekende klanttevredenheid"
+          },
+          experienced: {
+            title: "Ervaren Professionals",
+            description: "Jaren van expertise in alle servicegebieden"
+          },
+          guarantee: {
+            title: "Tevredenheidsgarantie",
+            description: "Wij staan 100% achter ons werk"
+          }
+        },
+        buttons: {
+          getFreeQuote: "Gratis Offerte Aanvragen",
+          viewServices: "Bekijk Onze Diensten"
+        }
+      }
+    },
+
+    // Contact Page Sections - Dutch
+    contactPage: {
+      contactMethods: {
+        callUs: {
+          title: "Bel Ons Nu",
+          subtitle: "Spreek direct met ons team",
+          phone: "+31 (6) 86131907"
+        },
+        emailUs: {
+          title: "E-mail Ons",
+          subtitle: "Stuur ons uw projectdetails",
+          email: "info@clentra.nl"
+        },
+        location: {
+          title: "Onze Locatie",
+          subtitle: "Bezoek ons kantoor of servicegebied",
+          address: "Operetteweg 21R, 1323 VK, Almere"
+        }
+      },
+      whyChoose: {
+        title: "Waarom Kiezen voor Clentra Complete Sectie",
+        subtitle: "Uw betrouwbare partner voor alle multidienst behoeften",
+        features: {
+          licensed: "Gelicentieerd & Verzekerd",
+          rated: "5-Sterren Beoordeeld",
+          experienced: "10+ Jaar Ervaring",
+          guarantee: "100% Tevredenheidsgarantie"
+        }
+      },
+      professionalServices: {
+        title: "Onze Professionele Diensten",
+        subtitle: "Uitgebreide oplossingen in vier belangrijke sectoren"
+      }
+    },
+
+    // Common Buttons - Dutch
+    commonButtons: {
+      getFreeQuote: "Gratis Offerte Aanvragen",
+      learnMore: "Meer Informatie",
+      callNow: "Bel Nu",
+      emailUs: "E-mail Ons",
+      viewServices: "Bekijk Diensten",
+      getStarted: "Aan de Slag",
+      contactUs: "Contact Opnemen",
+      requestQuote: "Offerte Aanvragen",
+      exploreServices: "Ontdek Diensten"
     },
     
     stats: {

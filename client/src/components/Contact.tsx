@@ -11,66 +11,66 @@ export default function Contact() {
   const testimonials = [
     {
       id: 1,
-      name: "Maria van der Berg",
-      role: "Homeowner",
+      name: t.homePage.testimonials.clients.maria.name,
+      role: t.homePage.testimonials.clients.maria.role,
       image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
-      text: "Clentra transformed our home with their excellent construction work. Professional, reliable, and the quality exceeded our expectations!"
+      text: t.homePage.testimonials.clients.maria.text
     },
     {
       id: 2,
-      name: "Jan Bakker",
-      role: "Business Owner",
+      name: t.homePage.testimonials.clients.jan.name,
+      role: t.homePage.testimonials.clients.jan.role,
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
-      text: "Their cleaning service is outstanding. My office has never looked better. The team is thorough and always on time."
+      text: t.homePage.testimonials.clients.jan.text
     },
     {
       id: 3,
-      name: "Sophie de Vries",
-      role: "Property Manager",
+      name: t.homePage.testimonials.clients.sophie.name,
+      role: t.homePage.testimonials.clients.sophie.role,
       image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
-      text: "From moving to landscaping, Clentra handles all our property needs. One call, multiple services - it's that simple!"
+      text: t.homePage.testimonials.clients.sophie.text
     },
     {
       id: 4,
-      name: "Erik Jansen",
-      role: "Homeowner",
+      name: t.homePage.testimonials.clients.erik.name,
+      role: t.homePage.testimonials.clients.erik.role,
       image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
-      text: "Their landscaping team created our dream garden. Beautiful design, quality work, and excellent customer service throughout."
+      text: t.homePage.testimonials.clients.erik.text
     },
     {
       id: 5,
-      name: "Lisa Vermeer",
-      role: "Restaurant Owner",
+      name: t.homePage.testimonials.clients.lisa.name,
+      role: t.homePage.testimonials.clients.lisa.role,
       image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80",
       rating: 5,
-      text: "Helped us relocate our restaurant efficiently. Professional moving service with care for our equipment. Highly recommended!"
+      text: t.homePage.testimonials.clients.lisa.text
     }
   ];
 
   const trustFeatures = [
     {
       icon: Shield,
-      title: "Fully Licensed & Insured",
-      description: "Complete protection for your peace of mind"
+      title: t.homePage.trustedPartner.features.licensed.title,
+      description: t.homePage.trustedPartner.features.licensed.description
     },
     {
       icon: Award,
-      title: "5-Star Rated Service",
-      description: "Consistently excellent customer satisfaction"
+      title: t.homePage.trustedPartner.features.rated.title,
+      description: t.homePage.trustedPartner.features.rated.description
     },
     {
       icon: Users,
-      title: "Experienced Professionals",
-      description: "Years of expertise across all service areas"
+      title: t.homePage.trustedPartner.features.experienced.title,
+      description: t.homePage.trustedPartner.features.experienced.description
     },
     {
       icon: CheckCircle,
-      title: "Satisfaction Guarantee",
-      description: "We stand behind our work 100%"
+      title: t.homePage.trustedPartner.features.guarantee.title,
+      description: t.homePage.trustedPartner.features.guarantee.description
     }
   ];
 
@@ -79,10 +79,10 @@ export default function Contact() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-clentra-navy mb-4">
-            What Our Clients Say
+            {t.homePage.testimonials.title}
           </h2>
           <p className="text-xl text-clentra-gray max-w-3xl mx-auto">
-            Don't just take our word for it - hear from our satisfied customers across the Netherlands
+            {t.homePage.testimonials.subtitle}
           </p>
         </div>
 
@@ -191,9 +191,9 @@ export default function Contact() {
         {/* Trust Builder Section */}
         <div className="text-center">
           <div className="bg-white shadow-xl rounded-xl max-w-4xl mx-auto p-12">
-            <h3 className="text-4xl font-bold mb-6 text-clentra-navy">Your Trusted Partner Since 2015</h3>
+            <h3 className="text-4xl font-bold mb-6 text-clentra-navy">{t.homePage.trustedPartner.title}</h3>
             <p className="text-xl mb-8 text-gray-700 max-w-2xl mx-auto">
-              With over 10 years of experience serving clients across the Netherlands, Clentra B.V. has built a reputation for excellence, reliability, and customer satisfaction.
+              {t.homePage.trustedPartner.subtitle}
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
@@ -212,13 +212,13 @@ export default function Contact() {
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4 text-lg">
                   <Phone className="h-5 w-5 mr-2" />
-                  <span className="font-semibold">Get Free Quote</span>
+                  <span className="font-semibold">{t.homePage.trustedPartner.buttons.getFreeQuote}</span>
                 </Button>
               </Link>
               <Link href="/services">
                 <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 text-lg">
                   <Mail className="h-5 w-5 mr-2" />
-                  <span className="font-semibold">View Our Services</span>
+                  <span className="font-semibold">{t.homePage.trustedPartner.buttons.viewServices}</span>
                 </Button>
               </Link>
             </div>

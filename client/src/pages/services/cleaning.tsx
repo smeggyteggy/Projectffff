@@ -87,21 +87,21 @@ export default function CleaningService() {
               Professional Cleaning Services
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              {typeof t.cleaning.title === 'string' ? t.cleaning.title : 'Cleaning Services'}
+              {t.cleaningService.hero.title}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Professional cleaning services for homes and businesses across the Netherlands. Reliable, thorough, and eco-friendly.
+              {t.cleaningService.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4">
-                  {t.getQuote}
+                  {t.cleaningService.hero.getQuote}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Sparkles className="h-5 w-5 mr-2" />
-                <span className="font-semibold">View Services</span>
+                <span className="font-semibold">{t.commonButtons.viewServices}</span>
               </Button>
             </div>
           </div>
