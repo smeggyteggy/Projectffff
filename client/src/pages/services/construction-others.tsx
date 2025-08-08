@@ -40,6 +40,7 @@ export default function ConstructionOthersService() {
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
+        <div className="absolute inset-0 bg-black/40"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
@@ -53,7 +54,7 @@ export default function ConstructionOthersService() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
+                <Button size="lg" className="btn-primary px-8 py-4 font-semibold" data-testid="button-get-quote">
                   <Settings className="h-5 w-5 mr-2" />
                   Get Quote
                 </Button>
