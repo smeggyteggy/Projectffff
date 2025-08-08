@@ -1,123 +1,142 @@
 import { useLanguage } from "@/hooks/useLanguage";
-import { Link } from "wouter";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Grid3X3, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Square, Home } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ScrollToTop from "@/components/ScrollToTop";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { 
+  CheckCircle, 
+  Palette, 
+  Shield, 
+  Clock, 
+  Phone,
+  Mail,
+  Star
+} from "lucide-react";
 
 export default function TilingService() {
   const { t } = useLanguage();
 
-  const tilingServices = [
-    "Wall tiling",
-    "Floor tiling", 
-    "Bathroom tiling",
-    "Kitchen tiling",
-    "Ceramic tiles",
-    "Porcelain tiles",
-    "Natural stone",
-    "Tile repair"
+  const qualityFeatures = [
+    {
+      icon: CheckCircle,
+      title: t.tilingService.features.quality.title,
+      description: t.tilingService.features.quality.description
+    },
+    {
+      icon: Palette,
+      title: t.tilingService.features.materials.title, 
+      description: t.tilingService.features.materials.description
+    },
+    {
+      icon: Shield,
+      title: t.tilingService.features.precision.title,
+      description: t.tilingService.features.precision.description
+    },
+    {
+      icon: Clock,
+      title: t.tilingService.features.warranty.title,
+      description: t.tilingService.features.warranty.description
+    }
   ];
 
-  const tilingFeatures = [
-    { icon: Grid3X3, title: "Expert Installation", description: "Precise tile installation with perfect alignment" },
-    { icon: Square, title: "Quality Materials", description: "Premium tiles and adhesives for lasting results" },
-    { icon: Shield, title: "Waterproof Sealing", description: "Professional sealing for moisture protection" },
-    { icon: Clock, title: "Efficient Work", description: "Timely completion with minimal disruption" }
-  ];
+  const handleGetQuote = () => {
+    window.location.href = '/contact';
+  };
+
+  const handleCallNow = () => {
+    window.location.href = '/contact';
+  };
 
   return (
     <div className="min-h-screen">
       <Header />
 
       {/* Hero Section */}
-      <section className="relative py-20 overflow-hidden text-white"
+      <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
+        <div className="absolute inset-0 bg-black/40"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Expert Tiling
+              {t.tilingService.hero.badge}
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Tiling Services
+              {t.tilingService.hero.title}
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Expert tiling for walls, floors, bathrooms, and kitchens with precision and quality craftsmanship
+              {t.tilingService.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
-                  <Grid3X3 className="h-5 w-5 mr-2" />
-                  Get Quote
-                </Button>
-              </Link>
-              <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
+              <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4" onClick={handleGetQuote}>
+                <Mail className="h-5 w-5 mr-2" />
+                {t.tilingService.hero.getQuote}
+              </Button>
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4" onClick={handleCallNow}>
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                {t.tilingService.hero.callNow}
               </Button>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Services Overview */}
-      <section className="py-20 bg-white">
+      {/* Service Overview */}
+      <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Professional Tiling Services
+                {t.tilingService.overview.title}
               </h2>
-              <p className="text-lg text-gray-700 mb-8">
-                Transform your spaces with our expert tiling services. We specialize in precision installation for all types of tiles in kitchens, bathrooms, and throughout your home.
+              <p className="text-xl text-gray-600 leading-relaxed">
+                {t.tilingService.overview.description}
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {tilingServices.map((service, index) => (
-                  <div key={index} className="flex items-center gap-3" data-testid={`tiling-service-${index}`}>
-                    <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
-                    <span className="text-gray-700">{service}</span>
-                  </div>
-                ))}
-              </div>
             </div>
-            <div className="relative">
-              <img
-                src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&h=600&q=80"
-                alt="Professional tiling work"
-                className="rounded-2xl shadow-2xl"
-              />
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+              {t.tilingService.services.map((service, index) => (
+                <Card key={index} className="hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6 text-center">
+                    <CheckCircle className="h-8 w-8 text-clentra-accent mx-auto mb-3" />
+                    <h3 className="font-semibold text-clentra-navy">{service}</h3>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </div>
         </div>
       </section>
 
-      {/* Features */}
-      <section className="py-20 bg-clentra-light-gray">
+      {/* Quality Features */}
+      <section className="py-20 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Tiling Services?
+              {t.tilingService.qualityFeaturesTitle}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional expertise, quality materials, and precision installation for beautiful, lasting results
+              What sets our tiling services apart from the competition
             </p>
           </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {tilingFeatures.map((feature, index) => (
-              <Card key={index} className="text-center hover:shadow-xl transition-shadow group" data-testid={`card-feature-${feature.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <CardContent className="p-8">
-                  <div className="bg-clentra-accent p-4 rounded-full w-16 h-16 mx-auto mb-6 group-hover:scale-110 transition-transform">
-                    <feature.icon className="h-8 w-8 text-white" />
+            {qualityFeatures.map((feature, index) => (
+              <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                <CardContent className="p-6">
+                  <div className="bg-clentra-accent p-3 rounded-full w-16 h-16 mx-auto mb-4">
+                    <feature.icon className="h-10 w-10 text-white" />
                   </div>
-                  <h3 className="text-xl font-semibold text-clentra-navy mb-3">{feature.title}</h3>
-                  <p className="text-gray-600">{feature.description}</p>
+                  <h3 className="text-lg font-bold text-clentra-navy mb-3">
+                    {feature.title}
+                  </h3>
+                  <p className="text-gray-600">
+                    {feature.description}
+                  </p>
                 </CardContent>
               </Card>
             ))}
@@ -125,30 +144,39 @@ export default function TilingService() {
         </div>
       </section>
 
+      {/* Process Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+              {t.tilingService.process.title}
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              {t.tilingService.process.subtitle}
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
-      <section className="py-16 bg-clentra-navy">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready for Beautiful New Tiles?
-          </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for expert tiling services with precision installation and quality materials.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact">
-              <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3" data-testid="button-contact-us">
-                {t.getQuote}
-              </Button>
-            </Link>
-            <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              Call Now: +31 20 123 4567
+      <section className="py-20 bg-clentra-navy text-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-4xl font-bold mb-6">
+              {t.tilingService.cta.title}
+            </h2>
+            <p className="text-xl mb-8 text-white/90">
+              {t.tilingService.cta.description}
+            </p>
+            <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4" onClick={handleGetQuote}>
+              <Mail className="h-5 w-5 mr-2" />
+              {t.tilingService.cta.getQuote}
             </Button>
           </div>
         </div>
       </section>
 
       <Footer />
-      <ScrollToTop />
     </div>
   );
 }

@@ -515,6 +515,394 @@ export interface TranslationStrings {
   };
 
   // Individual Service Pages
+  
+  // Tiling Service
+  tilingService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      quality: {
+        title: string;
+        description: string;
+      };
+      materials: {
+        title: string;
+        description: string;
+      };
+      precision: {
+        title: string;
+        description: string;
+      };
+      warranty: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Kitchen Renovation Service
+  kitchenRenovationService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      custom: {
+        title: string;
+        description: string;
+      };
+      quality: {
+        title: string;
+        description: string;
+      };
+      timeline: {
+        title: string;
+        description: string;
+      };
+      warranty: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Bathroom Remodel Service
+  bathroomRemodelService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      modern: {
+        title: string;
+        description: string;
+      };
+      plumbing: {
+        title: string;
+        description: string;
+      };
+      waterproof: {
+        title: string;
+        description: string;
+      };
+      fixtures: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // House Cleaning Service
+  houseCleaningService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      thorough: {
+        title: string;
+        description: string;
+      };
+      flexible: {
+        title: string;
+        description: string;
+      };
+      trusted: {
+        title: string;
+        description: string;
+      };
+      supplies: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Office Cleaning Service
+  officeCleaningService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      professional: {
+        title: string;
+        description: string;
+      };
+      schedule: {
+        title: string;
+        description: string;
+      };
+      health: {
+        title: string;
+        description: string;
+      };
+      customized: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Garden Design Service
+  gardenDesignService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      creative: {
+        title: string;
+        description: string;
+      };
+      sustainable: {
+        title: string;
+        description: string;
+      };
+      maintenance: {
+        title: string;
+        description: string;
+      };
+      consultation: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Garden Maintenance Service
+  gardenMaintenanceService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      regular: {
+        title: string;
+        description: string;
+      };
+      seasonal: {
+        title: string;
+        description: string;
+      };
+      equipment: {
+        title: string;
+        description: string;
+      };
+      expertise: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Local Residential Moves Service
+  localResidentialMovesService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      local: {
+        title: string;
+        description: string;
+      };
+      careful: {
+        title: string;
+        description: string;
+      };
+      efficient: {
+        title: string;
+        description: string;
+      };
+      affordable: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Office Business Relocations Service
+  officeBusinessRelocationsService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      minimal: {
+        title: string;
+        description: string;
+      };
+      secure: {
+        title: string;
+        description: string;
+      };
+      coordination: {
+        title: string;
+        description: string;
+      };
+      setup: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
   movingService: {
     hero: {
       badge: string;
@@ -1990,6 +2378,466 @@ export const translations: Record<string, TranslationStrings> = {
     landscapingConsultation: "Contact us today for expert landscaping consultation and design services.",
     freeConsultation: "Get Free Consultation",
 
+    // Service Pages Translations
+    tilingService: {
+      hero: {
+        badge: "Professional Tiling Services",
+        title: "Tiling Services",
+        subtitle: "Expert tile installation for bathrooms, kitchens, floors, and walls with precision and quality craftsmanship.",
+        getQuote: "Get Tiling Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Professional Tile Installation",
+        description: "Transform your space with our expert tiling services. We specialize in ceramic, porcelain, natural stone, and mosaic tile installation for residential and commercial properties."
+      },
+      services: [
+        "Bathroom Tiling",
+        "Kitchen Backsplashes",
+        "Floor Tiling",
+        "Wall Tiling",
+        "Natural Stone Installation",
+        "Mosaic Tiling",
+        "Tile Repair & Replacement",
+        "Waterproofing"
+      ],
+      features: {
+        quality: {
+          title: "Premium Quality Materials",
+          description: "We use only the highest quality tiles and adhesives for lasting results"
+        },
+        materials: {
+          title: "Wide Range of Materials",
+          description: "Ceramic, porcelain, natural stone, and specialty tiles available"
+        },
+        precision: {
+          title: "Precise Installation",
+          description: "Meticulous attention to detail ensures perfect alignment and finish"
+        },
+        warranty: {
+          title: "Workmanship Warranty",
+          description: "All tile installations come with our comprehensive warranty"
+        }
+      },
+      process: {
+        title: "Our Tiling Process",
+        subtitle: "From surface preparation to final sealing, we ensure perfect tile installation every time."
+      },
+      cta: {
+        title: "Ready for Beautiful New Tiles?",
+        description: "Contact us today for a free consultation and detailed quote for your tiling project.",
+        getQuote: "Get Free Tiling Quote"
+      }
+    },
+
+    kitchenRenovationService: {
+      hero: {
+        badge: "Kitchen Renovation Experts",
+        title: "Kitchen Renovation",
+        subtitle: "Transform your kitchen with our complete renovation services. Modern designs, quality materials, and expert craftsmanship.",
+        getQuote: "Get Kitchen Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Complete Kitchen Transformation",
+        description: "Create the kitchen of your dreams with our full renovation services. From design consultation to final installation, we handle every aspect of your kitchen renovation project."
+      },
+      services: [
+        "Kitchen Design & Planning",
+        "Cabinet Installation",
+        "Countertop Installation",
+        "Appliance Integration",
+        "Plumbing & Electrical",
+        "Flooring Installation",
+        "Backsplash Tiling",
+        "Lighting Design"
+      ],
+      features: {
+        custom: {
+          title: "Custom Design Solutions",
+          description: "Tailored kitchen designs that match your lifestyle and preferences"
+        },
+        quality: {
+          title: "Quality Craftsmanship",
+          description: "Expert installation using premium materials and proven techniques"
+        },
+        timeline: {
+          title: "Efficient Timeline",
+          description: "Projects completed on schedule with minimal disruption to your home"
+        },
+        warranty: {
+          title: "Comprehensive Warranty",
+          description: "Full warranty coverage on all materials and workmanship"
+        }
+      },
+      process: {
+        title: "Kitchen Renovation Process",
+        subtitle: "Our systematic approach ensures your kitchen renovation is completed to perfection."
+      },
+      cta: {
+        title: "Ready for Your Dream Kitchen?",
+        description: "Start your kitchen transformation today with a free design consultation and detailed quote.",
+        getQuote: "Get Free Kitchen Quote"
+      }
+    },
+
+    bathroomRemodelService: {
+      hero: {
+        badge: "Bathroom Remodeling Specialists",
+        title: "Bathroom Remodeling",
+        subtitle: "Complete bathroom renovations with modern fixtures, quality materials, and expert installation throughout the Netherlands.",
+        getQuote: "Get Bathroom Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Complete Bathroom Renovation",
+        description: "Transform your bathroom into a modern, functional space with our comprehensive remodeling services. We handle everything from design to final installation."
+      },
+      services: [
+        "Bathroom Design & Layout",
+        "Plumbing & Electrical",
+        "Tile Installation",
+        "Fixture Installation",
+        "Vanity & Storage Solutions",
+        "Shower & Bath Installation",
+        "Waterproofing",
+        "Ventilation Systems"
+      ],
+      features: {
+        modern: {
+          title: "Modern Design Solutions",
+          description: "Contemporary bathroom designs with the latest fixtures and finishes"
+        },
+        plumbing: {
+          title: "Complete Plumbing Services",
+          description: "Full plumbing installation and updates by certified professionals"
+        },
+        waterproof: {
+          title: "Waterproofing Expertise",
+          description: "Proper waterproofing to prevent moisture damage and ensure longevity"
+        },
+        fixtures: {
+          title: "Quality Fixtures",
+          description: "Premium bathroom fixtures and accessories for lasting performance"
+        }
+      },
+      process: {
+        title: "Bathroom Remodeling Process",
+        subtitle: "Our proven process ensures your bathroom renovation meets your expectations and timeline."
+      },
+      cta: {
+        title: "Ready for a New Bathroom?",
+        description: "Transform your bathroom with our expert remodeling services. Contact us for a free consultation.",
+        getQuote: "Get Free Bathroom Quote"
+      }
+    },
+
+    houseCleaningService: {
+      hero: {
+        badge: "Professional House Cleaning",
+        title: "House Cleaning Services",
+        subtitle: "Reliable residential cleaning services to keep your home spotless. Regular, deep cleaning, and move-in/out services available.",
+        getQuote: "Get Cleaning Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Residential Cleaning Excellence",
+        description: "Keep your home clean and healthy with our professional house cleaning services. We offer flexible scheduling and customized cleaning plans for every household."
+      },
+      services: [
+        "Regular House Cleaning",
+        "Deep Cleaning Services",
+        "Kitchen Cleaning",
+        "Bathroom Sanitization",
+        "Bedroom & Living Areas",
+        "Window Cleaning",
+        "Floor Care & Vacuuming",
+        "Dusting & Polishing"
+      ],
+      features: {
+        thorough: {
+          title: "Thorough Cleaning",
+          description: "Comprehensive cleaning checklist ensures no area is overlooked"
+        },
+        flexible: {
+          title: "Flexible Scheduling",
+          description: "Weekly, bi-weekly, monthly, or one-time cleaning services available"
+        },
+        trusted: {
+          title: "Trusted & Insured",
+          description: "Background-checked staff with full insurance coverage"
+        },
+        supplies: {
+          title: "Eco-Friendly Supplies",
+          description: "Safe, non-toxic cleaning products that are gentle on your family and pets"
+        }
+      },
+      process: {
+        title: "Our House Cleaning Process",
+        subtitle: "Systematic approach to ensure consistent, high-quality cleaning results every visit."
+      },
+      cta: {
+        title: "Ready for a Spotless Home?",
+        description: "Experience the convenience of professional house cleaning. Book your service today.",
+        getQuote: "Schedule House Cleaning"
+      }
+    },
+
+    officeCleaningService: {
+      hero: {
+        badge: "Commercial Office Cleaning",
+        title: "Office Cleaning Services",
+        subtitle: "Professional commercial cleaning services for offices, retail spaces, and business facilities across the Netherlands.",
+        getQuote: "Get Office Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Professional Office Cleaning",
+        description: "Maintain a clean, healthy work environment with our comprehensive office cleaning services. We provide flexible scheduling to minimize disruption to your business operations."
+      },
+      services: [
+        "Daily Office Cleaning",
+        "Restroom Sanitization",
+        "Floor Care & Maintenance",
+        "Desk & Workstation Cleaning",
+        "Kitchen & Break Room",
+        "Trash & Recycling",
+        "Window & Glass Cleaning",
+        "Carpet Cleaning"
+      ],
+      features: {
+        professional: {
+          title: "Professional Standards",
+          description: "Trained cleaning staff following strict commercial cleaning protocols"
+        },
+        schedule: {
+          title: "Flexible Scheduling",
+          description: "Cleaning services during off-hours to avoid business disruption"
+        },
+        health: {
+          title: "Health & Safety Focus",
+          description: "Sanitization and disinfection protocols to maintain workplace health"
+        },
+        customized: {
+          title: "Customized Service Plans",
+          description: "Tailored cleaning programs to meet your specific business needs"
+        }
+      },
+      process: {
+        title: "Office Cleaning Process",
+        subtitle: "Systematic commercial cleaning approach ensures consistent results and professional standards."
+      },
+      cta: {
+        title: "Ready for a Cleaner Workspace?",
+        description: "Improve your workplace environment with our professional office cleaning services.",
+        getQuote: "Get Office Cleaning Quote"
+      }
+    },
+
+    gardenDesignService: {
+      hero: {
+        badge: "Creative Garden Design",
+        title: "Garden Design Services",
+        subtitle: "Transform your outdoor space with custom garden design and landscaping solutions tailored to the Dutch climate and your vision.",
+        getQuote: "Get Design Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Custom Garden Design",
+        description: "Create beautiful, functional outdoor spaces with our professional garden design services. We combine creativity, sustainability, and practicality to design gardens that thrive in the Netherlands."
+      },
+      services: [
+        "Garden Design & Planning",
+        "Plant Selection & Layout",
+        "Hardscape Design",
+        "Irrigation Planning",
+        "Seasonal Garden Design",
+        "Sustainable Landscaping",
+        "Garden Installation",
+        "Maintenance Planning"
+      ],
+      features: {
+        creative: {
+          title: "Creative Design Solutions",
+          description: "Unique garden designs that reflect your personality and enhance your property"
+        },
+        sustainable: {
+          title: "Sustainable Practices",
+          description: "Eco-friendly designs using native plants and water-efficient methods"
+        },
+        maintenance: {
+          title: "Low-Maintenance Options",
+          description: "Beautiful gardens designed for easy care and long-term sustainability"
+        },
+        consultation: {
+          title: "Expert Consultation",
+          description: "Professional advice on plant selection, soil conditions, and garden care"
+        }
+      },
+      process: {
+        title: "Garden Design Process",
+        subtitle: "From initial consultation to final installation, we guide you through every step of creating your perfect garden."
+      },
+      cta: {
+        title: "Ready to Transform Your Garden?",
+        description: "Start creating your dream outdoor space with our professional garden design services.",
+        getQuote: "Get Free Design Consultation"
+      }
+    },
+
+    gardenMaintenanceService: {
+      hero: {
+        badge: "Professional Garden Care",
+        title: "Garden Maintenance",
+        subtitle: "Keep your garden beautiful year-round with our comprehensive maintenance services including pruning, planting, and seasonal care.",
+        getQuote: "Get Maintenance Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Complete Garden Care",
+        description: "Maintain the beauty and health of your garden with our professional maintenance services. Regular care ensures your outdoor space remains vibrant throughout the seasons."
+      },
+      services: [
+        "Lawn Care & Mowing",
+        "Pruning & Trimming",
+        "Weeding & Pest Control",
+        "Fertilization Programs",
+        "Seasonal Planting",
+        "Irrigation Maintenance",
+        "Garden Cleanup",
+        "Tree & Shrub Care"
+      ],
+      features: {
+        regular: {
+          title: "Regular Maintenance Plans",
+          description: "Scheduled visits to keep your garden healthy and beautiful year-round"
+        },
+        seasonal: {
+          title: "Seasonal Care Programs",
+          description: "Specialized treatments for spring preparation, summer care, and winter protection"
+        },
+        equipment: {
+          title: "Professional Equipment",
+          description: "Commercial-grade tools and equipment for efficient, quality results"
+        },
+        expertise: {
+          title: "Horticultural Expertise",
+          description: "Knowledgeable staff with extensive plant and garden care experience"
+        }
+      },
+      process: {
+        title: "Garden Maintenance Process",
+        subtitle: "Our systematic approach ensures your garden receives the right care at the right time."
+      },
+      cta: {
+        title: "Keep Your Garden Beautiful",
+        description: "Maintain your garden's beauty with our professional maintenance services.",
+        getQuote: "Start Maintenance Plan"
+      }
+    },
+
+    localResidentialMovesService: {
+      hero: {
+        badge: "Local Moving Specialists",
+        title: "Local Residential Moves",
+        subtitle: "Stress-free local moving services for homes and apartments within the Netherlands. Professional, careful, and efficient relocations.",
+        getQuote: "Get Moving Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Local Moving Excellence",
+        description: "Make your local move smooth and stress-free with our professional residential moving services. We handle everything from packing to unpacking in your new home."
+      },
+      services: [
+        "Local Home Moving",
+        "Apartment Relocations",
+        "Packing & Unpacking",
+        "Furniture Protection",
+        "Loading & Unloading",
+        "Short-Distance Transport",
+        "Same-Day Moving",
+        "Storage Solutions"
+      ],
+      features: {
+        local: {
+          title: "Local Area Expertise",
+          description: "Extensive knowledge of local areas, traffic patterns, and best routes"
+        },
+        careful: {
+          title: "Careful Handling",
+          description: "Professional techniques to protect your furniture and belongings"
+        },
+        efficient: {
+          title: "Efficient Service",
+          description: "Quick, organized moves that minimize time and disruption"
+        },
+        affordable: {
+          title: "Transparent Pricing",
+          description: "Clear, upfront pricing with no hidden fees or surprises"
+        }
+      },
+      process: {
+        title: "Local Moving Process",
+        subtitle: "Our streamlined process ensures your local move is completed efficiently and safely."
+      },
+      cta: {
+        title: "Ready for Your Local Move?",
+        description: "Make your next move stress-free with our professional local moving services.",
+        getQuote: "Get Free Moving Quote"
+      }
+    },
+
+    officeBusinessRelocationsService: {
+      hero: {
+        badge: "Commercial Relocation Experts",
+        title: "Office & Business Relocations",
+        subtitle: "Professional commercial moving services for offices, retail stores, and businesses with minimal downtime and maximum efficiency.",
+        getQuote: "Get Business Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Business Relocation Specialists",
+        description: "Relocate your business with confidence. Our commercial moving services are designed to minimize downtime and ensure your business operations resume quickly in your new location."
+      },
+      services: [
+        "Office Relocations",
+        "Retail Store Moving",
+        "Equipment Transportation",
+        "Furniture Disassembly/Assembly",
+        "IT Equipment Moving",
+        "File & Document Transport",
+        "Weekend & After-Hours Moving",
+        "Storage & Logistics"
+      ],
+      features: {
+        minimal: {
+          title: "Minimal Downtime",
+          description: "Strategic planning to minimize business interruption during the move"
+        },
+        secure: {
+          title: "Secure Handling",
+          description: "Special care for sensitive equipment, documents, and valuable assets"
+        },
+        coordination: {
+          title: "Project Coordination",
+          description: "Dedicated move coordinator to manage every aspect of your relocation"
+        },
+        setup: {
+          title: "Quick Setup",
+          description: "Efficient unpacking and setup to get your business operational quickly"
+        }
+      },
+      process: {
+        title: "Business Relocation Process",
+        subtitle: "Our proven process ensures your business move is executed smoothly with minimal disruption."
+      },
+      cta: {
+        title: "Planning a Business Move?",
+        description: "Trust our commercial relocation experts for a seamless business move.",
+        getQuote: "Get Business Moving Quote"
+      }
+    },
+
     aboutPage: {
       title: "About Clentra B.V.",
       subtitle: "Your trusted Dutch multiservice contractor with a commitment to excellence, reliability, and customer satisfaction.",
@@ -3123,6 +3971,466 @@ export const translations: Record<string, TranslationStrings> = {
     transformOutdoorSpace: "Transformeer Uw Buitenruimte",
     landscapingConsultation: "Neem vandaag contact met ons op voor deskundige tuinarchitectuur consultatie en ontwerpservices.",
     freeConsultation: "Krijg Gratis Consultatie",
+
+    // Service Pages Translations (Dutch)
+    tilingService: {
+      hero: {
+        badge: "Professionele Tegelwerk Diensten",
+        title: "Tegelwerk Diensten",
+        subtitle: "Deskundige tegelinstallatie voor badkamers, keukens, vloeren en wanden met precisie en kwaliteitsvakmanschap.",
+        getQuote: "Krijg Tegelwerk Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Professionele Tegelinstallatie",
+        description: "Transformeer uw ruimte met onze deskundige tegelwerkdiensten. We specialiseren in keramiek, porselein, natuursteen en mozaïektegelinstallatie voor residentiële en commerciële eigendommen."
+      },
+      services: [
+        "Badkamer Betegeling",
+        "Keuken Achterwanden",
+        "Vloer Betegeling",
+        "Wand Betegeling",
+        "Natuursteen Installatie",
+        "Mozaïek Betegeling",
+        "Tegel Reparatie & Vervanging",
+        "Waterdichting"
+      ],
+      features: {
+        quality: {
+          title: "Premium Kwaliteitsmaterialen",
+          description: "We gebruiken alleen de hoogste kwaliteit tegels en lijmen voor blijvende resultaten"
+        },
+        materials: {
+          title: "Breed Scala aan Materialen",
+          description: "Keramiek, porselein, natuursteen en speciale tegels beschikbaar"
+        },
+        precision: {
+          title: "Precieze Installatie",
+          description: "Nauwgezette aandacht voor detail zorgt voor perfecte uitlijning en afwerking"
+        },
+        warranty: {
+          title: "Vakmanschap Garantie",
+          description: "Alle tegelinstallaties komen met onze uitgebreide garantie"
+        }
+      },
+      process: {
+        title: "Ons Tegelwerkproces",
+        subtitle: "Van oppervlaktevoorbereiding tot definitieve verzegeling, we zorgen voor perfecte tegelinstallatie elke keer."
+      },
+      cta: {
+        title: "Klaar voor Mooie Nieuwe Tegels?",
+        description: "Neem vandaag contact met ons op voor een gratis consultatie en gedetailleerde offerte voor uw tegelproject.",
+        getQuote: "Krijg Gratis Tegelwerk Offerte"
+      }
+    },
+
+    kitchenRenovationService: {
+      hero: {
+        badge: "Keukenrenovatie Experts",
+        title: "Keukenrenovatie",
+        subtitle: "Transformeer uw keuken met onze complete renovatiediensten. Moderne ontwerpen, kwaliteitsmaterialen en expert vakmanschap.",
+        getQuote: "Krijg Keuken Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Complete Keukentransformatie",
+        description: "Creëer de keuken van uw dromen met onze volledige renovatiediensten. Van ontwerpadvies tot definitieve installatie, we behandelen elk aspect van uw keukenrenovatieproject."
+      },
+      services: [
+        "Keukenontwerp & Planning",
+        "Kast Installatie",
+        "Werkblad Installatie",
+        "Apparatuur Integratie",
+        "Loodgieter & Elektriciteit",
+        "Vloerinstallatie",
+        "Achterwand Betegeling",
+        "Verlichtingsontwerp"
+      ],
+      features: {
+        custom: {
+          title: "Aangepaste Ontwerpoplossingen",
+          description: "Op maat gemaakte keukenontwerpen die passen bij uw levensstijl en voorkeuren"
+        },
+        quality: {
+          title: "Kwaliteitsvakmanschap",
+          description: "Deskundige installatie met premium materialen en bewezen technieken"
+        },
+        timeline: {
+          title: "Efficiënte Timeline",
+          description: "Projecten voltooid volgens planning met minimale verstoring van uw huis"
+        },
+        warranty: {
+          title: "Uitgebreide Garantie",
+          description: "Volledige garantiedekking op alle materialen en vakmanschap"
+        }
+      },
+      process: {
+        title: "Keukenrenovatie Proces",
+        subtitle: "Onze systematische aanpak zorgt ervoor dat uw keukenrenovatie tot in de perfectie wordt voltooid."
+      },
+      cta: {
+        title: "Klaar voor Uw Droomkeuken?",
+        description: "Start vandaag uw keukentransformatie met een gratis ontwerpadvies en gedetailleerde offerte.",
+        getQuote: "Krijg Gratis Keuken Offerte"
+      }
+    },
+
+    bathroomRemodelService: {
+      hero: {
+        badge: "Badkamerverbouwing Specialisten",
+        title: "Badkamerverbouwing",
+        subtitle: "Complete badkamerrenovaties met moderne armaturen, kwaliteitsmaterialen en deskundige installatie door heel Nederland.",
+        getQuote: "Krijg Badkamer Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Complete Badkamerrenovatie",
+        description: "Transformeer uw badkamer in een moderne, functionele ruimte met onze uitgebreide verbouwingsdiensten. We regelen alles van ontwerp tot definitieve installatie."
+      },
+      services: [
+        "Badkamerontwerp & Indeling",
+        "Loodgieter & Elektriciteit",
+        "Tegelinstallatie",
+        "Armatuurinstallatie",
+        "Wastafel & Opbergoplossingen",
+        "Douche & Bad Installatie",
+        "Waterdichting",
+        "Ventilatiesystemen"
+      ],
+      features: {
+        modern: {
+          title: "Moderne Ontwerpoplossingen",
+          description: "Hedendaagse badkamerontwerpen met de nieuwste armaturen en afwerkingen"
+        },
+        plumbing: {
+          title: "Complete Loodgietersdiensten",
+          description: "Volledige loodgietersinstallatie en updates door gecertificeerde professionals"
+        },
+        waterproof: {
+          title: "Waterdichting Expertise",
+          description: "Juiste waterdichting om vochtschade te voorkomen en duurzaamheid te garanderen"
+        },
+        fixtures: {
+          title: "Kwaliteitsarmaturen",
+          description: "Premium badkamerarmaturen en accessoires voor blijvende prestaties"
+        }
+      },
+      process: {
+        title: "Badkamerverbouwing Proces",
+        subtitle: "Ons bewezen proces zorgt ervoor dat uw badkamerrenovatie aan uw verwachtingen en timeline voldoet."
+      },
+      cta: {
+        title: "Klaar voor een Nieuwe Badkamer?",
+        description: "Transformeer uw badkamer met onze deskundige verbouwingsdiensten. Neem contact met ons op voor een gratis advies.",
+        getQuote: "Krijg Gratis Badkamer Offerte"
+      }
+    },
+
+    houseCleaningService: {
+      hero: {
+        badge: "Professionele Huisschoonmaak",
+        title: "Huisschoonmaak Diensten",
+        subtitle: "Betrouwbare residentiële schoonmaakdiensten om uw huis vlekkeloos te houden. Reguliere, grondige schoonmaak en verhuis diensten beschikbaar.",
+        getQuote: "Krijg Schoonmaak Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Residentiële Schoonmaak Excellentie",
+        description: "Houd uw huis schoon en gezond met onze professionele huisschoonmaakdiensten. We bieden flexibele planning en aangepaste schoonmaakplannen voor elk huishouden."
+      },
+      services: [
+        "Reguliere Huisschoonmaak",
+        "Grondige Schoonmaak Diensten",
+        "Keukenschoonmaak",
+        "Badkamer Sanitatie",
+        "Slaapkamer & Woonruimtes",
+        "Glaswassen",
+        "Vloerverzorging & Stofzuigen",
+        "Afstoffen & Poetsen"
+      ],
+      features: {
+        thorough: {
+          title: "Grondige Schoonmaak",
+          description: "Uitgebreide schoonmaakchecklist zorgt ervoor dat geen gebied wordt overgeslagen"
+        },
+        flexible: {
+          title: "Flexibele Planning",
+          description: "Wekelijks, tweewekelijks, maandelijks of eenmalige schoonmaakdiensten beschikbaar"
+        },
+        trusted: {
+          title: "Vertrouwd & Verzekerd",
+          description: "Gescreend personeel met volledige verzekeringsdekking"
+        },
+        supplies: {
+          title: "Milieuvriendelijke Benodigdheden",
+          description: "Veilige, niet-toxische schoonmaakproducten die zacht zijn voor uw gezin en huisdieren"
+        }
+      },
+      process: {
+        title: "Ons Huisschoonmaak Proces",
+        subtitle: "Systematische aanpak om consistente, hoogwaardige schoonmaakresultaten bij elk bezoek te garanderen."
+      },
+      cta: {
+        title: "Klaar voor een Vlekkeloos Huis?",
+        description: "Ervaar het gemak van professionele huisschoonmaak. Boek vandaag uw dienst.",
+        getQuote: "Plan Huisschoonmaak"
+      }
+    },
+
+    officeCleaningService: {
+      hero: {
+        badge: "Commerciële Kantoorschoonmaak",
+        title: "Kantoorschoonmaak Diensten",
+        subtitle: "Professionele commerciële schoonmaakdiensten voor kantoren, winkelruimtes en bedrijfsfaciliteiten door heel Nederland.",
+        getQuote: "Krijg Kantoor Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Professionele Kantoorschoonmaak",
+        description: "Handhaaf een schone, gezonde werkomgeving met onze uitgebreide kantoorschoonmaakdiensten. We bieden flexibele planning om verstoring van uw bedrijfsvoering te minimaliseren."
+      },
+      services: [
+        "Dagelijkse Kantoorschoonmaak",
+        "Toilet Sanitatie",
+        "Vloerverzorging & Onderhoud",
+        "Bureau & Werkplek Schoonmaak",
+        "Keuken & Pauzeruimte",
+        "Afval & Recycling",
+        "Raam & Glas Schoonmaak",
+        "Tapijtreiniging"
+      ],
+      features: {
+        professional: {
+          title: "Professionele Standaarden",
+          description: "Getraind schoonmaakpersoneel dat strikte commerciële schoonmaakprotocollen volgt"
+        },
+        schedule: {
+          title: "Flexibele Planning",
+          description: "Schoonmaakdiensten buiten kantooruren om bedrijfsverstoring te vermijden"
+        },
+        health: {
+          title: "Gezondheids & Veiligheid Focus",
+          description: "Sanitatie en desinfectieprotocollen om werkplekgezondheid te handhaven"
+        },
+        customized: {
+          title: "Aangepaste Serviceplannen",
+          description: "Op maat gemaakte schoonmaakprogramma's om aan uw specifieke bedrijfsbehoeften te voldoen"
+        }
+      },
+      process: {
+        title: "Kantoorschoonmaak Proces",
+        subtitle: "Systematische commerciële schoonmaakaanpak zorgt voor consistente resultaten en professionele standaarden."
+      },
+      cta: {
+        title: "Klaar voor een Schonere Werkplek?",
+        description: "Verbeter uw werkomgeving met onze professionele kantoorschoonmaakdiensten.",
+        getQuote: "Krijg Kantoorschoonmaak Offerte"
+      }
+    },
+
+    gardenDesignService: {
+      hero: {
+        badge: "Creatief Tuinontwerp",
+        title: "Tuinontwerp Diensten",
+        subtitle: "Transformeer uw buitenruimte met aangepast tuinontwerp en tuinarchitectuur oplossingen afgestemd op het Nederlandse klimaat en uw visie.",
+        getQuote: "Krijg Ontwerp Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Aangepast Tuinontwerp",
+        description: "Creëer mooie, functionele buitenruimtes met onze professionele tuinontwerpdiensten. We combineren creativiteit, duurzaamheid en prakticaliteit om tuinen te ontwerpen die gedijen in Nederland."
+      },
+      services: [
+        "Tuinontwerp & Planning",
+        "Plantselectie & Indeling",
+        "Hardscape Ontwerp",
+        "Irrigatieplanning",
+        "Seizoensgebonden Tuinontwerp",
+        "Duurzame Tuinarchitectuur",
+        "Tuininstallatie",
+        "Onderhoudsplanning"
+      ],
+      features: {
+        creative: {
+          title: "Creatieve Ontwerpoplossingen",
+          description: "Unieke tuinontwerpen die uw persoonlijkheid weerspiegelen en uw eigendom verbeteren"
+        },
+        sustainable: {
+          title: "Duurzame Praktijken",
+          description: "Milieuvriendelijke ontwerpen met inheemse planten en waterefficiënte methoden"
+        },
+        maintenance: {
+          title: "Onderhoudsarme Opties",
+          description: "Mooie tuinen ontworpen voor eenvoudige verzorging en lange-termijn duurzaamheid"
+        },
+        consultation: {
+          title: "Deskundig Advies",
+          description: "Professioneel advies over plantselectie, bodemomstandigheden en tuinverzorging"
+        }
+      },
+      process: {
+        title: "Tuinontwerp Proces",
+        subtitle: "Van eerste consultatie tot definitieve installatie, we begeleiden u door elke stap van het creëren van uw perfecte tuin."
+      },
+      cta: {
+        title: "Klaar om Uw Tuin te Transformeren?",
+        description: "Begin met het creëren van uw droom buitenruimte met onze professionele tuinontwerpdiensten.",
+        getQuote: "Krijg Gratis Ontwerp Consultatie"
+      }
+    },
+
+    gardenMaintenanceService: {
+      hero: {
+        badge: "Professionele Tuinverzorging",
+        title: "Tuinonderhoud",
+        subtitle: "Houd uw tuin het hele jaar door mooi met onze uitgebreide onderhoudsdiensten inclusief snoeien, planten en seizoensgebonden verzorging.",
+        getQuote: "Krijg Onderhoud Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Complete Tuinverzorging",
+        description: "Handhaaf de schoonheid en gezondheid van uw tuin met onze professionele onderhoudsdiensten. Regelmatige verzorging zorgt ervoor dat uw buitenruimte vibrant blijft door de seizoenen."
+      },
+      services: [
+        "Gazonverzorging & Maaien",
+        "Snoeien & Trimmen",
+        "Onkruid & Plaagbestrijding",
+        "Bemestingsprogramma's",
+        "Seizoensgebonden Beplanting",
+        "Irrigatie Onderhoud",
+        "Tuinopruiming",
+        "Boom & Struik Verzorging"
+      ],
+      features: {
+        regular: {
+          title: "Reguliere Onderhoudsplannen",
+          description: "Geplande bezoeken om uw tuin het hele jaar door gezond en mooi te houden"
+        },
+        seasonal: {
+          title: "Seizoensgebonden Verzorgingsprogramma's",
+          description: "Gespecialiseerde behandelingen voor lentevoorbereiding, zomerverzorging en winterbescherming"
+        },
+        equipment: {
+          title: "Professionele Apparatuur",
+          description: "Commerciële gereedschappen en apparatuur voor efficiënte, kwaliteitsresultaten"
+        },
+        expertise: {
+          title: "Tuinbouw Expertise",
+          description: "Deskundig personeel met uitgebreide plant- en tuinverzorgingservaring"
+        }
+      },
+      process: {
+        title: "Tuinonderhoud Proces",
+        subtitle: "Onze systematische aanpak zorgt ervoor dat uw tuin de juiste verzorging krijgt op het juiste moment."
+      },
+      cta: {
+        title: "Houd Uw Tuin Mooi",
+        description: "Handhaaf de schoonheid van uw tuin met onze professionele onderhoudsdiensten.",
+        getQuote: "Start Onderhoudsplan"
+      }
+    },
+
+    localResidentialMovesService: {
+      hero: {
+        badge: "Lokale Verhuizing Specialisten",
+        title: "Lokale Residentiële Verhuizingen",
+        subtitle: "Stressvrije lokale verhuisdiensten voor huizen en appartementen binnen Nederland. Professioneel, zorgvuldig en efficiënt verhuizen.",
+        getQuote: "Krijg Verhuis Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Lokale Verhuis Excellentie",
+        description: "Maak uw lokale verhuis soepel en stressvrij met onze professionele residentiële verhuisdiensten. We regelen alles van inpakken tot uitpakken in uw nieuwe huis."
+      },
+      services: [
+        "Lokale Huisverhuizing",
+        "Appartement Verhuizingen",
+        "Inpakken & Uitpakken",
+        "Meubelbescherming",
+        "Laden & Lossen",
+        "Korte Afstand Transport",
+        "Zelfde-Dag Verhuizing",
+        "Opslagoplossingen"
+      ],
+      features: {
+        local: {
+          title: "Lokale Gebied Expertise",
+          description: "Uitgebreide kennis van lokale gebieden, verkeerspatronen en beste routes"
+        },
+        careful: {
+          title: "Zorgvuldige Behandeling",
+          description: "Professionele technieken om uw meubels en bezittingen te beschermen"
+        },
+        efficient: {
+          title: "Efficiënte Service",
+          description: "Snelle, georganiseerde verhuizingen die tijd en verstoring minimaliseren"
+        },
+        affordable: {
+          title: "Transparante Prijsstelling",
+          description: "Duidelijke, vooraf vastgestelde prijzen zonder verborgen kosten of verrassingen"
+        }
+      },
+      process: {
+        title: "Lokale Verhuis Proces",
+        subtitle: "Ons gestroomlijnde proces zorgt ervoor dat uw lokale verhuis efficiënt en veilig wordt voltooid."
+      },
+      cta: {
+        title: "Klaar voor Uw Lokale Verhuis?",
+        description: "Maak uw volgende verhuis stressvrij met onze professionele lokale verhuisdiensten.",
+        getQuote: "Krijg Gratis Verhuis Offerte"
+      }
+    },
+
+    officeBusinessRelocationsService: {
+      hero: {
+        badge: "Commerciële Verhuizing Experts",
+        title: "Kantoor & Bedrijf Verhuizingen",
+        subtitle: "Professionele commerciële verhuisdiensten voor kantoren, winkels en bedrijven met minimale downtime en maximale efficiëntie.",
+        getQuote: "Krijg Bedrijf Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Bedrijf Verhuizing Specialisten",
+        description: "Verhuis uw bedrijf met vertrouwen. Onze commerciële verhuisdiensten zijn ontworpen om downtime te minimaliseren en ervoor te zorgen dat uw bedrijfsvoering snel wordt hervat op uw nieuwe locatie."
+      },
+      services: [
+        "Kantoorverhuizingen",
+        "Winkel Verhuizingen",
+        "Apparatuur Transport",
+        "Meubel Demontage/Montage",
+        "IT Apparatuur Verhuizen",
+        "Bestand & Document Transport",
+        "Weekend & Na-Uren Verhuizen",
+        "Opslag & Logistiek"
+      ],
+      features: {
+        minimal: {
+          title: "Minimale Downtime",
+          description: "Strategische planning om bedrijfsverstoring tijdens de verhuis te minimaliseren"
+        },
+        secure: {
+          title: "Veilige Behandeling",
+          description: "Speciale zorg voor gevoelige apparatuur, documenten en waardevolle bezittingen"
+        },
+        coordination: {
+          title: "Project Coördinatie",
+          description: "Toegewijde verhuis coördinator om elk aspect van uw verhuizing te beheren"
+        },
+        setup: {
+          title: "Snelle Inrichting",
+          description: "Efficiënt uitpakken en inrichten om uw bedrijf snel operationeel te krijgen"
+        }
+      },
+      process: {
+        title: "Bedrijf Verhuizing Proces",
+        subtitle: "Ons bewezen proces zorgt ervoor dat uw bedrijfsverhuis soepel wordt uitgevoerd met minimale verstoring."
+      },
+      cta: {
+        title: "Plant u een Bedrijfsverhuis?",
+        description: "Vertrouw onze commerciële verhuizing experts voor een naadloze bedrijfsverhuis.",
+        getQuote: "Krijg Bedrijf Verhuis Offerte"
+      }
+    },
 
     // New sections
     projects: "Projecten",

@@ -48,15 +48,14 @@ export default function KitchenRenovationService() {
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="bg-white/20 text-white border-white/30 mb-6">
-              <ChefHat className="h-4 w-4 mr-2" />
-              Kitchen Renovation
+            <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
+              {t.kitchenRenovationService.hero.badge}
             </Badge>
-            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              Modern Kitchen Renovation
+            <h1 className="text-4xl md:text-6xl font-bold mb-6">
+              {t.kitchenRenovationService.hero.title}
             </h1>
-            <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Transform your kitchen into a modern, functional space with custom cabinets, premium countertops, and professional installation.
+            <p className="text-xl md:text-2xl mb-8 text-white/90">
+              {t.kitchenRenovationService.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
