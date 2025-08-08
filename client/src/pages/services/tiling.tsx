@@ -36,7 +36,7 @@ export default function TilingService() {
       {/* Hero Section */}
       <section className="relative py-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>

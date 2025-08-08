@@ -75,23 +75,11 @@
 
 /* Fix button text visibility issues - Comprehensive button fix */
 button, .btn, [role="button"] {
-  color: currentColor !important;
   text-shadow: none !important;
   font-weight: 500 !important;
 }
 
-button:hover, .btn:hover, [role="button"]:hover {
-  color: currentColor !important;
-}
-
-button *, .btn *, [role="button"] * {
-  color: inherit !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-
 button span, .btn span, [role="button"] span {
-  color: inherit !important;
   opacity: 1 !important;
   visibility: visible !important;
   display: inline !important;
