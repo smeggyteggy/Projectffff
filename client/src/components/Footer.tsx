@@ -133,14 +133,15 @@ export default function Footer() {
             <button 
               onClick={handleCallNow}
               className="bg-white text-black hover:bg-gray-100 border-2 border-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2"
+              style={{ color: 'black' }}
             >
-              <Phone className="h-5 w-5 text-black" />
-              <span className="text-black">{t.urgentService.callNow}</span>
+              <Phone className="h-5 w-5" style={{ color: 'black' }} />
+              <span style={{ color: 'black' }}>{t.urgentService.callNow}</span>
             </button>
             <Link href="/contact">
-              <button className="bg-white text-black hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
-                <Mail className="h-5 w-5 text-black" />
-                <span className="text-black">{t.getQuote}</span>
+              <button className="bg-white text-black hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2" style={{ color: 'black' }}>
+                <Mail className="h-5 w-5" style={{ color: 'black' }} />
+                <span style={{ color: 'black' }}>{t.getQuote}</span>
               </button>
             </Link>
           </div>
