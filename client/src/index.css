@@ -482,22 +482,36 @@ button:hover svg,
   -webkit-backdrop-filter: blur(20px);
 }
 
-/* Fix button text visibility */
-.btn-text-fix {
+/* UNIVERSAL BUTTON TEXT FIXES */
+.btn-text-fix,
+button,
+.btn-primary,
+.btn-secondary {
   color: white !important;
 }
 
-.btn-text-fix:hover {
-  color: inherit !important;
+.btn-primary:hover,
+.btn-secondary:hover {
+  color: white !important;
 }
 
-/* Ensure all buttons have proper text contrast */
-button {
-  color: inherit;
+/* FORCE BUTTON TEXT COLORS GLOBALLY */
+button.btn-primary,
+.btn-primary {
+  background-color: var(--clentra-navy) !important;
+  color: white !important;
 }
 
-button:hover {
-  color: inherit;
+button.btn-secondary {
+  background-color: white !important;
+  color: var(--clentra-navy) !important;
+  border: 2px solid var(--clentra-navy) !important;
+}
+
+button.btn-secondary:hover {
+  background-color: var(--clentra-navy) !important;
+  color: white !important;
+  border: 2px solid var(--clentra-navy) !important;
 }
 
 /* Fix gradient section text visibility */
@@ -598,25 +612,22 @@ i, i * {
   stroke: var(--clentra-navy) !important;
 }
 
-/* BUTTON ICON CONSISTENCY */
+/* BUTTON ICON CONSISTENCY - WHITE ICONS IN ALL BUTTONS */
 .btn-primary svg,
 .btn-primary .lucide,
+.btn-secondary svg,
+.btn-secondary .lucide,
 button.bg-clentra-navy svg,
-button.bg-clentra-navy .lucide {
+button.bg-clentra-navy .lucide,
+button.border-clentra-navy svg,
+button.border-clentra-navy .lucide {
   color: white !important;
   fill: white !important;
   stroke: white !important;
 }
 
-.btn-secondary svg,
-.btn-secondary .lucide,
-button.border-clentra-navy svg,
-button.border-clentra-navy .lucide {
-  color: var(--clentra-navy) !important;
-  fill: var(--clentra-navy) !important;
-  stroke: var(--clentra-navy) !important;
-}
-
+.btn-primary:hover svg,
+.btn-primary:hover .lucide,
 .btn-secondary:hover svg,
 .btn-secondary:hover .lucide {
   color: white !important;
@@ -624,10 +635,53 @@ button.border-clentra-navy .lucide {
   stroke: white !important;
 }
 
-/* SERVICE ICONS - Special styling */
+/* FORCE WHITE TEXT ON ALL BUTTONS */
+.btn-primary,
+.btn-primary:hover,
+.btn-secondary:hover {
+  color: white !important;
+}
+
+.btn-secondary {
+  color: var(--clentra-navy) !important;
+}
+
+/* SERVICE ICONS - WHITE STYLING */
 .service-icon svg,
 .service-icon .lucide {
-  color: var(--clentra-accent) !important;
-  fill: var(--clentra-accent) !important;
-  stroke: var(--clentra-accent) !important;
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* OVERRIDE ALL SERVICE SECTION ICONS TO WHITE */
+.services-section svg,
+.services-section .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* HERO SECTION ICONS - WHITE */
+.hero-section svg,
+.hero-section .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* CONTACT SECTION ICONS - WHITE */
+.contact-section svg,
+.contact-section .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+/* ENSURE ALL FOOTER ICONS ARE WHITE */
+.footer-section svg,
+.footer-section .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
 }

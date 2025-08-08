@@ -61,10 +61,12 @@ export default function Hero() {
             ].map((service, index) => (
               <div
                 key={service.name}
-                className="card card-hover p-6 text-center"
+                className="card card-hover p-6 text-center hero-section"
                 style={{ animationDelay: `${index * 0.2}s` }}
               >
-                <service.icon className="service-icon h-12 w-12 mx-auto mb-4" />
+                <div className="bg-clentra-navy p-3 rounded-full w-16 h-16 mx-auto mb-4">
+                  <service.icon className="h-10 w-10 mx-auto text-white" />
+                </div>
                 <h3 className="font-semibold text-gray-900">{service.name}</h3>
               </div>
             ))}

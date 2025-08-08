@@ -49,7 +49,7 @@ export default function Contact() {
               <Button 
                 size="lg" 
                 onClick={handleCallNow}
-                className="bg-clentra-orange hover:bg-clentra-orange/90 text-white px-8 py-4"
+                className="btn-primary px-8 py-4"
               >
                 <Phone className="h-5 w-5 mr-2" />
                 {t.urgentService.callNow}
@@ -58,7 +58,7 @@ export default function Contact() {
                 size="lg" 
                 variant="outline" 
                 onClick={handleEmailUs}
-                className="border-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold bg-transparent text-white"
+                className="btn-secondary px-8 py-4 font-semibold"
               >
                 <Mail className="h-5 w-5 mr-2" />
                 <span className="font-semibold">Email Us</span>
@@ -84,7 +84,7 @@ export default function Contact() {
                       onClick={handleCallNow}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-orange p-3 rounded-full group-hover:scale-110 transition-transform">
+                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
                         <Phone className="h-6 w-6 text-white" />
                       </div>
                       <div>
@@ -99,7 +99,7 @@ export default function Contact() {
                       onClick={handleEmailUs}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-accent p-3 rounded-full group-hover:scale-110 transition-transform">
+                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
                         <Mail className="h-6 w-6 text-white" />
                       </div>
                       <div>

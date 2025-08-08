@@ -46,7 +46,7 @@ export default function Services() {
   ];
 
   return (
-    <section id="services" className="py-20 bg-white">
+    <section id="services" className="py-20 bg-white services-section">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
@@ -73,8 +73,10 @@ export default function Services() {
                   className="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-lg"></div>
-                <div className="absolute bottom-4 left-4 text-white">
-                  <service.icon className="h-8 w-8" />
+                <div className="absolute bottom-4 left-4">
+                  <div className="bg-clentra-navy p-2 rounded-lg">
+                    <service.icon className="h-6 w-6 text-white" />
+                  </div>
                 </div>
               </div>
 
