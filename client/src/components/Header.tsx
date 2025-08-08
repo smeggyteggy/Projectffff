@@ -31,20 +31,20 @@ export default function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-white/90 backdrop-blur-md shadow-lg"
-          : "bg-white/80 backdrop-blur-sm"
+          ? "bg-white/95 backdrop-blur-md shadow-lg"
+          : "bg-white/90 backdrop-blur-sm"
       }`}
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <nav className="flex items-center justify-between h-20">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 header-mobile">
+        <nav className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="/">
             <div className="flex items-center cursor-pointer hover:opacity-80 transition-opacity">
               <div className="flex items-center space-x-3">
                 <img 
-                  src="/favicon.png" 
+                  src="@assets/IMG_1172_1754641047375.PNG" 
                   alt="Clentra B.V. Logo" 
-                  className="w-10 h-10 rounded-lg flex-shrink-0"
+                  className="w-12 h-12 object-contain flex-shrink-0"
                 />
                 <span className="text-xl font-bold text-clentra-navy whitespace-nowrap">Clentra B.V.</span>
               </div>
@@ -52,7 +52,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-8">
             <Link href="/">
               <button className={`transition-colors duration-200 font-medium ${
                 location === "/" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
@@ -105,33 +105,35 @@ export default function Header() {
           </div>
 
           {/* Language Toggle & CTA */}
-          <div className="flex items-center space-x-4">
-            <div className="flex items-center bg-gray-100 rounded-full p-1">
+          <div className="flex items-center space-x-2 md:space-x-4">
+            <div className="flex items-center bg-gray-100 rounded-full p-1 lang-switcher-mobile">
               <button
                 onClick={() => switchLanguage("en")}
-                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
+                className={`flex items-center space-x-2 px-2 md:px-3 py-1 md:py-2 text-xs md:text-sm font-medium rounded-full transition-all duration-300 transform ${
                   currentLanguage === "en"
-                    ? "text-white bg-clentra-navy"
-                    : "text-gray-600 hover:text-clentra-navy"
+                    ? "text-white bg-clentra-accent shadow-lg"
+                    : "text-gray-600 hover:text-clentra-accent hover:bg-gray-200"
                 }`}
                 data-testid="lang-en"
               >
-                EN
+                <span className="text-lg">🇺🇸</span>
+                <span>EN</span>
               </button>
               <button
                 onClick={() => switchLanguage("nl")}
-                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
+                className={`flex items-center space-x-2 px-2 md:px-3 py-1 md:py-2 text-xs md:text-sm font-medium rounded-full transition-all duration-300 transform ${
                   currentLanguage === "nl"
-                    ? "text-white bg-clentra-navy"
-                    : "text-gray-600 hover:text-clentra-navy"
+                    ? "text-white bg-clentra-accent shadow-lg"
+                    : "text-gray-600 hover:text-clentra-accent hover:bg-gray-200"
                 }`}
                 data-testid="lang-nl"
               >
-                NL
+                <span className="text-lg">🇳🇱</span>
+                <span>NL</span>
               </button>
             </div>
             <Link href="/contact">
-              <Button className="hidden sm:inline-flex bg-clentra-accent hover:bg-clentra-accent/90 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl"
+              <Button className="hidden md:inline-flex bg-clentra-accent hover:bg-clentra-accent/90 text-white px-4 md:px-6 py-2 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl text-sm md:text-base"
                       data-testid="cta-quote">
                 {t.getQuote}
               </Button>
@@ -139,14 +141,14 @@ export default function Header() {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden"
+              className="lg:hidden p-2"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               data-testid="menu-toggle"
             >
               {isMenuOpen ? (
-                <X className="h-6 w-6 text-gray-700" />
+                <X className="h-5 w-5 text-clentra-accent" />
               ) : (
-                <Menu className="h-6 w-6 text-gray-700" />
+                <Menu className="h-5 w-5 text-clentra-accent" />
               )}
             </button>
           </div>
@@ -154,8 +156,8 @@ export default function Header() {
 
         {/* Mobile Navigation Menu */}
         {isMenuOpen && (
-          <div className="md:hidden animate-slide-up">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+          <div className="lg:hidden animate-slide-up">
+            <div className="px-2 pt-2 pb-3 space-y-1 bg-white/95 backdrop-blur-md border-t shadow-lg">
               <Link href="/">
                 <button
                   onClick={() => setIsMenuOpen(false)}

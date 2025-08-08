@@ -86,10 +86,44 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Testimonials Grid with Diamond Shapes */}
+        {/* Testimonials Grid with Diamond Shapes - Mobile Responsive */}
         <div className="relative mb-16">
-          {/* Diamond layout */}
-          <div className="flex flex-col items-center space-y-8">
+          {/* Mobile: Horizontal scroll */}
+          <div className="md:hidden reviews-mobile">
+            <div className="flex gap-4 px-4 pb-4" style={{ width: 'max-content' }}>
+              {testimonials.map((testimonial) => (
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group review-card-mobile">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-1 mb-4">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                      ))}
+                    </div>
+                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+                    <div className="flex items-center gap-4">
+                      <div className="relative">
+                        <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-clentra-accent bg-white">
+                          <img
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+          
+          {/* Desktop: Diamond layout */}
+          <div className="hidden md:flex flex-col items-center space-y-8">
             {/* Top row - 1 testimonial */}
             <div className="flex justify-center">
               <Card className="glass-card hover:shadow-xl transition-all duration-300 group w-80">

@@ -22,9 +22,9 @@ export default function Footer() {
             <Link href="/">
               <div className="flex items-center space-x-4 mb-6 cursor-pointer hover:opacity-80 transition-opacity">
                 <img 
-                  src="/favicon.png" 
+                  src="@assets/IMG_1172_1754641047375.PNG" 
                   alt="Clentra B.V. Logo" 
-                  className="w-12 h-12 rounded-lg"
+                  className="w-16 h-16 object-contain"
                 />
                 <span className="text-2xl font-bold">Clentra B.V.</span>
               </div>

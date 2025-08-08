@@ -77,12 +77,25 @@
 button, .btn, [role="button"] {
   text-shadow: none !important;
   font-weight: 500 !important;
+  color: inherit !important;
+}
+
+button:hover, .btn:hover, [role="button"]:hover {
+  color: inherit !important;
+  opacity: 1 !important;
 }
 
 button span, .btn span, [role="button"] span {
   opacity: 1 !important;
   visibility: visible !important;
   display: inline !important;
+  color: inherit !important;
+}
+
+button:hover span, .btn:hover span, [role="button"]:hover span {
+  opacity: 1 !important;
+  visibility: visible !important;
+  color: inherit !important;
 }
 
 /* Simple icon and text fixes - no aggressive color forcing */
@@ -466,29 +479,29 @@ button:hover {
   font-weight: 500 !important;
 }
 
-/* COMPREHENSIVE ICON COLOR FIX - CRITICAL ISSUE RESOLUTION */
-/* Prevent all icon color changes throughout the entire website */
+/* COMPREHENSIVE ICON COLOR FIX - SET ALL ICONS TO LIGHT BLUE */
+/* Set all icons to clentra-accent (light blue) color */
 svg, svg *, 
 .lucide, .lucide *, 
 [data-icon], [data-icon] *,
 .icon, .icon *,
 i, i * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
-  transition: none !important;
+  color: var(--clentra-accent) !important;
+  fill: var(--clentra-accent) !important;
+  stroke: var(--clentra-accent) !important;
+  transition: color 0.3s ease, fill 0.3s ease, stroke 0.3s ease !important;
 }
 
-/* Force icons to inherit color from parent */
+/* Icons hover to slightly brighter blue */
 svg:hover, svg:hover *, 
 .lucide:hover, .lucide:hover *,
 [data-icon]:hover, [data-icon]:hover *,
 .icon:hover, .icon:hover *,
 i:hover, i:hover * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
-  transition: none !important;
+  color: hsl(188, 95%, 50%) !important;
+  fill: hsl(188, 95%, 50%) !important;
+  stroke: hsl(188, 95%, 50%) !important;
+  transition: color 0.3s ease, fill 0.3s ease, stroke 0.3s ease !important;
 }
 
 /* Service icons specific fix */
@@ -547,4 +560,82 @@ svg:hover,
   color: inherit !important;
   fill: currentColor !important;
   stroke: currentColor !important;
+}
+
+/* Exception for white text contexts - keep icons white */
+.bg-clentra-navy svg, .bg-clentra-navy .lucide,
+.text-white svg, .text-white .lucide,
+.hero-section svg, .hero-section .lucide,
+.footer svg, .footer .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
+}
+
+.bg-clentra-navy svg:hover, .bg-clentra-navy .lucide:hover,
+.text-white svg:hover, .text-white .lucide:hover,
+.hero-section svg:hover, .hero-section .lucide:hover,
+.footer svg:hover, .footer .lucide:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+  fill: rgba(255, 255, 255, 0.8) !important;
+  stroke: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Mobile responsiveness improvements */
+@media (max-width: 768px) {
+  /* Header improvements */
+  .header-mobile {
+    padding: 0.75rem !important;
+  }
+  
+  /* Hero section mobile */
+  .hero-mobile {
+    padding: 6rem 1rem 4rem !important;
+    text-align: center;
+  }
+  
+  .hero-mobile h1 {
+    font-size: 2.5rem !important;
+    line-height: 1.2 !important;
+  }
+  
+  .hero-mobile p {
+    font-size: 1.1rem !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  /* Services grid mobile */
+  .services-grid-mobile {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  /* Client reviews mobile fix */
+  .reviews-mobile {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .review-card-mobile {
+    min-width: 280px;
+    flex-shrink: 0;
+  }
+  
+  /* Button responsiveness */
+  .btn-mobile {
+    width: 100% !important;
+    padding: 0.875rem !important;
+    font-size: 1rem !important;
+  }
+  
+  /* Language switcher mobile */
+  .lang-switcher-mobile {
+    padding: 0.5rem !important;
+  }
+  
+  .lang-switcher-mobile button {
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.875rem !important;
+  }
 }
