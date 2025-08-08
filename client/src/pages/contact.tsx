@@ -84,8 +84,8 @@ export default function Contact() {
                       onClick={handleCallNow}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
-                        <Phone className="h-6 w-6 text-white" />
+                      <div className="bg-white p-3 rounded-full group-hover:scale-110 transition-transform border-2 border-gray-200">
+                        <Phone className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
                         <h3 className="font-semibold text-clentra-navy">Call Us Now</h3>
@@ -99,8 +99,8 @@ export default function Contact() {
                       onClick={handleEmailUs}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
-                        <Mail className="h-6 w-6 text-white" />
+                      <div className="bg-white p-3 rounded-full group-hover:scale-110 transition-transform border-2 border-gray-200">
+                        <Mail className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
                         <h3 className="font-semibold text-clentra-navy">Email Us</h3>
@@ -113,8 +113,8 @@ export default function Contact() {
                 <Card className="glass-card">
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-navy p-3 rounded-full">
-                        <MapPin className="h-6 w-6 text-white" />
+                      <div className="bg-white p-3 rounded-full border-2 border-gray-200">
+                        <MapPin className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
                         <h3 className="font-semibold text-clentra-navy">Our Location</h3>
