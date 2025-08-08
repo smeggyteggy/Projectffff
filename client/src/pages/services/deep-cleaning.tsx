@@ -59,14 +59,14 @@ export default function DeepCleaningService() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4 font-semibold">
-                  <span className="text-white font-semibold">Book Deep Cleaning</span>
+                <Button size="lg" className="btn-primary px-8 py-4 font-semibold">
+                  <span className="font-semibold">Book Deep Cleaning</span>
                   <ArrowRight className="h-5 w-5 ml-2 text-white" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold">
-                <Phone className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Call Now</span>
+              <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
+                <Phone className="h-5 w-5 mr-2" />
+                <span className="font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -103,13 +103,13 @@ export default function DeepCleaningService() {
               </div>
               <div className="flex gap-4">
                 <Link href="/contact">
-                  <Button className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold">
-                    <span className="text-white font-semibold">Schedule Deep Clean</span>
+                  <Button className="btn-primary font-semibold">
+                    <span className="font-semibold">Schedule Deep Clean</span>
                   </Button>
                 </Link>
                 <Link href="/services/cleaning">
-                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                    <span className="text-clentra-navy font-semibold">Back to Cleaning</span>
+                  <Button variant="outline" className="btn-secondary font-semibold">
+                    <span className="font-semibold">Back to Cleaning</span>
                   </Button>
                 </Link>
               </div>

@@ -151,6 +151,10 @@ export interface TranslationStrings {
     callNow: string;
   };
   
+  // Missing translation keys
+  contactForQuote: string;
+  readyToStart: string;
+  
   // Footer
   companyDescription: string;
   footerDescription: string;
@@ -390,6 +394,7 @@ export const translations: Record<string, TranslationStrings> = {
     careers: "Careers",
     csr: "CSR",
     contactForQuote: "Contact us today for a free consultation and detailed quote for your construction needs.",
+    readyToStart: "Ready to Start Your Construction Project?",
     ourGallery: "Our Project Gallery",
     viewProject: "View Project",
     qualityFeatures: "Quality Features",

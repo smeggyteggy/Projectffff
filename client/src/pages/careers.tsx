@@ -68,7 +68,7 @@ export default function CareersPage() {
       department: "Construction",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€35,000 - €42,000",
+      salary: "€28,000 - €35,000",
       icon: Building2,
       description: "Lead construction projects from planning to completion. Manage teams, coordinate with clients, and ensure quality delivery.",
       requirements: [
@@ -85,7 +85,7 @@ export default function CareersPage() {
       department: "Cleaning Services",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€26,000 - €30,000",
+      salary: "€22,000 - €26,000",
       icon: Sparkles,
       description: "Provide high-quality cleaning services for commercial and residential clients. Train junior staff and maintain quality standards.",
       requirements: [
@@ -102,7 +102,7 @@ export default function CareersPage() {
       department: "Landscaping",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€28,000 - €35,000",
+      salary: "€24,000 - €30,000",
       icon: Home,
       description: "Design and implement landscape projects. Work with clients to create beautiful and functional outdoor spaces.",
       requirements: [

@@ -59,8 +59,8 @@ export default function ConstructionWorkHelpersService() {
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy px-8 py-4 font-semibold bg-black text-white" data-testid="button-call-now">
-                <Phone className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Call Now</span>
+                <Phone className="h-5 w-5 mr-2" />
+                <span className="font-semibold">Call Now</span>
               </Button>
             </div>
           </div>

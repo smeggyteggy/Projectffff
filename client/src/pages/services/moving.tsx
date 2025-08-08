@@ -93,14 +93,14 @@ export default function MovingService() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-orange hover:bg-clentra-orange/90 text-white px-8 py-4">
+                <Button size="lg" className="btn-primary px-8 py-4">
                   Get Moving Quote
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-orange-700 px-8 py-4 font-semibold">
-                <Phone className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Call Now</span>
+              <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
+                <Phone className="h-5 w-5 mr-2" />
+                <span className="font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -128,13 +128,13 @@ export default function MovingService() {
               </div>
               <div className="flex gap-4">
                 <Link href="/contact">
-                  <Button className="bg-clentra-accent hover:bg-clentra-accent/90 text-white">
+                  <Button className="btn-primary">
                     Get Quote
                   </Button>
                 </Link>
                 <Link href="/about">
-                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                    <span className="text-clentra-navy font-semibold">Learn More</span>
+                  <Button variant="outline" className="btn-secondary font-semibold">
+                    <span className="font-semibold">Learn More</span>
                   </Button>
                 </Link>
               </div>
@@ -285,7 +285,7 @@ export default function MovingService() {
                 {t.freeMovingQuote || "Get Free Moving Quote"}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">
               {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>

@@ -93,14 +93,14 @@ export default function ConstructionService() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4">
+                <Button size="lg" className="btn-primary px-8 py-4">
                   {t.getQuote}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white hover:bg-white hover:text-clentra-navy bg-black text-white px-8 py-4 font-semibold">
-                <Phone className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Call Now</span>
+              <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
+                <Phone className="h-5 w-5 mr-2" />
+                <span className="font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -130,26 +130,26 @@ export default function ConstructionService() {
                 <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
                 <div className="flex flex-wrap gap-3">
                   <Link href="/services/kitchen-renovation">
-                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                      <span className="text-clentra-navy font-semibold">Kitchen Renovation</span>
+                    <Button variant="outline" size="sm" className="btn-secondary font-semibold">
+                      <span className="font-semibold">Kitchen Renovation</span>
                     </Button>
                   </Link>
                   <Link href="/services/bathroom-remodel">
-                    <Button variant="outline" size="sm" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                      <span className="text-clentra-navy font-semibold">Bathroom Remodel</span>
+                    <Button variant="outline" size="sm" className="btn-secondary font-semibold">
+                      <span className="font-semibold">Bathroom Remodel</span>
                     </Button>
                   </Link>
                 </div>
               </div>
               <div className="flex gap-4">
                 <Link href="/contact">
-                  <Button className="bg-clentra-accent hover:bg-clentra-accent/90 text-white">
+                  <Button className="btn-primary">
                     Get Started
                   </Button>
                 </Link>
                 <Link href="/about">
-                  <Button variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold">
-                    <span className="text-clentra-navy font-semibold">Learn More</span>
+                  <Button variant="outline" className="btn-secondary font-semibold">
+                    <span className="font-semibold">Learn More</span>
                   </Button>
                 </Link>
               </div>
@@ -299,7 +299,7 @@ export default function ConstructionService() {
                 {t.getQuote}
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-clentra-accent hover:bg-clentra-accent hover:text-white bg-black text-white px-8 py-3">
+            <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">
               Call Now: +31 20 123 4567
             </Button>
           </div>

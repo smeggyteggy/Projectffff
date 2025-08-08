@@ -138,7 +138,7 @@ export default function Footer() {
               <span>{t.urgentService.callNow}</span>
             </button>
             <Link href="/contact">
-              <button className="btn-secondary w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
+              <button className="bg-white text-clentra-navy hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
                 <Mail className="h-5 w-5" />
                 <span>{t.getQuote}</span>
               </button>

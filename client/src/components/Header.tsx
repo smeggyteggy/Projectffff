@@ -111,7 +111,7 @@ export default function Header() {
                 onClick={() => switchLanguage("en")}
                 className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
                   currentLanguage === "en"
-                    ? "text-white bg-clentra-navy"
+                    ? "text-white bg-clentra-accent"
                     : "text-gray-700 hover:text-clentra-navy"
                 }`}
                 data-testid="lang-en"
@@ -122,7 +122,7 @@ export default function Header() {
                 onClick={() => switchLanguage("nl")}
                 className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
                   currentLanguage === "nl"
-                    ? "text-white bg-clentra-navy"
+                    ? "text-white bg-clentra-accent"
                     : "text-gray-700 hover:text-clentra-navy"
                 }`}
                 data-testid="lang-nl"
