@@ -86,10 +86,77 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Testimonials Grid - Mobile Responsive */}
+        {/* Testimonials Grid - Diamond Pattern Layout */}
         <div className="relative mb-16">
-          {/* Responsive layout */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto px-4">
+          {/* Desktop Diamond Pattern */}
+          <div className="hidden lg:block max-w-7xl mx-auto px-4">
+            {/* Row 1: 2 testimonials */}
+            <div className="flex justify-center gap-8 mb-8">
+              {testimonials.slice(0, 2).map((testimonial) => (
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-1 mb-4">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                      ))}
+                    </div>
+                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+                    <div className="flex items-center gap-4">
+                      <div className="relative">
+                        <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-clentra-accent bg-white">
+                          <img
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            
+            {/* Row 2: 3 testimonials (center) */}
+            <div className="flex justify-center gap-6 mb-8">
+              {testimonials.slice(2, 5).map((testimonial) => (
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-72">
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-1 mb-4">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
+                      ))}
+                    </div>
+                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
+                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
+                    <div className="flex items-center gap-4">
+                      <div className="relative">
+                        <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-clentra-accent bg-white">
+                          <img
+                            src={testimonial.image}
+                            alt={testimonial.name}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+
+          {/* Mobile & Tablet: Grid Layout */}
+          <div className="lg:hidden grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto px-4">
             {testimonials.map((testimonial) => (
               <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full">
                 <CardContent className="p-6">
@@ -129,39 +196,27 @@ export default function Contact() {
               With over 10 years of experience serving clients across the Netherlands, Clentra B.V. has built a reputation for excellence, reliability, and customer satisfaction.
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-              <div className="text-center">
-                <div className="bg-clentra-accent p-3 rounded-full w-16 h-16 mx-auto mb-4">
-                  <Shield className="h-10 w-10 text-white mx-auto" />
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+              {trustFeatures.map((feature, index) => (
+                <div key={index} className="text-center">
+                  <div className="bg-clentra-accent p-3 rounded-full w-16 h-16 mx-auto mb-4 text-white">
+                    <feature.icon className="h-10 w-10 mx-auto" />
+                  </div>
+                  <h4 className="font-bold text-lg text-clentra-navy mb-2">{feature.title}</h4>
+                  <p className="text-gray-600">{feature.description}</p>
                 </div>
-                <h4 className="font-bold text-lg text-clentra-navy mb-2">Fully Licensed</h4>
-                <p className="text-gray-600">Certified contractor with all required licenses and insurance</p>
-              </div>
-              <div className="text-center">
-                <div className="bg-clentra-orange p-3 rounded-full w-16 h-16 mx-auto mb-4">
-                  <Award className="h-10 w-10 text-white mx-auto" />
-                </div>
-                <h4 className="font-bold text-lg text-clentra-navy mb-2">10+ Years Experience</h4>
-                <p className="text-gray-600">Decade of proven expertise in multiservice contracting</p>
-              </div>
-              <div className="text-center">
-                <div className="bg-green-500 p-3 rounded-full w-16 h-16 mx-auto mb-4">
-                  <CheckCircle className="h-10 w-10 text-white mx-auto" />
-                </div>
-                <h4 className="font-bold text-lg text-clentra-navy mb-2">100% Satisfaction</h4>
-                <p className="text-gray-600">Committed to delivering exceptional results every time</p>
-              </div>
+              ))}
             </div>
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg">
+                <Button size="lg" className="btn-primary px-8 py-4 text-lg">
                   <Phone className="h-5 w-5 mr-2" />
                   <span className="font-semibold">Get Free Quote</span>
                 </Button>
               </Link>
               <Link href="/services">
-                <Button size="lg" variant="outline" className="border-2 border-clentra-accent text-clentra-accent hover:bg-clentra-accent hover:text-white font-semibold px-8 py-4 text-lg">
+                <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 text-lg">
                   <Mail className="h-5 w-5 mr-2" />
                   <span className="font-semibold">View Our Services</span>
                 </Button>

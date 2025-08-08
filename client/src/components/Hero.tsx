@@ -33,7 +33,7 @@ export default function Hero() {
               <Button
                 onClick={() => scrollToSection("services")}
                 size="lg"
-                className="bg-clentra-navy hover:bg-clentra-light-navy text-white px-8 py-4 text-lg"
+                className="btn-primary px-8 py-4 text-lg"
                 data-testid="button-explore-services"
               >
                 {t.hero.exploreServices}
@@ -43,7 +43,7 @@ export default function Hero() {
                 onClick={() => scrollToSection("contact")}
                 variant="outline"
                 size="lg"
-                className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white px-8 py-4 text-lg"
+                className="btn-secondary px-8 py-4 text-lg"
                 data-testid="button-get-quote"
               >
                 {t.hero.getQuote}
@@ -64,7 +64,7 @@ export default function Hero() {
                 className="card card-hover p-6 text-center"
                 style={{ animationDelay: `${index * 0.2}s` }}
               >
-                <service.icon className="h-12 w-12 text-clentra-accent mx-auto mb-4" />
+                <service.icon className="service-icon h-12 w-12 mx-auto mb-4" />
                 <h3 className="font-semibold text-gray-900">{service.name}</h3>
               </div>
             ))}

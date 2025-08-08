@@ -73,8 +73,8 @@ export default function Services() {
                   className="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-lg"></div>
-                <div className="absolute bottom-4 left-4">
-                  <service.icon className="h-8 w-8 text-white" />
+                <div className="absolute bottom-4 left-4 text-white">
+                  <service.icon className="h-8 w-8" />
                 </div>
               </div>
 
@@ -96,7 +96,7 @@ export default function Services() {
                 <Link href={`/services/${service.id}`}>
                   <Button
                     variant="outline"
-                    className="w-full mt-6 border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold"
+                    className="btn-secondary w-full mt-6 font-semibold"
                     data-testid={`button-learn-more-${service.title.toLowerCase()}`}
                   >
                     <span className="font-semibold">{t.learnMore}</span>

@@ -33,16 +33,16 @@ export default function Footer() {
               {t.footerDescription}
             </p>
             <div className="space-y-4">
-              <div className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 text-clentra-accent" />
+              <div className="flex items-center space-x-3 text-white">
+                <Phone className="h-5 w-5" />
                 <span className="text-gray-300">{t.contactInfo.phone}</span>
               </div>
-              <div className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 text-clentra-accent" />
+              <div className="flex items-center space-x-3 text-white">
+                <Mail className="h-5 w-5" />
                 <span className="text-gray-300">{t.contactInfo.email}</span>
               </div>
-              <div className="flex items-center space-x-3">
-                <MapPin className="h-5 w-5 text-clentra-accent" />
+              <div className="flex items-center space-x-3 text-white">
+                <MapPin className="h-5 w-5" />
                 <span className="text-gray-300">{t.contactInfo.location}</span>
               </div>
             </div>
@@ -110,17 +110,17 @@ export default function Footer() {
               </li>
             </ul>
             
-            <div className="space-y-3">
+            <div className="space-y-3 text-white">
               <div className="flex items-center space-x-2">
-                <Star className="h-4 w-4 text-clentra-accent" />
+                <Star className="h-4 w-4" />
                 <span className="text-sm text-gray-300">4.9/5 {t.rating || "Rating"}</span>
               </div>
               <div className="flex items-center space-x-2">
-                <Shield className="h-4 w-4 text-clentra-accent" />
+                <Shield className="h-4 w-4" />
                 <span className="text-sm text-gray-300">{t.licensed || "Licensed & Insured"}</span>
               </div>
               <div className="flex items-center space-x-2">
-                <Clock className="h-4 w-4 text-clentra-accent" />
+                <Clock className="h-4 w-4" />
                 <span className="text-sm text-gray-300">{t.available247 || "24/7 Available"}</span>
               </div>
             </div>
@@ -132,13 +132,13 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <button 
               onClick={handleCallNow}
-              className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center space-x-2"
+              className="btn-primary px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2"
             >
               <Phone className="h-5 w-5" />
               <span>{t.urgentService.callNow}</span>
             </button>
             <Link href="/contact">
-              <button className="w-full border-2 border-clentra-accent hover:bg-clentra-accent text-clentra-accent hover:text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center space-x-2">
+              <button className="btn-secondary w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
                 <Mail className="h-5 w-5" />
                 <span>{t.getQuote}</span>
               </button>

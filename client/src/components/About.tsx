@@ -22,8 +22,8 @@ export default function About() {
     },
     {
       icon: Clock,
-      title: "Reliable",
-      description: "On-time service delivery",
+      title: "Reliable Service",
+      description: "On-time delivery and consistent quality",
     },
   ];
 
@@ -50,41 +50,19 @@ export default function About() {
           </h3>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            <div className="card card-hover p-6 text-left">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl">🧰</span>
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">One contractor for all essential facility & property needs</h4>
+            {features.map((feature, index) => (
+              <div key={index} className="card card-hover p-6 text-left">
+                <div className="flex items-start gap-4">
+                  <div className="bg-clentra-accent p-2 rounded-lg text-white">
+                    <feature.icon className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">{feature.title}</h4>
+                    <p className="text-gray-600 text-sm">{feature.description}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-            
-            <div className="card card-hover p-6 text-left">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl">🤝</span>
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Trusted partner for private clients, landlords, and companies</h4>
-                </div>
-              </div>
-            </div>
-            
-            <div className="card card-hover p-6 text-left">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl">📍</span>
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Operating throughout the Netherlands</h4>
-                </div>
-              </div>
-            </div>
-            
-            <div className="card card-hover p-6 text-left">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl">🧑‍🔧</span>
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Flexible team, competitive pricing, and on-request customization</h4>
-                </div>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
 

@@ -35,7 +35,7 @@ export default function Header() {
           : "bg-white/80 backdrop-blur-sm"
       }`}
     >
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
         <nav className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/">
@@ -52,7 +52,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
             <Link href="/">
               <button className={`transition-colors duration-200 font-medium ${
                 location === "/" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
@@ -131,7 +131,7 @@ export default function Header() {
               </button>
             </div>
             <Link href="/contact">
-              <Button className="hidden sm:inline-flex bg-clentra-accent hover:bg-clentra-accent/90 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl"
+              <Button className="hidden sm:inline-flex btn-primary px-6 py-2 rounded-full font-medium"
                       data-testid="cta-quote">
                 {t.getQuote}
               </Button>
@@ -139,7 +139,7 @@ export default function Header() {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden"
+              className="lg:hidden"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               data-testid="menu-toggle"
             >
@@ -154,7 +154,7 @@ export default function Header() {
 
         {/* Mobile Navigation Menu */}
         {isMenuOpen && (
-          <div className="md:hidden animate-slide-up">
+          <div className="lg:hidden animate-slide-up">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
               <Link href="/">
                 <button
@@ -236,7 +236,7 @@ export default function Header() {
               <Link href="/contact">
                 <Button
                   onClick={() => setIsMenuOpen(false)}
-                  className="block mx-3 mt-4 bg-clentra-accent hover:bg-clentra-accent/90 text-white px-6 py-2 rounded-full font-medium text-center"
+                  className="block mx-3 mt-4 btn-primary px-6 py-2 rounded-full font-medium text-center"
                   data-testid="mobile-cta-quote"
                 >
                   {t.getQuote}

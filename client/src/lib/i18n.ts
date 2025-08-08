@@ -23,21 +23,25 @@ export interface TranslationStrings {
   construction: {
     title: string;
     description: string;
+    services: string[];
   };
   
   cleaning: {
     title: string;
     description: string;
+    services: string[];
   };
   
   landscaping: {
     title: string;
     description: string;
+    services: string[];
   };
   
   moving: {
     title: string;
     description: string;
+    services: string[];
   };
 
   // Moving service specific translations
@@ -280,22 +284,26 @@ export const translations: Record<string, TranslationStrings> = {
     
     construction: {
       title: "Construction",
-      description: "Professional construction & renovation services"
+      description: "Professional construction & renovation services",
+      services: ["Renovations", "New Construction", "Repairs", "Project Management"]
     },
     
     cleaning: {
       title: "Cleaning",
-      description: "Comprehensive cleaning solutions"
+      description: "Comprehensive cleaning solutions",
+      services: ["House Cleaning", "Office Cleaning", "Deep Cleaning", "Window Cleaning"]
     },
     
     landscaping: {
       title: "Landscaping",
-      description: "Expert landscaping & garden care"
+      description: "Expert landscaping & garden care",
+      services: ["Garden Design", "Lawn Care", "Tree Services", "Maintenance"]
     },
     
     moving: {
       title: "Moving",
-      description: "Stress-free relocation services"
+      description: "Stress-free relocation services",
+      services: ["Local Moving", "Long Distance", "Packing", "Storage"]
     },
     
     aboutTitle: "Why Choose Clentra B.V.?",
@@ -376,14 +384,11 @@ export const translations: Record<string, TranslationStrings> = {
     footerDescription: "Professional multiservice contractor delivering excellence in construction, cleaning, landscaping, and moving services throughout the Netherlands.",
     available247: "24/7 Available",
     rights: "© 2025 Clentra B.V. All rights reserved.",
-    allRightsReserved: "All rights reserved.",
 
     // New sections
     projects: "Projects",
     careers: "Careers",
     csr: "CSR",
-    
-    readyToStart: "Ready to Start Your Construction Project?",
     contactForQuote: "Contact us today for a free consultation and detailed quote for your construction needs.",
     ourGallery: "Our Project Gallery",
     viewProject: "View Project",
@@ -561,22 +566,26 @@ export const translations: Record<string, TranslationStrings> = {
     
     construction: {
       title: "Bouw",
-      description: "Professionele bouw- en renovatiediensten"
+      description: "Professionele bouw- en renovatiediensten",
+      services: ["Renovaties", "Nieuwbouw", "Reparaties", "Projectmanagement"]
     },
     
     cleaning: {
       title: "Schoonmaak",
-      description: "Uitgebreide schoonmaakoplossingen"
+      description: "Uitgebreide schoonmaakoplossingen",
+      services: ["Huisschoonmaak", "Kantoorschoonmaak", "Grondige Reiniging", "Glaswassen"]
     },
     
     landscaping: {
       title: "Tuinonderhoud",
-      description: "Deskundige tuinonderhoud & -verzorging"
+      description: "Deskundige tuinonderhoud & -verzorging",
+      services: ["Tuinontwerp", "Gazononderhoud", "Boomverzorging", "Onderhoud"]
     },
     
     moving: {
       title: "Verhuizen",
-      description: "Stressvrije verhuisdiensten"
+      description: "Stressvrije verhuisdiensten",
+      services: ["Lokale Verhuizing", "Lange Afstand", "Inpakken", "Opslag"]
     },
     
     aboutTitle: "Waarom Kiezen voor Clentra B.V.?",
@@ -654,7 +663,7 @@ export const translations: Record<string, TranslationStrings> = {
     licensed: "Gelicentieerd & Verzekerd",
     available247: "24/7 Beschikbaar",
     rights: "© 2025 Clentra B.V. Alle rechten voorbehouden.",
-    allRightsReserved: "Alle rechten voorbehouden.",
+
     privacyPolicy: "Privacybeleid",
     termsOfService: "Servicevoorwaarden",
     

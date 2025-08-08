@@ -1,0 +1,59 @@
+/* UNIFIED BUTTON THEME - CONSISTENT ACROSS ENTIRE WEBSITE */
+
+/* Primary Button Style - Main CTA buttons */
+.btn-primary {
+  background-color: var(--clentra-navy);
+  color: white;
+  border: 2px solid var(--clentra-navy);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(42, 67, 101, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: var(--clentra-accent);
+  border-color: var(--clentra-accent);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(42, 67, 101, 0.3);
+}
+
+/* Secondary Button Style - Outline buttons */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--clentra-navy);
+  border: 2px solid var(--clentra-navy);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--clentra-navy);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(42, 67, 101, 0.3);
+}
+
+/* Override all default button styles */
+.btn-primary *,
+.btn-secondary *,
+.btn-primary svg,
+.btn-secondary svg {
+  color: inherit !important;
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}
+
+/* Ensure icons in buttons follow text color */
+.btn-primary:hover *,
+.btn-secondary:hover *,
+.btn-primary:hover svg,
+.btn-secondary:hover svg {
+  color: inherit !important;
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}

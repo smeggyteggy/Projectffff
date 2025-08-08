@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "./styles/button-theme.css";
 
 @tailwind base;
 @tailwind components;
@@ -555,8 +556,9 @@ button:hover {
   font-weight: 500 !important;
 }
 
-/* COMPREHENSIVE ICON COLOR FIX - CRITICAL ISSUE RESOLUTION */
-/* Prevent all icon color changes throughout the entire website */
+/* UNIFIED ICON COLOR SYSTEM - CONSISTENT ACROSS ENTIRE WEBSITE */
+
+/* DEFAULT: All icons inherit color from parent - consistent theme */
 svg, svg *, 
 .lucide, .lucide *, 
 [data-icon], [data-icon] *,
@@ -565,75 +567,67 @@ i, i * {
   color: inherit !important;
   fill: currentColor !important;
   stroke: currentColor !important;
-  transition: none !important;
+  transition: color 0.3s ease !important;
 }
 
-/* Force icons to inherit color from parent */
-svg:hover, svg:hover *, 
-.lucide:hover, .lucide:hover *,
-[data-icon]:hover, [data-icon]:hover *,
-.icon:hover, .icon:hover *,
-i:hover, i:hover * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
-  transition: none !important;
+/* DARK BACKGROUNDS: White icons */
+.bg-clentra-navy svg,
+.bg-clentra-navy .lucide,
+.bg-clentra-accent svg,
+.bg-clentra-accent .lucide,
+.bg-black svg,
+.bg-black .lucide,
+.bg-gray-900 svg,
+.bg-gray-900 .lucide,
+.text-white svg,
+.text-white .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
 }
 
-/* Service icons specific fix */
-.service-icon svg, .service-icon svg *, 
-.service-icon .lucide, .service-icon .lucide *,
-.service-icon, .service-icon * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
+/* LIGHT BACKGROUNDS: Navy icons */
+.bg-white svg,
+.bg-white .lucide,
+.bg-gray-50 svg,
+.bg-gray-50 .lucide,
+.bg-gray-100 svg,
+.bg-gray-100 .lucide {
+  color: var(--clentra-navy) !important;
+  fill: var(--clentra-navy) !important;
+  stroke: var(--clentra-navy) !important;
 }
 
-/* Contact and footer icons fix */
-.contact-icon svg, .contact-icon svg *,
-.footer-icon svg, .footer-icon svg *,
-.header-icon svg, .header-icon svg * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
+/* BUTTON ICON CONSISTENCY */
+.btn-primary svg,
+.btn-primary .lucide,
+button.bg-clentra-navy svg,
+button.bg-clentra-navy .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
 }
 
-/* Button icons fix */
-button svg, button svg *,
-button .lucide, button .lucide *,
-.btn svg, .btn svg *,
-.btn .lucide, .btn .lucide * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
+.btn-secondary svg,
+.btn-secondary .lucide,
+button.border-clentra-navy svg,
+button.border-clentra-navy .lucide {
+  color: var(--clentra-navy) !important;
+  fill: var(--clentra-navy) !important;
+  stroke: var(--clentra-navy) !important;
 }
 
-/* Card icons fix */
-.card svg, .card svg *,
-.card .lucide, .card .lucide * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
+.btn-secondary:hover svg,
+.btn-secondary:hover .lucide {
+  color: white !important;
+  fill: white !important;
+  stroke: white !important;
 }
 
-/* Navigation icons fix */
-nav svg, nav svg *,
-nav .lucide, nav .lucide * {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
-}
-
-/* Remove all icon transitions and animations that cause color changes */
-* svg, * .lucide, * [data-icon] {
-  transition: none !important;
-}
-
-/* Disable problematic hover effects on icons */
-.lucide:hover,
-svg:hover,
-[data-icon]:hover {
-  color: inherit !important;
-  fill: currentColor !important;
-  stroke: currentColor !important;
+/* SERVICE ICONS - Special styling */
+.service-icon svg,
+.service-icon .lucide {
+  color: var(--clentra-accent) !important;
+  fill: var(--clentra-accent) !important;
+  stroke: var(--clentra-accent) !important;
 }
