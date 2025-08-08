@@ -85,41 +85,83 @@ button span, .btn span, [role="button"] span {
   display: inline !important;
 }
 
-/* Icon color fixes ONLY - as requested by user */
-/* Black icons should be white */
-.text-black svg {
+/* Icon color fixes - change black icons to white, white background icons to light blue */
+.text-black svg,
+.text-gray-900 svg,
+.text-gray-800 svg {
   color: white !important;
 }
 
-/* Icons on white backgrounds should be light blue (clentra-accent) */
-.bg-white svg {
+/* Icons on white/light backgrounds should be light blue (clentra-accent) */
+.bg-white svg,
+.bg-gray-50 svg,
+.bg-gray-100 svg,
+.card svg {
   color: var(--clentra-accent) !important;
 }
 
-/* Simple icon and text fixes */
-.text-white {
-  color: white;
+/* White icons should stay white */
+.text-white svg,
+.bg-clentra-navy svg,
+.bg-clentra-accent svg,
+.bg-black svg {
+  color: white !important;
 }
 
-.text-clentra-navy {
-  color: var(--clentra-navy);
+/* Fix button hover text visibility */
+button:hover,
+button:hover span,
+button:hover svg {
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
-/* Responsive fixes */
+/* Prevent white-on-white hover issues */
+.hover\\:bg-white:hover {
+  color: var(--clentra-navy) !important;
+}
+
+.hover\\:bg-white:hover svg {
+  color: var(--clentra-navy) !important;
+}
+
+/* Mobile responsive fixes */
 @media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  
   .container {
     padding-left: 1rem;
     padding-right: 1rem;
+    max-width: 100vw;
+    overflow-x: hidden;
   }
   
+  /* Fix grid layouts on mobile */
   .grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4 {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
     gap: 1rem;
   }
   
   .grid-cols-2.md\\:grid-cols-4 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 1rem;
+  }
+  
+  /* Testimonials responsive fix */
+  .testimonials-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Prevent horizontal scroll */
+  * {
+    max-width: 100%;
+    box-sizing: border-box;
   }
 }
 

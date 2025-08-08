@@ -99,8 +99,8 @@ export default function Services() {
                     className="w-full mt-6 border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white font-semibold"
                     data-testid={`button-learn-more-${service.title.toLowerCase()}`}
                   >
-                    <span className="text-clentra-navy font-semibold">{t.learnMore}</span>
-                    <ArrowRight className="ml-2 h-4 w-4 text-clentra-navy" />
+                    <span className="font-semibold">{t.learnMore}</span>
+                    <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
                 </Link>
               </div>

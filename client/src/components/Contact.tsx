@@ -87,12 +87,12 @@ export default function Contact() {
         </div>
 
         {/* Testimonials Grid with Diamond Shapes */}
-        <div className="relative mb-16">
+        <div className="relative mb-16 testimonials-container">
           {/* Diamond layout */}
           <div className="flex flex-col items-center space-y-8">
             {/* Top row - 1 testimonial */}
             <div className="flex justify-center">
-              <Card className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+              <Card className="glass-card hover:shadow-xl transition-all duration-300 group w-80 max-w-full mx-4">
                 <CardContent className="p-6">
                   <div className="flex items-center gap-1 mb-4">
                     {[...Array(testimonials[0].rating)].map((_, i) => (
@@ -121,9 +121,9 @@ export default function Contact() {
             </div>
 
             {/* Middle row - 2 testimonials */}
-            <div className="flex justify-center gap-8">
+            <div className="flex flex-col md:flex-row justify-center gap-8 w-full px-4">
               {testimonials.slice(1, 3).map((testimonial) => (
-                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full md:w-80 max-w-md mx-auto">
                   <CardContent className="p-6">
                     <div className="flex items-center gap-1 mb-4">
                       {[...Array(testimonial.rating)].map((_, i) => (
@@ -153,9 +153,9 @@ export default function Contact() {
             </div>
 
             {/* Bottom row - 2 testimonials */}
-            <div className="flex justify-center gap-8">
+            <div className="flex flex-col md:flex-row justify-center gap-8 w-full px-4">
               {testimonials.slice(3, 5).map((testimonial) => (
-                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-80">
+                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full md:w-80 max-w-md mx-auto">
                   <CardContent className="p-6">
                     <div className="flex items-center gap-1 mb-4">
                       {[...Array(testimonial.rating)].map((_, i) => (
