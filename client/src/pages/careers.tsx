@@ -217,7 +217,7 @@ export default function CareersPage() {
               Build your career with the Netherlands' leading multiservice contractor. Join our team of professionals delivering excellence across construction, cleaning, landscaping, and moving services.
             </p>
             <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4" onClick={handleEmailApplication}>
-              <Mail className="h-5 w-5 mr-2 text-white" />
+              <Mail className="h-5 w-5 mr-2" />
               Apply Now
             </Button>
           </div>
@@ -343,10 +343,10 @@ export default function CareersPage() {
                   </div>
                   
                   <Button 
-                    className="w-full bg-clentra-navy hover:bg-clentra-accent text-white"
+                    className="w-full bg-clentra-navy hover:bg-clentra-light-navy text-white"
                     onClick={handleEmailApplication}
                   >
-                    <Send className="h-4 w-4 mr-2 text-white" />
+                    <Send className="h-4 w-4 mr-2" />
                     Apply for Position
                   </Button>
                 </CardContent>
@@ -406,7 +406,7 @@ export default function CareersPage() {
 
           <div className="text-center mt-12">
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-accent hover:text-white px-8 py-4">
+              <Button size="lg" variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white px-8 py-4">
                 <Users className="h-5 w-5 mr-2" />
                 Visit Our Office
               </Button>

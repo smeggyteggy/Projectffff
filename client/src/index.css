@@ -85,76 +85,24 @@ button span, .btn span, [role="button"] span {
   display: inline !important;
 }
 
-/* Fix hover states for dark buttons to use accent color instead of white */
-.bg-clentra-navy:hover {
-  background-color: var(--clentra-accent) !important;
+/* Icon color fixes ONLY - as requested by user */
+/* Black icons should be white */
+.text-black svg {
   color: white !important;
 }
 
-.bg-black:hover {
-  background-color: var(--clentra-accent) !important;
-  color: white !important;
-}
-
-.hover\\:bg-clentra-light-navy:hover {
-  background-color: var(--clentra-accent) !important;
-  color: white !important;
-}
-
-/* Fix white-on-white hover issue */
-.hover\\:bg-white:hover {
-  background-color: var(--clentra-accent) !important;
-  color: white !important;
-}
-
-/* Make sure icons inherit proper colors */
-.bg-clentra-navy:hover svg,
-.bg-black:hover svg,
-.hover\\:bg-clentra-light-navy:hover svg,
-.hover\\:bg-white:hover svg {
-  color: white !important;
-}
-
-/* Icon color fixes - ALL icons should be white on colored backgrounds */
-.bg-clentra-navy svg,
-.bg-clentra-accent svg,
-.bg-clentra-orange svg,
-.bg-black svg {
-  color: white !important;
-}
-
-/* Icons on white/light backgrounds should be clentra-accent */
-.bg-white svg,
-.bg-gray-50 svg,
-.bg-gray-100 svg {
+/* Icons on white backgrounds should be light blue (clentra-accent) */
+.bg-white svg {
   color: var(--clentra-accent) !important;
 }
 
-/* Icons in text contexts */
-.text-white svg {
-  color: white !important;
-}
-
-.text-clentra-accent svg {
-  color: var(--clentra-accent) !important;
-}
-
-/* Simple text fixes */
+/* Simple icon and text fixes */
 .text-white {
-  color: white !important;
+  color: white;
 }
 
 .text-clentra-navy {
-  color: var(--clentra-navy) !important;
-}
-
-/* Ensure proper hover visibility */
-button:hover span,
-.btn:hover span,
-[role="button"]:hover span {
-  color: inherit !important;
-  opacity: 1 !important;
-  visibility: visible !important;
+  color: var(--clentra-navy);
 }
 
 /* Responsive fixes */

@@ -22,10 +22,11 @@ export default function Footer() {
             <Link href="/">
               <div className="flex items-center space-x-4 mb-6 cursor-pointer hover:opacity-80 transition-opacity">
                 <img 
-                  src="/clentra-logo.svg" 
+                  src="/favicon.png" 
                   alt="Clentra B.V. Logo" 
-                  className="w-16 h-10"
+                  className="w-12 h-12 rounded-lg"
                 />
+                <span className="text-2xl font-bold">Clentra B.V.</span>
               </div>
             </Link>
             <p className="text-gray-300 mb-6 max-w-md text-lg">
@@ -133,12 +134,12 @@ export default function Footer() {
               onClick={handleCallNow}
               className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-xl flex items-center justify-center space-x-2"
             >
-              <Phone className="h-5 w-5 text-white" />
+              <Phone className="h-5 w-5" />
               <span>{t.urgentService.callNow}</span>
             </button>
             <Link href="/contact">
               <button className="w-full border-2 border-clentra-accent hover:bg-clentra-accent text-clentra-accent hover:text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center space-x-2">
-                <Mail className="h-5 w-5 text-clentra-accent group-hover:text-white" />
+                <Mail className="h-5 w-5" />
                 <span>{t.getQuote}</span>
               </button>
             </Link>

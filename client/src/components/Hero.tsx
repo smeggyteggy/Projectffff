@@ -33,17 +33,17 @@ export default function Hero() {
               <Button
                 onClick={() => scrollToSection("services")}
                 size="lg"
-                className="bg-clentra-navy hover:bg-clentra-accent text-white px-8 py-4 text-lg"
+                className="bg-clentra-navy hover:bg-clentra-light-navy text-white px-8 py-4 text-lg"
                 data-testid="button-explore-services"
               >
                 {t.hero.exploreServices}
-                <ArrowRight className="ml-2 h-5 w-5 text-white" />
+                <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
               <Button
                 onClick={() => scrollToSection("contact")}
                 variant="outline"
                 size="lg"
-                className="border-clentra-navy text-clentra-navy hover:bg-clentra-accent hover:text-white px-8 py-4 text-lg"
+                className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white px-8 py-4 text-lg"
                 data-testid="button-get-quote"
               >
                 {t.hero.getQuote}
