@@ -132,16 +132,15 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <button 
               onClick={handleCallNow}
-              className="bg-white text-black hover:bg-gray-100 border-2 border-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2"
-              style={{ color: 'black' }}
+              className="footer-button bg-white text-black hover:bg-gray-100 border-2 border-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2"
             >
-              <Phone className="h-5 w-5" style={{ color: 'black' }} />
-              <span style={{ color: 'black' }}>{t.urgentService.callNow}</span>
+              <Phone className="footer-button-icon h-5 w-5" />
+              <span>{t.urgentService.callNow}</span>
             </button>
             <Link href="/contact">
-              <button className="bg-white text-black hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2" style={{ color: 'black' }}>
-                <Mail className="h-5 w-5" style={{ color: 'black' }} />
-                <span style={{ color: 'black' }}>{t.getQuote}</span>
+              <button className="footer-button bg-white text-black hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
+                <Mail className="footer-button-icon h-5 w-5" />
+                <span>{t.getQuote}</span>
               </button>
             </Link>
           </div>

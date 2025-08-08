@@ -571,20 +571,36 @@ svg, .lucide {
   transition: color 0.3s ease;
 }
 
-/* DARK BACKGROUNDS: White icons */
-.bg-clentra-navy svg,
-.bg-clentra-navy .lucide,
-.bg-clentra-accent svg,
-.bg-clentra-accent .lucide,
-.bg-black svg,
-.bg-black .lucide,
-.bg-gray-900 svg,
-.bg-gray-900 .lucide,
-.text-white svg,
-.text-white .lucide {
+/* DARK BACKGROUNDS: White icons - but exclude footer buttons */
+.bg-clentra-navy svg:not(.footer-button-icon),
+.bg-clentra-navy .lucide:not(.footer-button-icon),
+.bg-clentra-accent svg:not(.footer-button-icon),
+.bg-clentra-accent .lucide:not(.footer-button-icon),
+.bg-black svg:not(.footer-button-icon),
+.bg-black .lucide:not(.footer-button-icon),
+.bg-gray-900 svg:not(.footer-button-icon),
+.bg-gray-900 .lucide:not(.footer-button-icon),
+.text-white svg:not(.footer-button-icon),
+.text-white .lucide:not(.footer-button-icon) {
   color: white !important;
   fill: white !important;
   stroke: white !important;
+}
+
+/* Footer button specific styles to force black text */
+.footer-button {
+  color: black !important;
+}
+
+.footer-button * {
+  color: black !important;
+}
+
+.footer-button svg,
+.footer-button .lucide {
+  color: black !important;
+  fill: black !important;
+  stroke: black !important;
 }
 
 /* LIGHT BACKGROUNDS: Navy icons */
