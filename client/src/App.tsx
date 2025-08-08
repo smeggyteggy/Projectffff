@@ -50,6 +50,9 @@ import GardenMaintenanceService from "@/pages/services/garden-maintenance";
 import LandscapingOthersService from "@/pages/services/landscaping-others";
 
 import NotFound from "@/pages/not-found";
+import Projects from "@/pages/projects";
+import Careers from "@/pages/careers";
+import CSR from "@/pages/csr";
 
 function Router() {
   const [location] = useLocation();
@@ -72,6 +75,9 @@ function Router() {
         <Route path="/services/office-cleaning" component={OfficeCleaningService} />
         <Route path="/services/deep-cleaning" component={DeepCleaningService} />
         <Route path="/about" component={About} />
+        <Route path="/projects" component={Projects} />
+        <Route path="/careers" component={Careers} />
+        <Route path="/csr" component={CSR} />
         <Route path="/contact" component={Contact} />
         <Route path="/privacy" component={Privacy} />
         <Route path="/terms" component={Terms} />

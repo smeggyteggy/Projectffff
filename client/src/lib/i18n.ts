@@ -149,10 +149,20 @@ export interface TranslationStrings {
   
   // Footer
   companyDescription: string;
+  footerDescription: string;
   quickLinks: string;
   allServices: string;
   rights: string;
   licensed: string;
+  rating: string;
+  available247: string;
+  privacyPolicy: string;
+  termsOfService: string;
+
+  // New sections
+  projects: string;
+  careers: string;
+  csr: string;
 
   // Services Page
   servicesPage: {
@@ -338,9 +348,9 @@ export const translations: Record<string, TranslationStrings> = {
     
     contactInfo: {
       title: "Contact Information",
-      phone: "+31 20 123 4567",
+      phone: "+31 (6) 86131907",
       email: "info@clentra.nl",
-      location: "Amsterdam, Netherlands"
+      location: "Operetteweg 21R, 1323 VK, Almere"
     },
     
     businessHours: {
@@ -367,6 +377,11 @@ export const translations: Record<string, TranslationStrings> = {
     available247: "24/7 Available",
     rights: "© 2025 Clentra B.V. All rights reserved.",
     allRightsReserved: "All rights reserved.",
+
+    // New sections
+    projects: "Projects",
+    careers: "Careers",
+    csr: "CSR",
     
     readyToStart: "Ready to Start Your Construction Project?",
     contactForQuote: "Contact us today for a free consultation and detailed quote for your construction needs.",
@@ -614,9 +629,9 @@ export const translations: Record<string, TranslationStrings> = {
     
     contactInfo: {
       title: "Contactinformatie",
-      phone: "+31 20 123 4567",
+      phone: "+31 (6) 86131907",
       email: "info@clentra.nl",
-      location: "Amsterdam, Nederland"
+      location: "Operetteweg 21R, 1323 VK, Almere"
     },
     
     businessHours: {
@@ -797,6 +812,11 @@ export const translations: Record<string, TranslationStrings> = {
     hardscapeMaintenance: "Hardscape Onderhoud",
     transformOutdoorSpace: "Transformeer Uw Buitenruimte",
     landscapingConsultation: "Neem vandaag contact met ons op voor deskundige tuinarchitectuur consultatie en ontwerpservices.",
-    freeConsultation: "Krijg Gratis Consultatie"
+    freeConsultation: "Krijg Gratis Consultatie",
+
+    // New sections
+    projects: "Projecten",
+    careers: "Carrières",
+    csr: "MVO"
   }
 };

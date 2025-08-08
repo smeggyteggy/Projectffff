@@ -68,8 +68,8 @@ export default function Terms() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="text-gray-700 font-semibold">Clentra B.V.</p>
                 <p className="text-gray-700">Email: info@clentra.nl</p>
-                <p className="text-gray-700">Phone: +31 20 123 4567</p>
-                <p className="text-gray-700">Address: Amsterdam, Netherlands</p>
+                <p className="text-gray-700">Phone: +31 (6) 86131907</p>
+                <p className="text-gray-700">Address: Operetteweg 21R, 1323 VK, Almere</p>
               </div>
             </div>
           </div>

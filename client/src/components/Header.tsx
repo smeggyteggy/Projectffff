@@ -74,6 +74,27 @@ export default function Header() {
                 {t.about}
               </button>
             </Link>
+            <Link href="/projects">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/projects" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-projects">
+                {t.projects}
+              </button>
+            </Link>
+            <Link href="/careers">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/careers" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-careers">
+                {t.careers}
+              </button>
+            </Link>
+            <Link href="/csr">
+              <button className={`transition-colors duration-200 font-medium ${
+                location === "/csr" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
+              }`} data-testid="nav-csr">
+                {t.csr}
+              </button>
+            </Link>
             <Link href="/contact">
               <button className={`transition-colors duration-200 font-medium ${
                 location === "/contact" ? "text-clentra-navy" : "text-gray-600 hover:text-clentra-navy"
@@ -166,6 +187,39 @@ export default function Header() {
                   data-testid="mobile-nav-about"
                 >
                   {t.about}
+                </button>
+              </Link>
+              <Link href="/projects">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/projects" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-projects"
+                >
+                  {t.projects}
+                </button>
+              </Link>
+              <Link href="/careers">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/careers" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-careers"
+                >
+                  {t.careers}
+                </button>
+              </Link>
+              <Link href="/csr">
+                <button
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`block w-full text-left px-3 py-2 transition-colors ${
+                    location === "/csr" ? "text-clentra-navy" : "text-gray-700 hover:text-clentra-navy"
+                  }`}
+                  data-testid="mobile-nav-csr"
+                >
+                  {t.csr}
                 </button>
               </Link>
               <Link href="/contact">
