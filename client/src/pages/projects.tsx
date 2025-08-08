@@ -23,30 +23,30 @@ export default function ProjectsPage() {
   const projectCategories = [
     { 
       icon: Building2, 
-      title: "Construction Projects", 
-      count: "150+",
-      description: "Residential and commercial construction projects",
+      title: t.projectsPage.categories.construction.title, 
+      count: t.projectsPage.categories.construction.count,
+      description: t.projectsPage.categories.construction.description,
       color: "bg-blue-500"
     },
     { 
       icon: Sparkles, 
-      title: "Cleaning Services", 
-      count: "500+",
-      description: "Commercial and residential cleaning contracts",
+      title: t.projectsPage.categories.cleaning.title, 
+      count: t.projectsPage.categories.cleaning.count,
+      description: t.projectsPage.categories.cleaning.description,
       color: "bg-green-500"
     },
     { 
       icon: Home, 
-      title: "Landscaping Projects", 
-      count: "200+",
-      description: "Garden design and maintenance projects",
+      title: t.projectsPage.categories.landscaping.title, 
+      count: t.projectsPage.categories.landscaping.count,
+      description: t.projectsPage.categories.landscaping.description,
       color: "bg-emerald-500"
     },
     { 
       icon: Truck, 
-      title: "Moving Services", 
-      count: "300+",
-      description: "Residential and office relocations",
+      title: t.projectsPage.categories.moving.title, 
+      count: t.projectsPage.categories.moving.count,
+      description: t.projectsPage.categories.moving.description,
       color: "bg-orange-500"
     }
   ];
@@ -54,63 +54,63 @@ export default function ProjectsPage() {
   const featuredProjects = [
     {
       id: 1,
-      title: "Modern Office Complex Renovation",
-      category: "Construction",
-      location: "Amsterdam",
+      title: t.projectsPage.featured.projects.officeRenovation.title,
+      category: t.projectsPage.featured.projects.officeRenovation.category,
+      location: t.projectsPage.featured.projects.officeRenovation.location,
       completedDate: "2024",
       image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "Complete renovation of a 5-story office building including modern interior design, HVAC systems, and sustainable materials.",
-      services: ["Construction", "Interior Design", "Project Management"]
+      description: t.projectsPage.featured.projects.officeRenovation.description,
+      services: t.projectsPage.featured.projects.officeRenovation.services
     },
     {
       id: 2,
-      title: "Luxury Residential Garden Design",
-      category: "Landscaping",
-      location: "Utrecht",
+      title: t.projectsPage.featured.projects.gardenDesign.title,
+      category: t.projectsPage.featured.projects.gardenDesign.category,
+      location: t.projectsPage.featured.projects.gardenDesign.location,
       completedDate: "2024",
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "Design and installation of a premium garden space with sustainable landscaping and automated irrigation systems.",
-      services: ["Garden Design", "Irrigation", "Maintenance"]
+      description: t.projectsPage.featured.projects.gardenDesign.description,
+      services: t.projectsPage.featured.projects.gardenDesign.services
     },
     {
       id: 3,
-      title: "Corporate Headquarters Relocation",
-      category: "Moving",
-      location: "The Hague",
+      title: t.projectsPage.featured.projects.relocation.title,
+      category: t.projectsPage.featured.projects.relocation.category,
+      location: t.projectsPage.featured.projects.relocation.location,
       completedDate: "2024",
       image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "Seamless relocation of a 200-employee corporate headquarters with minimal downtime and secure handling of sensitive equipment.",
-      services: ["Office Moving", "Equipment Handling", "Setup"]
+      description: t.projectsPage.featured.projects.relocation.description,
+      services: t.projectsPage.featured.projects.relocation.services
     },
     {
       id: 4,
-      title: "Hospital Deep Cleaning Project",
-      category: "Cleaning",
-      location: "Rotterdam",
+      title: t.projectsPage.featured.projects.hospitalCleaning.title,
+      category: t.projectsPage.featured.projects.hospitalCleaning.category,
+      location: t.projectsPage.featured.projects.hospitalCleaning.location,
       completedDate: "2024",
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "Comprehensive deep cleaning and sanitization of a major hospital facility with specialized medical-grade procedures.",
-      services: ["Deep Cleaning", "Sanitization", "Medical Standards"]
+      description: t.projectsPage.featured.projects.hospitalCleaning.description,
+      services: t.projectsPage.featured.projects.hospitalCleaning.services
     },
     {
       id: 5,
-      title: "Residential Complex Construction",
-      category: "Construction",
-      location: "Almere",
+      title: t.projectsPage.featured.projects.residential.title,
+      category: t.projectsPage.featured.projects.residential.category,
+      location: t.projectsPage.featured.projects.residential.location,
       completedDate: "2023",
       image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "New residential complex with 50 units featuring energy-efficient design and modern amenities.",
-      services: ["New Construction", "Energy Efficiency", "Modern Design"]
+      description: t.projectsPage.featured.projects.residential.description,
+      services: t.projectsPage.featured.projects.residential.services
     },
     {
       id: 6,
-      title: "Shopping Center Maintenance",
-      category: "Cleaning",
-      location: "Eindhoven",
+      title: t.projectsPage.featured.projects.shopping.title,
+      category: t.projectsPage.featured.projects.shopping.category,
+      location: t.projectsPage.featured.projects.shopping.location,
       completedDate: "2024",
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
-      description: "Ongoing maintenance and cleaning services for a large shopping center with high foot traffic.",
-      services: ["Daily Cleaning", "Maintenance", "Floor Care"]
+      description: t.projectsPage.featured.projects.shopping.description,
+      services: t.projectsPage.featured.projects.shopping.services
     }
   ];
 
@@ -129,13 +129,13 @@ export default function ProjectsPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Our Work Portfolio
+              {t.projectsPage.hero.badge}
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Our Projects
+              {t.projectsPage.hero.title}
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Explore our extensive portfolio of successful projects across construction, cleaning, landscaping, and moving services
+              {t.projectsPage.hero.subtitle}
             </p>
           </div>
         </div>
@@ -146,10 +146,10 @@ export default function ProjectsPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Project Categories
+              {t.projectsPage.categories.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Over the years, we've completed hundreds of projects across our four main service areas
+              {t.projectsPage.categories.subtitle}
             </p>
           </div>
 
@@ -181,10 +181,10 @@ export default function ProjectsPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Featured Projects
+              {t.projectsPage.featured.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover some of our most successful and impactful projects that showcase our expertise and commitment to excellence
+              {t.projectsPage.featured.subtitle}
             </p>
           </div>
 
@@ -234,22 +234,22 @@ export default function ProjectsPage() {
       <section className="py-20 bg-clentra-navy text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6">
-            Ready to Start Your Project?
+            {t.projectsPage.cta.title}
           </h2>
           <p className="text-xl mb-8 text-white/90 max-w-2xl mx-auto">
-            Join hundreds of satisfied clients who have trusted Clentra B.V. with their construction, cleaning, landscaping, and moving needs.
+            {t.projectsPage.cta.description}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="btn-primary px-8 py-4">
                 <Users className="h-5 w-5 mr-2" />
-                Start Your Project
+                {t.projectsPage.cta.startProject}
               </Button>
             </Link>
             <Link href="/services">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-clentra-navy px-8 py-4">
                 <ArrowRight className="h-5 w-5 mr-2" />
-                View All Services
+                {t.projectsPage.cta.viewServices}
               </Button>
             </Link>
           </div>

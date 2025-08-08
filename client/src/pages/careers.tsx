@@ -31,157 +31,127 @@ export default function CareersPage() {
   const benefits = [
     {
       icon: Euro,
-      title: "Competitive Salary",
-      description: "Market-competitive wages with performance bonuses"
+      title: t.careersPage.benefits.salary.title,
+      description: t.careersPage.benefits.salary.description
     },
     {
       icon: Heart,
-      title: "Health Insurance",
-      description: "Comprehensive health and dental coverage"
+      title: t.careersPage.benefits.health.title,
+      description: t.careersPage.benefits.health.description
     },
     {
       icon: TrendingUp,
-      title: "Career Growth",
-      description: "Clear advancement paths and skill development"
+      title: t.careersPage.benefits.career.title,
+      description: t.careersPage.benefits.career.description
     },
     {
       icon: Coffee,
-      title: "Work-Life Balance",
-      description: "Flexible hours and generous vacation time"
+      title: t.careersPage.benefits.workLife.title,
+      description: t.careersPage.benefits.workLife.description
     },
     {
       icon: Car,
-      title: "Company Vehicle",
-      description: "Vehicle provided for relevant positions"
+      title: t.careersPage.benefits.vehicle.title,
+      description: t.careersPage.benefits.vehicle.description
     },
     {
       icon: GraduationCap,
-      title: "Training Programs",
-      description: "Ongoing professional development and certification"
+      title: t.careersPage.benefits.training.title,
+      description: t.careersPage.benefits.training.description
     }
   ];
 
   const openPositions = [
     {
       id: 1,
-      title: "Construction Project Manager",
-      department: "Construction",
-      location: "Almere, Netherlands",
-      type: "Full-time",
+      title: t.careersPage.positions.constructionManager.title,
+      department: t.careersPage.positions.constructionManager.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.constructionManager.type,
       salary: "€15-18/hour",
       icon: Building2,
-      description: "Lead construction projects from planning to completion. Manage teams, coordinate with clients, and ensure quality delivery.",
-      requirements: [
-        "5+ years construction management experience",
-        "Project management certification preferred",
-        "Strong leadership and communication skills",
-        "Knowledge of Dutch building regulations"
-      ],
+      description: t.careersPage.positions.constructionManager.description,
+      requirements: t.careersPage.positions.constructionManager.requirements,
       color: "bg-blue-500"
     },
     {
       id: 2,
-      title: "Senior Cleaning Specialist",
-      department: "Cleaning Services",
-      location: "Almere, Netherlands",
-      type: "Full-time",
+      title: t.careersPage.positions.cleaningSpecialist.title,
+      department: t.careersPage.positions.cleaningSpecialist.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.cleaningSpecialist.type,
       salary: "€12-15/hour",
       icon: Sparkles,
-      description: "Provide high-quality cleaning services for commercial and residential clients. Train junior staff and maintain quality standards.",
-      requirements: [
-        "3+ years professional cleaning experience",
-        "Knowledge of cleaning chemicals and safety",
-        "Attention to detail and reliability",
-        "Valid driver's license"
-      ],
+      description: t.careersPage.positions.cleaningSpecialist.description,
+      requirements: t.careersPage.positions.cleaningSpecialist.requirements,
       color: "bg-green-500"
     },
     {
       id: 3,
-      title: "Landscape Designer",
-      department: "Landscaping",
-      location: "Almere, Netherlands",
-      type: "Full-time",
+      title: t.careersPage.positions.landscapeDesigner.title,
+      department: t.careersPage.positions.landscapeDesigner.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.landscapeDesigner.type,
       salary: "€13-16/hour",
       icon: Home,
-      description: "Design and implement landscape projects. Work with clients to create beautiful and functional outdoor spaces.",
-      requirements: [
-        "Degree in Landscape Architecture or related field",
-        "Portfolio of previous work",
-        "Knowledge of plants and landscaping materials",
-        "CAD software proficiency"
-      ],
+      description: t.careersPage.positions.landscapeDesigner.description,
+      requirements: t.careersPage.positions.landscapeDesigner.requirements,
       color: "bg-emerald-500"
     },
     {
       id: 4,
-      title: "Moving Services Coordinator",
-      department: "Moving Services",
-      location: "Almere, Netherlands",
-      type: "Full-time",
+      title: t.careersPage.positions.movingCoordinator.title,
+      department: t.careersPage.positions.movingCoordinator.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.movingCoordinator.type,
       salary: "€14-17/hour",
       icon: Truck,
-      description: "Coordinate moving services, manage logistics, and ensure smooth relocations for residential and commercial clients.",
-      requirements: [
-        "2+ years logistics or coordination experience",
-        "Excellent organizational skills",
-        "Customer service orientation",
-        "Physical ability to handle moving equipment"
-      ],
+      description: t.careersPage.positions.movingCoordinator.description,
+      requirements: t.careersPage.positions.movingCoordinator.requirements,
       color: "bg-orange-500"
     },
     {
       id: 5,
-      title: "Customer Service Representative",
-      department: "Administration",
-      location: "Almere, Netherlands",
-      type: "Full-time",
+      title: t.careersPage.positions.customerService.title,
+      department: t.careersPage.positions.customerService.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.customerService.type,
       salary: "€11-14/hour",
       icon: Users,
-      description: "Handle customer inquiries, schedule services, and provide excellent customer support across all service departments.",
-      requirements: [
-        "High school diploma or equivalent",
-        "Excellent communication skills",
-        "Proficiency in Dutch and English",
-        "Computer literacy and phone skills"
-      ],
+      description: t.careersPage.positions.customerService.description,
+      requirements: t.careersPage.positions.customerService.requirements,
       color: "bg-purple-500"
     },
     {
       id: 6,
-      title: "Quality Control Inspector",
-      department: "Quality Assurance",
-      location: "Almere, Netherlands",
-      type: "Part-time",
+      title: t.careersPage.positions.qualityInspector.title,
+      department: t.careersPage.positions.qualityInspector.department,
+      location: t.careersPage.positions.location,
+      type: t.careersPage.positions.qualityInspector.type,
       salary: "€10-13/hour",
       icon: Shield,
-      description: "Inspect completed work across all departments to ensure quality standards are met and maintained.",
-      requirements: [
-        "Previous inspection or quality control experience",
-        "Detail-oriented with strong analytical skills",
-        "Knowledge of industry standards",
-        "Reliable transportation"
-      ],
+      description: t.careersPage.positions.qualityInspector.description,
+      requirements: t.careersPage.positions.qualityInspector.requirements,
       color: "bg-red-500"
     }
   ];
 
   const companyValues = [
     {
-      title: "Excellence in Everything",
-      description: "We strive for the highest quality in every project and interaction"
+      title: t.careersPage.values.excellence.title,
+      description: t.careersPage.values.excellence.description
     },
     {
-      title: "Team Collaboration",
-      description: "We believe in the power of teamwork and mutual support"
+      title: t.careersPage.values.collaboration.title,
+      description: t.careersPage.values.collaboration.description
     },
     {
-      title: "Professional Growth",
-      description: "We invest in our employees' development and career advancement"
+      title: t.careersPage.values.growth.title,
+      description: t.careersPage.values.growth.description
     },
     {
-      title: "Customer Focus",
-      description: "Our clients' satisfaction drives everything we do"
+      title: t.careersPage.values.customerFocus.title,
+      description: t.careersPage.values.customerFocus.description
     }
   ];
 
@@ -208,17 +178,17 @@ export default function CareersPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Join Our Team
+              {t.careersPage.hero.badge}
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Careers at Clentra B.V.
+              {t.careersPage.hero.title}
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Build your career with the Netherlands' leading multiservice contractor. Join our team of professionals delivering excellence across construction, cleaning, landscaping, and moving services.
+              {t.careersPage.hero.description}
             </p>
             <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4" onClick={handleEmailApplication}>
               <Mail className="h-5 w-5 mr-2" />
-              Apply Now
+              {t.careersPage.hero.applyNow}
             </Button>
           </div>
         </div>
@@ -229,10 +199,10 @@ export default function CareersPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Our Values
+              {t.careersPage.values.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              At Clentra B.V., we foster a culture of excellence, collaboration, and continuous growth
+              {t.careersPage.values.subtitle}
             </p>
           </div>
 
@@ -258,10 +228,10 @@ export default function CareersPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Employee Benefits
+              {t.careersPage.benefits.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We offer comprehensive benefits and a supportive work environment that helps our team members thrive
+              {t.careersPage.benefits.subtitle}
             </p>
           </div>
 
@@ -294,10 +264,10 @@ export default function CareersPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Open Positions
+              {t.careersPage.positions.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover exciting career opportunities across our various departments and find your perfect role
+              {t.careersPage.positions.subtitle}
             </p>
           </div>
 
@@ -331,7 +301,7 @@ export default function CareersPage() {
                   </p>
                   
                   <div className="mb-4">
-                    <h4 className="font-semibold text-clentra-navy mb-2">Requirements:</h4>
+                    <h4 className="font-semibold text-clentra-navy mb-2">{t.careersPage.positions.requirements}</h4>
                     <ul className="text-sm text-gray-600 space-y-1">
                       {position.requirements.map((req, idx) => (
                         <li key={idx} className="flex items-start">
@@ -347,7 +317,7 @@ export default function CareersPage() {
                     onClick={handleEmailApplication}
                   >
                     <Send className="h-4 w-4 mr-2" />
-                    Apply for Position
+                    {t.careersPage.positions.applyPosition}
                   </Button>
                 </CardContent>
               </Card>
@@ -361,10 +331,10 @@ export default function CareersPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              How to Apply
+              {t.careersPage.application.title}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Ready to join our team? Get in touch with us today to start your career at Clentra B.V.
+              {t.careersPage.application.subtitle}
             </p>
           </div>
 
@@ -375,10 +345,10 @@ export default function CareersPage() {
                   <Mail className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-clentra-navy mb-3">
-                  Email Application
+                  {t.careersPage.application.email.title}
                 </h3>
                 <p className="text-gray-600 mb-4">
-                  Send your CV and cover letter directly to our HR team
+                  {t.careersPage.application.email.description}
                 </p>
                 <p className="text-clentra-accent font-semibold">
                   {t.contactInfo.email}
@@ -392,10 +362,10 @@ export default function CareersPage() {
                   <Phone className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-clentra-navy mb-3">
-                  Call Us
+                  {t.careersPage.application.phone.title}
                 </h3>
                 <p className="text-gray-600 mb-4">
-                  Speak directly with our hiring team about opportunities
+                  {t.careersPage.application.phone.description}
                 </p>
                 <p className="text-clentra-accent font-semibold">
                   {t.contactInfo.phone}
@@ -408,7 +378,7 @@ export default function CareersPage() {
             <Link href="/contact">
               <Button size="lg" variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white px-8 py-4">
                 <Users className="h-5 w-5 mr-2" />
-                Visit Our Office
+                {t.careersPage.application.visitOffice}
               </Button>
             </Link>
           </div>

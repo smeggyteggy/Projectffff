@@ -171,6 +171,603 @@ export interface TranslationStrings {
   projects: string;
   careers: string;
   csr: string;
+  ourGallery: string;
+  viewProject: string;
+  qualityFeatures: string;
+  processTitle: string;
+  processSubtitle: string;
+
+  // CSR Page
+  csrPage: {
+    hero: {
+      badge: string;
+      title: string;
+      description: string;
+      learnImpact: string;
+    };
+    framework: {
+      title: string;
+      subtitle: string;
+      environmental: {
+        title: string;
+        description: string;
+        initiatives: string[];
+      };
+      community: {
+        title: string;
+        description: string;
+        initiatives: string[];
+      };
+      employee: {
+        title: string;
+        description: string;
+        initiatives: string[];
+      };
+      ethical: {
+        title: string;
+        description: string;
+        initiatives: string[];
+      };
+    };
+    environmental: {
+      title: string;
+      subtitle: string;
+      wasteReduction: {
+        title: string;
+        description: string;
+        impact: string;
+      };
+      waterConservation: {
+        title: string;
+        description: string;
+        impact: string;
+      };
+      greenLandscaping: {
+        title: string;
+        description: string;
+        impact: string;
+      };
+      renewableEnergy: {
+        title: string;
+        description: string;
+        impact: string;
+      };
+    };
+    community: {
+      title: string;
+      subtitle: string;
+      projects: {
+        garden: {
+          title: string;
+          description: string;
+          impact: string;
+        };
+        housing: {
+          title: string;
+          description: string;
+          impact: string;
+        };
+        schools: {
+          title: string;
+          description: string;
+          impact: string;
+        };
+      };
+    };
+    goals: {
+      title: string;
+      subtitle: string;
+      carbonNeutral: {
+        title: string;
+        description: string;
+        target: string;
+      };
+      sustainableMaterials: {
+        title: string;
+        description: string;
+        target: string;
+      };
+      zeroWaste: {
+        title: string;
+        description: string;
+        target: string;
+      };
+      communityInvestment: {
+        title: string;
+        description: string;
+        target: string;
+      };
+      progress: string;
+    };
+    serviceImpact: {
+      title: string;
+      subtitle: string;
+      construction: {
+        title: string;
+        description: string;
+      };
+      cleaning: {
+        title: string;
+        description: string;
+      };
+      landscaping: {
+        title: string;
+        description: string;
+      };
+      moving: {
+        title: string;
+        description: string;
+      };
+    };
+    cta: {
+      title: string;
+      description: string;
+      startProject: string;
+      viewServices: string;
+    };
+  };
+
+  // Careers Page
+  careersPage: {
+    hero: {
+      badge: string;
+      title: string;
+      description: string;
+      applyNow: string;
+    };
+    values: {
+      title: string;
+      subtitle: string;
+      excellence: {
+        title: string;
+        description: string;
+      };
+      collaboration: {
+        title: string;
+        description: string;
+      };
+      growth: {
+        title: string;
+        description: string;
+      };
+      customerFocus: {
+        title: string;
+        description: string;
+      };
+    };
+    benefits: {
+      title: string;
+      subtitle: string;
+      salary: {
+        title: string;
+        description: string;
+      };
+      health: {
+        title: string;
+        description: string;
+      };
+      career: {
+        title: string;
+        description: string;
+      };
+      workLife: {
+        title: string;
+        description: string;
+      };
+      vehicle: {
+        title: string;
+        description: string;
+      };
+      training: {
+        title: string;
+        description: string;
+      };
+    };
+    positions: {
+      title: string;
+      subtitle: string;
+      constructionManager: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      cleaningSpecialist: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      landscapeDesigner: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      movingCoordinator: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      customerService: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      qualityInspector: {
+        title: string;
+        department: string;
+        type: string;
+        description: string;
+        requirements: string[];
+      };
+      location: string;
+      requirements: string;
+      applyPosition: string;
+    };
+    application: {
+      title: string;
+      subtitle: string;
+      email: {
+        title: string;
+        description: string;
+      };
+      phone: {
+        title: string;
+        description: string;
+      };
+      visitOffice: string;
+    };
+  };
+
+  // Projects Page
+  projectsPage: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+    };
+    categories: {
+      title: string;
+      subtitle: string;
+      construction: {
+        title: string;
+        count: string;
+        description: string;
+      };
+      cleaning: {
+        title: string;
+        count: string;
+        description: string;
+      };
+      landscaping: {
+        title: string;
+        count: string;
+        description: string;
+      };
+      moving: {
+        title: string;
+        count: string;
+        description: string;
+      };
+    };
+    featured: {
+      title: string;
+      subtitle: string;
+      projects: {
+        officeRenovation: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+        gardenDesign: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+        relocation: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+        hospitalCleaning: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+        residential: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+        shopping: {
+          title: string;
+          category: string;
+          location: string;
+          description: string;
+          services: string[];
+        };
+      };
+    };
+    cta: {
+      title: string;
+      description: string;
+      startProject: string;
+      viewServices: string;
+    };
+  };
+
+  // Individual Service Pages
+  movingService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+      getQuote: string;
+      learnMore: string;
+    };
+    services: string[];
+    features: {
+      insured: {
+        title: string;
+        description: string;
+      };
+      professional: {
+        title: string;
+        description: string;
+      };
+      flexible: {
+        title: string;
+        description: string;
+      };
+      support: {
+        title: string;
+        description: string;
+      };
+    };
+    serviceTypes: {
+      residential: {
+        title: string;
+        description: string;
+      };
+      office: {
+        title: string;
+        description: string;
+      };
+      packing: {
+        title: string;
+        description: string;
+      };
+      storage: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  constructionService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+      specializedServices: string;
+      kitchenRenovation: string;
+      bathroomRemodel: string;
+      getStarted: string;
+      learnMore: string;
+    };
+    services: string[];
+    features: {
+      licensed: {
+        title: string;
+        description: string;
+      };
+      quality: {
+        title: string;
+        description: string;
+      };
+      onTime: {
+        title: string;
+        description: string;
+      };
+      expert: {
+        title: string;
+        description: string;
+      };
+    };
+    gallery: {
+      title: string;
+      projects: {
+        kitchen: {
+          title: string;
+          description: string;
+        };
+        bathroom: {
+          title: string;
+          description: string;
+        };
+        extension: {
+          title: string;
+          description: string;
+        };
+        commercial: {
+          title: string;
+          description: string;
+        };
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  cleaningService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+      getQuote: string;
+      learnMore: string;
+    };
+    services: string[];
+    features: {
+      ecoFriendly: {
+        title: string;
+        description: string;
+      };
+      flexible: {
+        title: string;
+        description: string;
+      };
+      trained: {
+        title: string;
+        description: string;
+      };
+      guarantee: {
+        title: string;
+        description: string;
+      };
+    };
+    serviceTypes: {
+      residential: {
+        title: string;
+        description: string;
+      };
+      commercial: {
+        title: string;
+        description: string;
+      };
+      deep: {
+        title: string;
+        description: string;
+      };
+      specialty: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  landscapingService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+      getQuote: string;
+      learnMore: string;
+    };
+    services: string[];
+    features: {
+      custom: {
+        title: string;
+        description: string;
+      };
+      seasonal: {
+        title: string;
+        description: string;
+      };
+      sustainable: {
+        title: string;
+        description: string;
+      };
+      expertise: {
+        title: string;
+        description: string;
+      };
+    };
+    serviceTypes: {
+      design: {
+        title: string;
+        description: string;
+      };
+      maintenance: {
+        title: string;
+        description: string;
+      };
+      installation: {
+        title: string;
+        description: string;
+      };
+      seasonal: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
 
   // Services Page
   servicesPage: {
@@ -400,6 +997,680 @@ export const translations: Record<string, TranslationStrings> = {
     qualityFeatures: "Quality Features",
     processTitle: "Our Construction Process",
     processSubtitle: "From initial consultation to project completion, we follow a proven process to ensure exceptional results.",
+
+    csrPage: {
+      hero: {
+        badge: "Corporate Social Responsibility",
+        title: "Building a Better Future",
+        description: "Our commitment to environmental sustainability, community development, and ethical business practices drives everything we do at Clentra B.V.",
+        learnImpact: "Learn About Our Impact"
+      },
+      framework: {
+        title: "Our CSR Framework",
+        subtitle: "Our corporate social responsibility strategy is built on four fundamental pillars that guide our commitment to sustainable and ethical business practices",
+        environmental: {
+          title: "Environmental Responsibility",
+          description: "Commitment to sustainable practices and reducing our environmental footprint",
+          initiatives: [
+            "Use of eco-friendly cleaning products",
+            "Sustainable construction materials",
+            "Waste reduction and recycling programs",
+            "Energy-efficient operations"
+          ]
+        },
+        community: {
+          title: "Community Engagement",
+          description: "Supporting local communities and contributing to societal well-being",
+          initiatives: [
+            "Local charity partnerships",
+            "Community service projects",
+            "Educational workshops",
+            "Youth development programs"
+          ]
+        },
+        employee: {
+          title: "Employee Welfare",
+          description: "Ensuring the health, safety, and development of our workforce",
+          initiatives: [
+            "Comprehensive health benefits",
+            "Safety training programs",
+            "Professional development opportunities",
+            "Work-life balance initiatives"
+          ]
+        },
+        ethical: {
+          title: "Ethical Business Practices",
+          description: "Operating with integrity, transparency, and fairness in all our dealings",
+          initiatives: [
+            "Fair labor practices",
+            "Transparent pricing",
+            "Supplier code of conduct",
+            "Anti-corruption policies"
+          ]
+        }
+      },
+      environmental: {
+        title: "Environmental Initiatives",
+        subtitle: "We actively work to minimize our environmental impact through innovative practices and sustainable solutions",
+        wasteReduction: {
+          title: "Waste Reduction",
+          description: "Comprehensive recycling and waste minimization across all operations",
+          impact: "75% waste reduction achieved in 2024"
+        },
+        waterConservation: {
+          title: "Water Conservation",
+          description: "Efficient water use in landscaping and cleaning services",
+          impact: "30% reduction in water consumption"
+        },
+        greenLandscaping: {
+          title: "Green Landscaping",
+          description: "Native plant species and sustainable garden design practices",
+          impact: "500+ native plants installed annually"
+        },
+        renewableEnergy: {
+          title: "Renewable Energy",
+          description: "Solar panel installations and energy-efficient equipment",
+          impact: "25% of operations powered by renewable energy"
+        }
+      },
+      community: {
+        title: "Community Impact Projects",
+        subtitle: "We believe in giving back to the communities we serve through meaningful projects that create lasting positive impact",
+        projects: {
+          garden: {
+            title: "Almere Community Garden",
+            description: "Created and maintain a community garden providing fresh produce to local families in need",
+            impact: "200+ families benefited"
+          },
+          housing: {
+            title: "Senior Housing Renovation",
+            description: "Pro-bono renovation services for senior citizen housing facilities",
+            impact: "3 facilities renovated"
+          },
+          schools: {
+            title: "School Cleaning Initiative",
+            description: "Free deep cleaning services for local schools during pandemic recovery",
+            impact: "15 schools supported"
+          }
+        }
+      },
+      goals: {
+        title: "2030 Sustainability Goals",
+        subtitle: "We've set ambitious targets to ensure our continued commitment to environmental and social responsibility",
+        carbonNeutral: {
+          title: "Carbon Neutral by 2030",
+          description: "Achieve net-zero carbon emissions across all operations",
+          target: "2030"
+        },
+        sustainableMaterials: {
+          title: "100% Sustainable Materials",
+          description: "Use only certified sustainable materials in construction projects",
+          target: "2027"
+        },
+        zeroWaste: {
+          title: "Zero Waste to Landfill",
+          description: "Divert all waste from landfills through recycling and reuse",
+          target: "2026"
+        },
+        communityInvestment: {
+          title: "Local Community Investment",
+          description: "Invest 5% of annual profits in local community projects",
+          target: "Achieved"
+        },
+        progress: "Progress"
+      },
+      serviceImpact: {
+        title: "CSR Across Our Services",
+        subtitle: "Environmental and social responsibility is integrated into every aspect of our business operations",
+        construction: {
+          title: "Sustainable Construction",
+          description: "Eco-friendly materials and energy-efficient building practices"
+        },
+        cleaning: {
+          title: "Green Cleaning",
+          description: "Non-toxic, biodegradable cleaning products and water conservation"
+        },
+        landscaping: {
+          title: "Native Landscaping",
+          description: "Indigenous plants and sustainable irrigation systems"
+        },
+        moving: {
+          title: "Eco-Friendly Moving",
+          description: "Reusable packing materials and optimized routing for reduced emissions"
+        }
+      },
+      cta: {
+        title: "Partner with Us for a Sustainable Future",
+        description: "Choose Clentra B.V. for services that not only meet your needs but also contribute to a better world for future generations.",
+        startProject: "Start Sustainable Project",
+        viewServices: "View Our Services"
+      }
+    },
+
+    careersPage: {
+      hero: {
+        badge: "Join Our Team",
+        title: "Careers at Clentra B.V.",
+        description: "Build your career with the Netherlands' leading multiservice contractor. Join our team of professionals delivering excellence across construction, cleaning, landscaping, and moving services.",
+        applyNow: "Apply Now"
+      },
+      values: {
+        title: "Our Values",
+        subtitle: "At Clentra B.V., we foster a culture of excellence, collaboration, and continuous growth",
+        excellence: {
+          title: "Excellence in Everything",
+          description: "We strive for the highest quality in every project and interaction"
+        },
+        collaboration: {
+          title: "Team Collaboration",
+          description: "We believe in the power of teamwork and mutual support"
+        },
+        growth: {
+          title: "Professional Growth",
+          description: "We invest in our employees' development and career advancement"
+        },
+        customerFocus: {
+          title: "Customer Focus",
+          description: "Our clients' satisfaction drives everything we do"
+        }
+      },
+      benefits: {
+        title: "Employee Benefits",
+        subtitle: "We offer comprehensive benefits and a supportive work environment that helps our team members thrive",
+        salary: {
+          title: "Competitive Salary",
+          description: "Market-competitive wages with performance bonuses"
+        },
+        health: {
+          title: "Health Insurance",
+          description: "Comprehensive health and dental coverage"
+        },
+        career: {
+          title: "Career Growth",
+          description: "Clear advancement paths and skill development"
+        },
+        workLife: {
+          title: "Work-Life Balance",
+          description: "Flexible hours and generous vacation time"
+        },
+        vehicle: {
+          title: "Company Vehicle",
+          description: "Vehicle provided for relevant positions"
+        },
+        training: {
+          title: "Training Programs",
+          description: "Ongoing professional development and certification"
+        }
+      },
+      positions: {
+        title: "Open Positions",
+        subtitle: "Discover exciting career opportunities across our various departments and find your perfect role",
+        constructionManager: {
+          title: "Construction Project Manager",
+          department: "Construction",
+          type: "Full-time",
+          description: "Lead construction projects from planning to completion. Manage teams, coordinate with clients, and ensure quality delivery.",
+          requirements: [
+            "5+ years construction management experience",
+            "Project management certification preferred",
+            "Strong leadership and communication skills",
+            "Knowledge of Dutch building regulations"
+          ]
+        },
+        cleaningSpecialist: {
+          title: "Senior Cleaning Specialist",
+          department: "Cleaning Services",
+          type: "Full-time",
+          description: "Provide high-quality cleaning services for commercial and residential clients. Train junior staff and maintain quality standards.",
+          requirements: [
+            "3+ years professional cleaning experience",
+            "Knowledge of cleaning chemicals and safety",
+            "Attention to detail and reliability",
+            "Valid driver's license"
+          ]
+        },
+        landscapeDesigner: {
+          title: "Landscape Designer",
+          department: "Landscaping",
+          type: "Full-time",
+          description: "Design and implement landscape projects. Work with clients to create beautiful and functional outdoor spaces.",
+          requirements: [
+            "Degree in Landscape Architecture or related field",
+            "Portfolio of previous work",
+            "Knowledge of plants and landscaping materials",
+            "CAD software proficiency"
+          ]
+        },
+        movingCoordinator: {
+          title: "Moving Services Coordinator",
+          department: "Moving Services",
+          type: "Full-time",
+          description: "Coordinate moving services, manage logistics, and ensure smooth relocations for residential and commercial clients.",
+          requirements: [
+            "2+ years logistics or coordination experience",
+            "Excellent organizational skills",
+            "Customer service orientation",
+            "Physical ability to handle moving equipment"
+          ]
+        },
+        customerService: {
+          title: "Customer Service Representative",
+          department: "Administration",
+          type: "Full-time",
+          description: "Handle customer inquiries, schedule services, and provide excellent customer support across all service departments.",
+          requirements: [
+            "High school diploma or equivalent",
+            "Excellent communication skills",
+            "Proficiency in Dutch and English",
+            "Computer literacy and phone skills"
+          ]
+        },
+        qualityInspector: {
+          title: "Quality Control Inspector",
+          department: "Quality Assurance",
+          type: "Part-time",
+          description: "Inspect completed work across all departments to ensure quality standards are met and maintained.",
+          requirements: [
+            "Previous inspection or quality control experience",
+            "Detail-oriented with strong analytical skills",
+            "Knowledge of industry standards",
+            "Reliable transportation"
+          ]
+        },
+        location: "Almere, Netherlands",
+        requirements: "Requirements:",
+        applyPosition: "Apply for Position"
+      },
+      application: {
+        title: "How to Apply",
+        subtitle: "Ready to join our team? Get in touch with us today to start your career at Clentra B.V.",
+        email: {
+          title: "Email Application",
+          description: "Send your CV and cover letter directly to our HR team"
+        },
+        phone: {
+          title: "Call Us",
+          description: "Speak directly with our hiring team about opportunities"
+        },
+        visitOffice: "Visit Our Office"
+      }
+    },
+
+    movingService: {
+      hero: {
+        badge: "Professional Moving Services",
+        title: "Moving Services",
+        subtitle: "Stress-free moving services across the Netherlands. Professional, reliable, and affordable relocation solutions.",
+        getQuote: "Get Moving Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Our Moving Services",
+        description: "Whether you're moving across town or across the country, our professional team ensures your belongings arrive safely and on time.",
+        getQuote: "Get Quote",
+        learnMore: "Learn More"
+      },
+      services: [
+        "Residential Moving",
+        "Commercial Relocation",
+        "Local & Long Distance",
+        "Packing Services",
+        "Storage Solutions",
+        "Furniture Assembly",
+        "International Moves",
+        "Same-Day Service"
+      ],
+      features: {
+        insured: {
+          title: "Fully Insured",
+          description: "Comprehensive insurance coverage for your belongings"
+        },
+        professional: {
+          title: "Professional Team",
+          description: "Experienced movers trained in safe handling techniques"
+        },
+        flexible: {
+          title: "Flexible Scheduling",
+          description: "Moving services available 7 days a week including evenings"
+        },
+        support: {
+          title: "Dedicated Support",
+          description: "Personal moving coordinator for smooth coordination"
+        }
+      },
+      serviceTypes: {
+        residential: {
+          title: "Residential Moving",
+          description: "Complete home relocation services for families"
+        },
+        office: {
+          title: "Office Relocation",
+          description: "Professional business moving with minimal downtime"
+        },
+        packing: {
+          title: "Packing Services",
+          description: "Expert packing to protect your valuable items"
+        },
+        storage: {
+          title: "Storage Solutions",
+          description: "Secure storage facilities for short and long term"
+        }
+      },
+      process: {
+        title: "Our Moving Process",
+        subtitle: "We follow a systematic approach to ensure your move is stress-free and efficient."
+      },
+      cta: {
+        title: "Ready to Move?",
+        description: "Contact us today for a personalized moving quote and consultation.",
+        getQuote: "Get Free Moving Quote"
+      }
+    },
+
+    constructionService: {
+      hero: {
+        badge: "Premium Construction Services",
+        title: "Construction Services",
+        subtitle: "Professional construction and renovation services for residential and commercial projects in the Netherlands.",
+        getQuote: "Get Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Our Construction Services",
+        description: "From small renovations to major construction projects, our experienced team delivers exceptional results with attention to detail and craftsmanship.",
+        specializedServices: "Specialized Services:",
+        kitchenRenovation: "Kitchen Renovation",
+        bathroomRemodel: "Bathroom Remodel",
+        getStarted: "Get Started",
+        learnMore: "Learn More"
+      },
+      services: [
+        "Kitchen Renovations",
+        "Bathroom Remodeling",
+        "Home Extensions",
+        "Roofing & Repairs",
+        "Flooring Installation",
+        "Interior Painting",
+        "Electrical Work",
+        "Plumbing Services"
+      ],
+      features: {
+        licensed: {
+          title: "Licensed & Insured",
+          description: "Fully licensed contractors with comprehensive insurance coverage"
+        },
+        quality: {
+          title: "Quality Guaranteed",
+          description: "We stand behind our work with a satisfaction guarantee"
+        },
+        onTime: {
+          title: "On-Time Completion",
+          description: "Projects completed on schedule and within budget"
+        },
+        expert: {
+          title: "Expert Team",
+          description: "Skilled craftsmen with years of experience"
+        }
+      },
+      gallery: {
+        title: "Our Project Gallery",
+        projects: {
+          kitchen: {
+            title: "Modern Kitchen Renovation",
+            description: "Complete kitchen transformation with modern appliances"
+          },
+          bathroom: {
+            title: "Bathroom Remodel",
+            description: "Luxury bathroom renovation with premium fixtures"
+          },
+          extension: {
+            title: "Home Extension",
+            description: "Beautiful home extension adding extra living space"
+          },
+          commercial: {
+            title: "Commercial Project",
+            description: "Professional office renovation project"
+          }
+        }
+      },
+      process: {
+        title: "Our Construction Process",
+        subtitle: "From initial consultation to project completion, we follow a proven process to ensure exceptional results."
+      },
+      cta: {
+        title: "Ready to Start Your Construction Project?",
+        description: "Contact us today for a free consultation and detailed quote for your construction needs.",
+        getQuote: "Get Free Construction Quote"
+      }
+    },
+
+    cleaningService: {
+      hero: {
+        badge: "Professional Cleaning Services",
+        title: "Cleaning Services",
+        subtitle: "Comprehensive cleaning solutions for homes, offices, and specialized surfaces with eco-friendly products.",
+        getQuote: "Get Cleaning Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Our Cleaning Services",
+        description: "Professional cleaning services for residential and commercial properties. We use eco-friendly products and proven techniques for exceptional results.",
+        getQuote: "Get Quote",
+        learnMore: "Learn More"
+      },
+      services: [
+        "House Cleaning",
+        "Office Cleaning",
+        "Deep Cleaning",
+        "Window Cleaning",
+        "Carpet Cleaning",
+        "Post-Construction Cleanup",
+        "Move-in/Move-out Cleaning",
+        "Disinfection Services"
+      ],
+      features: {
+        ecoFriendly: {
+          title: "Eco-Friendly Products",
+          description: "Safe, biodegradable cleaning products that protect your health and environment"
+        },
+        flexible: {
+          title: "Flexible Scheduling",
+          description: "Cleaning services available at times that work for your schedule"
+        },
+        trained: {
+          title: "Trained & Insured Staff",
+          description: "Professional cleaners who are fully trained and insured"
+        },
+        guarantee: {
+          title: "Satisfaction Guarantee",
+          description: "We guarantee your satisfaction with our cleaning services"
+        }
+      },
+      serviceTypes: {
+        residential: {
+          title: "Residential Cleaning",
+          description: "Regular and one-time house cleaning services"
+        },
+        commercial: {
+          title: "Commercial Cleaning",
+          description: "Office and business cleaning solutions"
+        },
+        deep: {
+          title: "Deep Cleaning",
+          description: "Thorough deep cleaning for special occasions"
+        },
+        specialty: {
+          title: "Specialty Cleaning",
+          description: "Specialized cleaning for carpets, windows, and more"
+        }
+      },
+      process: {
+        title: "Our Cleaning Process",
+        subtitle: "We follow a detailed cleaning checklist to ensure consistent, high-quality results every time."
+      },
+      cta: {
+        title: "Ready for a Spotless Space?",
+        description: "Contact us today for professional cleaning services tailored to your needs.",
+        getQuote: "Get Free Cleaning Quote"
+      }
+    },
+
+    landscapingService: {
+      hero: {
+        badge: "Expert Landscaping Services",
+        title: "Landscaping Services",
+        subtitle: "Transform your outdoor spaces with our expert landscaping and garden maintenance services throughout the Netherlands.",
+        getQuote: "Get Landscaping Quote",
+        callNow: "Call Now"
+      },
+      overview: {
+        title: "Our Landscaping Services",
+        description: "Create and maintain beautiful outdoor spaces with our comprehensive landscaping services. From design to installation to ongoing maintenance.",
+        getQuote: "Get Quote",
+        learnMore: "Learn More"
+      },
+      services: [
+        "Garden Design",
+        "Lawn Care",
+        "Tree Services",
+        "Maintenance",
+        "Irrigation Systems",
+        "Seasonal Cleanup",
+        "Plant Installation",
+        "Hardscape Design"
+      ],
+      features: {
+        custom: {
+          title: "Custom Garden Design",
+          description: "Tailored landscape designs that match your vision and lifestyle"
+        },
+        seasonal: {
+          title: "Seasonal Maintenance Programs",
+          description: "Year-round care programs to keep your landscape looking its best"
+        },
+        sustainable: {
+          title: "Sustainable Practices",
+          description: "Environmentally conscious landscaping using native plants and water-efficient methods"
+        },
+        expertise: {
+          title: "Plant Care Expertise",
+          description: "Expert knowledge of plants, soil, and growing conditions in the Netherlands"
+        }
+      },
+      serviceTypes: {
+        design: {
+          title: "Garden Design",
+          description: "Custom landscape design and planning services"
+        },
+        maintenance: {
+          title: "Garden Maintenance",
+          description: "Regular upkeep and care for existing landscapes"
+        },
+        installation: {
+          title: "Plant Installation",
+          description: "Professional planting and landscape installation"
+        },
+        seasonal: {
+          title: "Seasonal Services",
+          description: "Spring cleanup, fall preparation, and seasonal care"
+        }
+      },
+      process: {
+        title: "Our Landscaping Process",
+        subtitle: "From consultation to completion, we work with you to create the perfect outdoor space."
+      },
+      cta: {
+        title: "Transform Your Outdoor Space",
+        description: "Contact us today for expert landscaping consultation and design services.",
+        getQuote: "Get Free Consultation"
+      }
+    },
+
+    projectsPage: {
+      hero: {
+        badge: "Our Work Portfolio",
+        title: "Our Projects",
+        subtitle: "Explore our extensive portfolio of successful projects across construction, cleaning, landscaping, and moving services"
+      },
+      categories: {
+        title: "Project Categories",
+        subtitle: "Over the years, we've completed hundreds of projects across our four main service areas",
+        construction: {
+          title: "Construction Projects",
+          count: "150+",
+          description: "Residential and commercial construction projects"
+        },
+        cleaning: {
+          title: "Cleaning Services",
+          count: "500+",
+          description: "Commercial and residential cleaning contracts"
+        },
+        landscaping: {
+          title: "Landscaping Projects",
+          count: "200+",
+          description: "Garden design and maintenance projects"
+        },
+        moving: {
+          title: "Moving Services",
+          count: "300+",
+          description: "Residential and office relocations"
+        }
+      },
+      featured: {
+        title: "Featured Projects",
+        subtitle: "Discover some of our most successful and impactful projects that showcase our expertise and commitment to excellence",
+        projects: {
+          officeRenovation: {
+            title: "Modern Office Complex Renovation",
+            category: "Construction",
+            location: "Amsterdam",
+            description: "Complete renovation of a 5-story office building including modern interior design, HVAC systems, and sustainable materials.",
+            services: ["Construction", "Interior Design", "Project Management"]
+          },
+          gardenDesign: {
+            title: "Luxury Residential Garden Design",
+            category: "Landscaping",
+            location: "Utrecht",
+            description: "Design and installation of a premium garden space with sustainable landscaping and automated irrigation systems.",
+            services: ["Garden Design", "Irrigation", "Maintenance"]
+          },
+          relocation: {
+            title: "Corporate Headquarters Relocation",
+            category: "Moving",
+            location: "The Hague",
+            description: "Seamless relocation of a 200-employee corporate headquarters with minimal downtime and secure handling of sensitive equipment.",
+            services: ["Office Moving", "Equipment Handling", "Setup"]
+          },
+          hospitalCleaning: {
+            title: "Hospital Deep Cleaning Project",
+            category: "Cleaning",
+            location: "Rotterdam",
+            description: "Comprehensive deep cleaning and sanitization of a major hospital facility with specialized medical-grade procedures.",
+            services: ["Deep Cleaning", "Sanitization", "Medical Standards"]
+          },
+          residential: {
+            title: "Residential Complex Construction",
+            category: "Construction",
+            location: "Almere",
+            description: "New residential complex with 50 units featuring energy-efficient design and modern amenities.",
+            services: ["New Construction", "Energy Efficiency", "Modern Design"]
+          },
+          shopping: {
+            title: "Shopping Center Maintenance",
+            category: "Cleaning",
+            location: "Eindhoven",
+            description: "Ongoing maintenance and cleaning services for a large shopping center with high foot traffic.",
+            services: ["Daily Cleaning", "Maintenance", "Floor Care"]
+          }
+        }
+      },
+      cta: {
+        title: "Ready to Start Your Project?",
+        description: "Join hundreds of satisfied clients who have trusted Clentra B.V. with their construction, cleaning, landscaping, and moving needs.",
+        startProject: "Start Your Project",
+        viewServices: "View All Services"
+      }
+    },
 
     servicesPage: {
       title: "Our Professional Services",
@@ -679,6 +1950,680 @@ export const translations: Record<string, TranslationStrings> = {
     qualityFeatures: "Kwaliteitskenmerken",
     processTitle: "Ons Bouwproces",
     processSubtitle: "Van eerste consultatie tot projectafronding, volgen we een bewezen proces om uitzonderlijke resultaten te garanderen.",
+
+    csrPage: {
+      hero: {
+        badge: "Maatschappelijk Verantwoord Ondernemen",
+        title: "Een Betere Toekomst Bouwen",
+        description: "Onze inzet voor milieuduurzaamheid, gemeenschapsontwikkeling en ethische bedrijfspraktijken drijft alles wat we doen bij Clentra B.V.",
+        learnImpact: "Ontdek Onze Impact"
+      },
+      framework: {
+        title: "Ons MVO Kader",
+        subtitle: "Onze strategie voor maatschappelijk verantwoord ondernemen is gebaseerd op vier fundamentele pijlers die onze inzet voor duurzame en ethische bedrijfspraktijken leiden",
+        environmental: {
+          title: "Milieuverantwoordelijkheid",
+          description: "Inzet voor duurzame praktijken en het verminderen van onze milieuvoetafdruk",
+          initiatives: [
+            "Gebruik van milieuvriendelijke schoonmaakproducten",
+            "Duurzame bouwmaterialen",
+            "Afvalvermindering en recyclingprogramma's",
+            "Energie-efficiënte operaties"
+          ]
+        },
+        community: {
+          title: "Gemeenschapsbetrokkenheid",
+          description: "Ondersteuning van lokale gemeenschappen en bijdragen aan maatschappelijk welzijn",
+          initiatives: [
+            "Lokale liefdadigheidspartnerschappen",
+            "Gemeenschapsprojecten",
+            "Educatieve workshops",
+            "Jeugdontwikkelingsprogramma's"
+          ]
+        },
+        employee: {
+          title: "Werknemerswelzijn",
+          description: "Zorgen voor gezondheid, veiligheid en ontwikkeling van onze werknemers",
+          initiatives: [
+            "Uitgebreide gezondheidsvoordelen",
+            "Veiligheidstrainingen",
+            "Professionele ontwikkelingsmogelijkheden",
+            "Werk-privé balans initiatieven"
+          ]
+        },
+        ethical: {
+          title: "Ethische Bedrijfspraktijken",
+          description: "Opereren met integriteit, transparantie en eerlijkheid in al onze handelingen",
+          initiatives: [
+            "Eerlijke arbeidspraktijken",
+            "Transparante prijsstelling",
+            "Leverancierscode",
+            "Anti-corruptiebeleid"
+          ]
+        }
+      },
+      environmental: {
+        title: "Milieuinitiatieven",
+        subtitle: "We werken actief aan het minimaliseren van onze milieu-impact door innovatieve praktijken en duurzame oplossingen",
+        wasteReduction: {
+          title: "Afvalvermindering",
+          description: "Uitgebreide recycling en afvalminimalisatie in alle operaties",
+          impact: "75% afvalvermindering behaald in 2024"
+        },
+        waterConservation: {
+          title: "Waterbesparing",
+          description: "Efficiënt watergebruik in tuinonderhoud en schoonmaakdiensten",
+          impact: "30% vermindering in waterverbruik"
+        },
+        greenLandscaping: {
+          title: "Groene Tuinarchitectuur",
+          description: "Inheemse plantensoorten en duurzame tuinontwerppraktijken",
+          impact: "500+ inheemse planten jaarlijks geïnstalleerd"
+        },
+        renewableEnergy: {
+          title: "Hernieuwbare Energie",
+          description: "Zonnepaneelinstallaties en energie-efficiënte apparatuur",
+          impact: "25% van operaties aangedreven door hernieuwbare energie"
+        }
+      },
+      community: {
+        title: "Gemeenschapsimpactprojecten",
+        subtitle: "We geloven in het teruggeven aan de gemeenschappen die we bedienen door betekenisvolle projecten die blijvende positieve impact creëren",
+        projects: {
+          garden: {
+            title: "Almere Gemeenschapstuin",
+            description: "Opgericht en onderhouden gemeenschapstuin die verse producten levert aan lokale families in nood",
+            impact: "200+ families bediend"
+          },
+          housing: {
+            title: "Seniorenhuisvesting Renovatie",
+            description: "Pro-bono renovatiediensten voor seniorenhuisvestingsfaciliteiten",
+            impact: "3 faciliteiten gerenoveerd"
+          },
+          schools: {
+            title: "School Schoonmaak Initiatief",
+            description: "Gratis grondige schoonmaakdiensten voor lokale scholen tijdens pandemie herstel",
+            impact: "15 scholen ondersteund"
+          }
+        }
+      },
+      goals: {
+        title: "2030 Duurzaamheidsdoelen",
+        subtitle: "We hebben ambitieuze doelen gesteld om onze voortdurende inzet voor milieu- en sociale verantwoordelijkheid te garanderen",
+        carbonNeutral: {
+          title: "Klimaatneutraal tegen 2030",
+          description: "Netto-nul koolstofuitstoot behalen in alle operaties",
+          target: "2030"
+        },
+        sustainableMaterials: {
+          title: "100% Duurzame Materialen",
+          description: "Alleen gecertificeerde duurzame materialen gebruiken in bouwprojecten",
+          target: "2027"
+        },
+        zeroWaste: {
+          title: "Nul Afval naar Stortplaats",
+          description: "Al het afval omleiden van stortplaatsen door recycling en hergebruik",
+          target: "2026"
+        },
+        communityInvestment: {
+          title: "Lokale Gemeenschapsinvestering",
+          description: "5% van jaarlijkse winst investeren in lokale gemeenschapsprojecten",
+          target: "Behaald"
+        },
+        progress: "Voortgang"
+      },
+      serviceImpact: {
+        title: "MVO Binnen Onze Diensten",
+        subtitle: "Milieu- en sociale verantwoordelijkheid is geïntegreerd in elk aspect van onze bedrijfsvoering",
+        construction: {
+          title: "Duurzame Bouw",
+          description: "Milieuvriendelijke materialen en energie-efficiënte bouwpraktijken"
+        },
+        cleaning: {
+          title: "Groene Schoonmaak",
+          description: "Niet-toxische, biologisch afbreekbare schoonmaakproducten en waterbesparing"
+        },
+        landscaping: {
+          title: "Inheemse Tuinarchitectuur",
+          description: "Inheemse planten en duurzame irrigatiesystemen"
+        },
+        moving: {
+          title: "Milieuvriendelijk Verhuizen",
+          description: "Herbruikbare verpakkingsmaterialen en geoptimaliseerde routes voor verminderde uitstoot"
+        }
+      },
+      cta: {
+        title: "Partner Met Ons Voor Een Duurzame Toekomst",
+        description: "Kies voor Clentra B.V. voor diensten die niet alleen voldoen aan uw behoeften, maar ook bijdragen aan een betere wereld voor toekomstige generaties.",
+        startProject: "Start Duurzaam Project",
+        viewServices: "Bekijk Onze Diensten"
+      }
+    },
+
+    careersPage: {
+      hero: {
+        badge: "Word Lid Van Ons Team",
+        title: "Carrières bij Clentra B.V.",
+        description: "Bouw uw carrière met Nederland's toonaangevende multidienst aannemer. Sluit u aan bij ons team van professionals die excellentie leveren in bouw, schoonmaak, tuinonderhoud en verhuisdiensten.",
+        applyNow: "Solliciteer Nu"
+      },
+      values: {
+        title: "Onze Waarden",
+        subtitle: "Bij Clentra B.V. bevorderen we een cultuur van excellentie, samenwerking en voortdurende groei",
+        excellence: {
+          title: "Excellentie in Alles",
+          description: "We streven naar de hoogste kwaliteit in elk project en interactie"
+        },
+        collaboration: {
+          title: "Teamsamenwerking",
+          description: "We geloven in de kracht van teamwork en wederzijdse ondersteuning"
+        },
+        growth: {
+          title: "Professionele Groei",
+          description: "We investeren in de ontwikkeling en carrièrevoortgang van onze werknemers"
+        },
+        customerFocus: {
+          title: "Klantgerichtheid",
+          description: "De tevredenheid van onze klanten drijft alles wat we doen"
+        }
+      },
+      benefits: {
+        title: "Werknemersvoordelen",
+        subtitle: "We bieden uitgebreide voordelen en een ondersteunende werkomgeving die onze teamleden helpt bloeien",
+        salary: {
+          title: "Concurrerend Salaris",
+          description: "Marktconforme lonen met prestatiebonussen"
+        },
+        health: {
+          title: "Zorgverzekering",
+          description: "Uitgebreide gezondheids- en tandheelkundige dekking"
+        },
+        career: {
+          title: "Carrièregroei",
+          description: "Duidelijke doorgroeimogelijkheden en vaardigheidsontwikkeling"
+        },
+        workLife: {
+          title: "Werk-Privé Balans",
+          description: "Flexibele werktijden en royale vakantietijd"
+        },
+        vehicle: {
+          title: "Bedrijfsvoertuig",
+          description: "Voertuig beschikbaar voor relevante functies"
+        },
+        training: {
+          title: "Trainingsprogramma's",
+          description: "Voortdurende professionele ontwikkeling en certificering"
+        }
+      },
+      positions: {
+        title: "Openstaande Vacatures",
+        subtitle: "Ontdek spannende carrièremogelijkheden binnen onze verschillende afdelingen en vind uw perfecte rol",
+        constructionManager: {
+          title: "Bouw Projectmanager",
+          department: "Bouw",
+          type: "Voltijd",
+          description: "Leid bouwprojecten van planning tot voltooiing. Beheer teams, coördineer met klanten en zorg voor kwaliteitslevering.",
+          requirements: [
+            "5+ jaar bouwmanagement ervaring",
+            "Projectmanagement certificering gewenst",
+            "Sterke leiderschap en communicatievaardigheden",
+            "Kennis van Nederlandse bouwregulaties"
+          ]
+        },
+        cleaningSpecialist: {
+          title: "Senior Schoonmaakspecialist",
+          department: "Schoonmaakdiensten",
+          type: "Voltijd",
+          description: "Lever hoogwaardige schoonmaakdiensten voor commerciële en residentiële klanten. Train junior personeel en handhaaf kwaliteitsstandaarden.",
+          requirements: [
+            "3+ jaar professionele schoonmaakervaring",
+            "Kennis van schoonmaakchemicaliën en veiligheid",
+            "Oog voor detail en betrouwbaarheid",
+            "Geldig rijbewijs"
+          ]
+        },
+        landscapeDesigner: {
+          title: "Tuinontwerper",
+          department: "Tuinonderhoud",
+          type: "Voltijd",
+          description: "Ontwerp en implementeer tuinprojecten. Werk met klanten om mooie en functionele buitenruimtes te creëren.",
+          requirements: [
+            "Diploma in Tuinarchitectuur of gerelateerd veld",
+            "Portfolio van eerder werk",
+            "Kennis van planten en tuinmaterialen",
+            "CAD software beheersing"
+          ]
+        },
+        movingCoordinator: {
+          title: "Verhuisdiensten Coördinator",
+          department: "Verhuisdiensten",
+          type: "Voltijd",
+          description: "Coördineer verhuisdiensten, beheer logistiek en zorg voor soepele verhuizingen voor residentiële en commerciële klanten.",
+          requirements: [
+            "2+ jaar logistiek of coördinatie ervaring",
+            "Uitstekende organisatievaardigheden",
+            "Klantgerichte instelling",
+            "Fysieke mogelijkheid om verhuisapparatuur te hanteren"
+          ]
+        },
+        customerService: {
+          title: "Klantenservice Medewerker",
+          department: "Administratie",
+          type: "Voltijd",
+          description: "Behandel klantvragen, plan diensten en bied uitstekende klantondersteuning binnen alle serviceafdelingen.",
+          requirements: [
+            "Middelbare schooldiploma of equivalent",
+            "Uitstekende communicatievaardigheden",
+            "Beheersing van Nederlands en Engels",
+            "Computervaardigheden en telefoonervaring"
+          ]
+        },
+        qualityInspector: {
+          title: "Kwaliteitscontroleur",
+          department: "Kwaliteitsborging",
+          type: "Deeltijd",
+          description: "Inspecteer voltooid werk binnen alle afdelingen om ervoor te zorgen dat kwaliteitsstandaarden worden gehaald en gehandhaafd.",
+          requirements: [
+            "Eerdere inspectie of kwaliteitscontrole ervaring",
+            "Detailgericht met sterke analytische vaardigheden",
+            "Kennis van industriestandaarden",
+            "Betrouwbaar vervoer"
+          ]
+        },
+        location: "Almere, Nederland",
+        requirements: "Vereisten:",
+        applyPosition: "Solliciteer Voor Functie"
+      },
+      application: {
+        title: "Hoe Te Solliciteren",
+        subtitle: "Klaar om lid te worden van ons team? Neem vandaag contact met ons op om uw carrière bij Clentra B.V. te starten.",
+        email: {
+          title: "E-mail Sollicitatie",
+          description: "Stuur uw CV en motivatiebrief direct naar ons HR-team"
+        },
+        phone: {
+          title: "Bel Ons",
+          description: "Spreek direct met ons wervingsteam over mogelijkheden"
+        },
+        visitOffice: "Bezoek Ons Kantoor"
+      }
+    },
+
+    movingService: {
+      hero: {
+        badge: "Professionele Verhuisdiensten",
+        title: "Verhuisdiensten",
+        subtitle: "Stressvrije verhuisdiensten door heel Nederland. Professionele, betrouwbare en betaalbare verhuisoplossingen.",
+        getQuote: "Krijg Verhuisofferte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Onze Verhuisdiensten",
+        description: "Of u nu verhuist binnen de stad of naar een andere provincie, ons professionele team zorgt ervoor dat uw bezittingen veilig en op tijd aankomen.",
+        getQuote: "Offerte Aanvragen",
+        learnMore: "Meer Informatie"
+      },
+      services: [
+        "Residentiële Verhuizing",
+        "Commerciële Relocatie",
+        "Lokaal & Lange Afstand",
+        "Verpakkingsdiensten",
+        "Opslagoplossingen",
+        "Meubelassemblage",
+        "Internationale Verhuizingen",
+        "Zelfde-Dag Service"
+      ],
+      features: {
+        insured: {
+          title: "Volledig Verzekerd",
+          description: "Uitgebreide verzekeringsdekking voor uw bezittingen"
+        },
+        professional: {
+          title: "Professioneel Team",
+          description: "Ervaren verhuizers getraind in veilige hanteringstechnieken"
+        },
+        flexible: {
+          title: "Flexibele Planning",
+          description: "Verhuisdiensten beschikbaar 7 dagen per week inclusief avonden"
+        },
+        support: {
+          title: "Toegewijde Ondersteuning",
+          description: "Persoonlijke verhuiscoördinator voor soepele coördinatie"
+        }
+      },
+      serviceTypes: {
+        residential: {
+          title: "Residentiële Verhuizing",
+          description: "Volledige thuisverhuizing diensten voor gezinnen"
+        },
+        office: {
+          title: "Kantoorverhuizing",
+          description: "Professionele bedrijfsverhuizing met minimale downtime"
+        },
+        packing: {
+          title: "Verpakkingsdiensten",
+          description: "Deskundige verpakking om uw waardevolle spullen te beschermen"
+        },
+        storage: {
+          title: "Opslagoplossingen",
+          description: "Veilige opslagfaciliteiten voor korte en lange termijn"
+        }
+      },
+      process: {
+        title: "Ons Verhuisproces",
+        subtitle: "We volgen een systematische aanpak om ervoor te zorgen dat uw verhuis stressvrij en efficiënt verloopt."
+      },
+      cta: {
+        title: "Klaar om te Verhuizen?",
+        description: "Neem vandaag contact met ons op voor een gepersonaliseerde verhuisofferte en consultatie.",
+        getQuote: "Krijg Gratis Verhuisofferte"
+      }
+    },
+
+    constructionService: {
+      hero: {
+        badge: "Premium Bouwdiensten",
+        title: "Bouwdiensten",
+        subtitle: "Professionele bouw- en renovatiediensten voor residentiële en commerciële projecten in Nederland.",
+        getQuote: "Offerte Aanvragen",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Onze Bouwdiensten",
+        description: "Van kleine renovaties tot grote bouwprojecten, ons ervaren team levert uitzonderlijke resultaten met aandacht voor detail en vakmanschap.",
+        specializedServices: "Gespecialiseerde Diensten:",
+        kitchenRenovation: "Keukenrenovatie",
+        bathroomRemodel: "Badkamerverbouwing",
+        getStarted: "Aan de Slag",
+        learnMore: "Meer Informatie"
+      },
+      services: [
+        "Keukenrenovaties",
+        "Badkamerverbouwing",
+        "Woninguitbreidingen",
+        "Dakwerk & Reparaties",
+        "Vloerinstallatie",
+        "Interieur Schilderwerk",
+        "Elektrisch Werk",
+        "Loodgieterswerk"
+      ],
+      features: {
+        licensed: {
+          title: "Gelicentieerd & Verzekerd",
+          description: "Volledig gelicentieerde aannemers met uitgebreide verzekeringsdekking"
+        },
+        quality: {
+          title: "Kwaliteit Gegarandeerd",
+          description: "We staan achter ons werk met een tevredenheidsgarantie"
+        },
+        onTime: {
+          title: "Op Tijd Afronding",
+          description: "Projecten afgerond volgens planning en binnen budget"
+        },
+        expert: {
+          title: "Expert Team",
+          description: "Bekwame vakmensen met jarenlange ervaring"
+        }
+      },
+      gallery: {
+        title: "Onze Projectgalerij",
+        projects: {
+          kitchen: {
+            title: "Moderne Keukenrenovatie",
+            description: "Complete keuken transformatie met moderne apparaten"
+          },
+          bathroom: {
+            title: "Badkamerverbouwing",
+            description: "Luxe badkamerrenovatie met premium armaturen"
+          },
+          extension: {
+            title: "Woninguitbreiding",
+            description: "Mooie woninguitbreiding die extra leefruimte toevoegt"
+          },
+          commercial: {
+            title: "Commercieel Project",
+            description: "Professioneel kantoorrenovatieproject"
+          }
+        }
+      },
+      process: {
+        title: "Ons Bouwproces",
+        subtitle: "Van eerste consultatie tot projectafronding, volgen we een bewezen proces om uitzonderlijke resultaten te garanderen."
+      },
+      cta: {
+        title: "Klaar om Uw Bouwproject te Starten?",
+        description: "Neem vandaag contact met ons op voor een gratis consultatie en gedetailleerde offerte voor uw bouwbehoeften.",
+        getQuote: "Krijg Gratis Bouwofferte"
+      }
+    },
+
+    cleaningService: {
+      hero: {
+        badge: "Professionele Schoonmaakdiensten",
+        title: "Schoonmaakdiensten",
+        subtitle: "Uitgebreide schoonmaakoplossingen voor huizen, kantoren en gespecialiseerde oppervlakken met milieuvriendelijke producten.",
+        getQuote: "Krijg Schoonmaakofferte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Onze Schoonmaakdiensten",
+        description: "Professionele schoonmaakdiensten voor residentiële en commerciële eigendommen. We gebruiken milieuvriendelijke producten en bewezen technieken voor uitzonderlijke resultaten.",
+        getQuote: "Offerte Aanvragen",
+        learnMore: "Meer Informatie"
+      },
+      services: [
+        "Huisschoonmaak",
+        "Kantoorschoonmaak",
+        "Grondige Reiniging",
+        "Glaswassen",
+        "Tapijtreiniging",
+        "Opruiming na Bouw",
+        "Verhuis Schoonmaak",
+        "Desinfectiediensten"
+      ],
+      features: {
+        ecoFriendly: {
+          title: "Milieuvriendelijke Producten",
+          description: "Veilige, biologisch afbreekbare schoonmaakproducten die uw gezondheid en milieu beschermen"
+        },
+        flexible: {
+          title: "Flexibele Planning",
+          description: "Schoonmaakdiensten beschikbaar op tijden die voor u uitkomen"
+        },
+        trained: {
+          title: "Getraind & Verzekerd Personeel",
+          description: "Professionele schoonmakers die volledig getraind en verzekerd zijn"
+        },
+        guarantee: {
+          title: "Tevredenheidsgarantie",
+          description: "We garanderen uw tevredenheid met onze schoonmaakdiensten"
+        }
+      },
+      serviceTypes: {
+        residential: {
+          title: "Residentiële Schoonmaak",
+          description: "Regelmatige en eenmalige huisschoonmaakdiensten"
+        },
+        commercial: {
+          title: "Commerciële Schoonmaak",
+          description: "Kantoor- en bedrijfsschoonmaakoplossingen"
+        },
+        deep: {
+          title: "Grondige Reiniging",
+          description: "Uitgebreide grondige schoonmaak voor speciale gelegenheden"
+        },
+        specialty: {
+          title: "Specialistische Schoonmaak",
+          description: "Gespecialiseerde schoonmaak voor tapijten, ramen en meer"
+        }
+      },
+      process: {
+        title: "Ons Schoonmaakproces",
+        subtitle: "We volgen een gedetailleerde schoonmaakchecklist om consistente, hoogwaardige resultaten elke keer te garanderen."
+      },
+      cta: {
+        title: "Klaar voor een Vlekkeloze Ruimte?",
+        description: "Neem vandaag contact met ons op voor professionele schoonmaakdiensten afgestemd op uw behoeften.",
+        getQuote: "Krijg Gratis Schoonmaakofferte"
+      }
+    },
+
+    landscapingService: {
+      hero: {
+        badge: "Expert Tuinarchitectuur Diensten",
+        title: "Tuinonderhoud Diensten",
+        subtitle: "Transformeer uw buitenruimtes met onze expert tuinonderhoud en tuinverzorgingsdiensten door heel Nederland.",
+        getQuote: "Krijg Tuinofferte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Onze Tuinonderhoud Diensten",
+        description: "Creëer en onderhoud mooie buitenruimtes met onze uitgebreide tuinonderhoud diensten. Van ontwerp tot installatie tot doorlopend onderhoud.",
+        getQuote: "Offerte Aanvragen",
+        learnMore: "Meer Informatie"
+      },
+      services: [
+        "Tuinontwerp",
+        "Gazononderhoud",
+        "Boomverzorging",
+        "Onderhoud",
+        "Irrigatiesystemen",
+        "Seizoensgebonden Opruiming",
+        "Plantinstallatie",
+        "Hardscape Ontwerp"
+      ],
+      features: {
+        custom: {
+          title: "Aangepast Tuinontwerp",
+          description: "Op maat gemaakte landschapsontwerpen die passen bij uw visie en levensstijl"
+        },
+        seasonal: {
+          title: "Seizoensgebonden Onderhoudsprogramma's",
+          description: "Jaarronde zorgprogramma's om uw landschap er op zijn best uit te laten zien"
+        },
+        sustainable: {
+          title: "Duurzame Praktijken",
+          description: "Milieubewuste tuinarchitectuur met inheemse planten en waterefficiënte methoden"
+        },
+        expertise: {
+          title: "Plantenverzorging Expertise",
+          description: "Deskundige kennis van planten, grond en groeiomstandigheden in Nederland"
+        }
+      },
+      serviceTypes: {
+        design: {
+          title: "Tuinontwerp",
+          description: "Aangepaste landschapsontwerp en planningsdiensten"
+        },
+        maintenance: {
+          title: "Tuinonderhoud",
+          description: "Regelmatig onderhoud en verzorging voor bestaande landschappen"
+        },
+        installation: {
+          title: "Plantinstallatie",
+          description: "Professionele beplanting en landschapsinstallatie"
+        },
+        seasonal: {
+          title: "Seizoensdiensten",
+          description: "Lenteschoonmaak, herfstvoorbereiding en seizoensgebonden verzorging"
+        }
+      },
+      process: {
+        title: "Ons Tuinonderhoud Proces",
+        subtitle: "Van consultatie tot voltooiing, we werken met u samen om de perfecte buitenruimte te creëren."
+      },
+      cta: {
+        title: "Transformeer Uw Buitenruimte",
+        description: "Neem vandaag contact met ons op voor deskundige tuinarchitectuur consultatie en ontwerpservices.",
+        getQuote: "Krijg Gratis Consultatie"
+      }
+    },
+
+    projectsPage: {
+      hero: {
+        badge: "Ons Werkportfolio",
+        title: "Onze Projecten",
+        subtitle: "Verken ons uitgebreide portfolio van succesvolle projecten in bouw, schoonmaak, tuinonderhoud en verhuisdiensten"
+      },
+      categories: {
+        title: "Projectcategorieën",
+        subtitle: "Door de jaren heen hebben we honderden projecten voltooid binnen onze vier hoofdservicegebieden",
+        construction: {
+          title: "Bouwprojecten",
+          count: "150+",
+          description: "Residentiële en commerciële bouwprojecten"
+        },
+        cleaning: {
+          title: "Schoonmaakdiensten",
+          count: "500+",
+          description: "Commerciële en residentiële schoonmaakcontracten"
+        },
+        landscaping: {
+          title: "Tuinprojecten",
+          count: "200+",
+          description: "Tuinontwerp en onderhoudsprojecten"
+        },
+        moving: {
+          title: "Verhuisdiensten",
+          count: "300+",
+          description: "Residentiële en kantoorverhuizingen"
+        }
+      },
+      featured: {
+        title: "Uitgelichte Projecten",
+        subtitle: "Ontdek enkele van onze meest succesvolle en impactvolle projecten die onze expertise en toewijding aan excellentie tonen",
+        projects: {
+          officeRenovation: {
+            title: "Modern Kantoorcomplex Renovatie",
+            category: "Bouw",
+            location: "Amsterdam",
+            description: "Complete renovatie van een 5-verdiepingen kantoorgebouw inclusief modern interieurontwerp, HVAC-systemen en duurzame materialen.",
+            services: ["Bouw", "Interieurontwerp", "Projectmanagement"]
+          },
+          gardenDesign: {
+            title: "Luxe Residentieel Tuinontwerp",
+            category: "Tuinonderhoud",
+            location: "Utrecht",
+            description: "Ontwerp en installatie van een premium tuinruimte met duurzame tuinarchitectuur en geautomatiseerde irrigatiesystemen.",
+            services: ["Tuinontwerp", "Irrigatie", "Onderhoud"]
+          },
+          relocation: {
+            title: "Bedrijfshoofdkantoor Verhuizing",
+            category: "Verhuizen",
+            location: "Den Haag",
+            description: "Naadloze verhuizing van een bedrijfshoofdkantoor met 200 werknemers met minimale downtime en veilige behandeling van gevoelige apparatuur.",
+            services: ["Kantoorverhuizing", "Apparatuurbehandeling", "Inrichting"]
+          },
+          hospitalCleaning: {
+            title: "Ziekenhuis Grondige Schoonmaak Project",
+            category: "Schoonmaak",
+            location: "Rotterdam",
+            description: "Uitgebreide grondige schoonmaak en sanitatie van een groot ziekenhuisfaciliteit met gespecialiseerde medische procedures.",
+            services: ["Grondige Schoonmaak", "Sanitatie", "Medische Standaarden"]
+          },
+          residential: {
+            title: "Residentieel Complex Bouw",
+            category: "Bouw",
+            location: "Almere",
+            description: "Nieuw residentieel complex met 50 eenheden met energie-efficiënt ontwerp en moderne voorzieningen.",
+            services: ["Nieuwbouw", "Energie-efficiëntie", "Modern Ontwerp"]
+          },
+          shopping: {
+            title: "Winkelcentrum Onderhoud",
+            category: "Schoonmaak",
+            location: "Eindhoven",
+            description: "Doorlopend onderhoud en schoonmaakdiensten voor een groot winkelcentrum met veel voetverkeer.",
+            services: ["Dagelijkse Schoonmaak", "Onderhoud", "Vloerverzorging"]
+          }
+        }
+      },
+      cta: {
+        title: "Klaar Om Uw Project Te Starten?",
+        description: "Sluit u aan bij honderden tevreden klanten die Clentra B.V. hebben vertrouwd met hun bouw-, schoonmaak-, tuinonderhoud- en verhuisbehoeften.",
+        startProject: "Start Uw Project",
+        viewServices: "Bekijk Alle Diensten"
+      }
+    },
     
     servicesPage: {
       title: "Onze Professionele Diensten",
