@@ -22,8 +22,8 @@ export function useLanguage() {
         localStorage.setItem('clentra-language', lang);
         const langCode = lang === 'nl' ? 'nl-NL' : 'en-US';
         document.documentElement.lang = langCode;
-        // Force page reload to ensure all components update properly
-        window.location.reload();
+        // Force re-render by triggering a state change
+        window.dispatchEvent(new Event('languagechange'));
       }
     }
   };

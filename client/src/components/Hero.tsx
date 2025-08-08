@@ -13,7 +13,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="pt-32 pb-20 min-h-screen bg-gradient-to-br from-gray-50 to-white hero-mobile">
+    <section id="home" className="pt-32 pb-20 min-h-screen bg-gradient-to-br from-gray-50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center">
           {/* Hero Content */}

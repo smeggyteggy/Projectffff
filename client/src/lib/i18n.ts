@@ -376,6 +376,7 @@ export const translations: Record<string, TranslationStrings> = {
     footerDescription: "Professional multiservice contractor delivering excellence in construction, cleaning, landscaping, and moving services throughout the Netherlands.",
     available247: "24/7 Available",
     rights: "© 2025 Clentra B.V. All rights reserved.",
+    allRightsReserved: "All rights reserved.",
 
     // New sections
     projects: "Projects",
@@ -653,6 +654,7 @@ export const translations: Record<string, TranslationStrings> = {
     licensed: "Gelicentieerd & Verzekerd",
     available247: "24/7 Beschikbaar",
     rights: "© 2025 Clentra B.V. Alle rechten voorbehouden.",
+    allRightsReserved: "Alle rechten voorbehouden.",
     privacyPolicy: "Privacybeleid",
     termsOfService: "Servicevoorwaarden",
     

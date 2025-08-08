@@ -12,7 +12,7 @@ export default function Services() {
       icon: Building2,
       title: t.construction?.title || "Construction",
       description: t.construction?.description || "Professional construction services",
-      services: ["Renovations", "New Construction", "Repairs"],
+      services: t.construction?.services || ["Renovations", "New Construction", "Repairs"],
       image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-blue-500"
     },
@@ -21,7 +21,7 @@ export default function Services() {
       icon: Sparkles,
       title: t.cleaning?.title || "Cleaning",
       description: t.cleaning?.description || "Professional cleaning services",
-      services: ["House Cleaning", "Office Cleaning", "Deep Cleaning"],
+      services: t.cleaning?.services || ["House Cleaning", "Office Cleaning", "Deep Cleaning"],
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-green-500"
     },
@@ -30,7 +30,7 @@ export default function Services() {
       icon: Home,
       title: t.landscaping?.title || "Landscaping",
       description: t.landscaping?.description || "Professional landscaping services",
-      services: ["Garden Design", "Lawn Care", "Tree Services"],
+      services: t.landscaping?.services || ["Garden Design", "Lawn Care", "Tree Services"],
       image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-emerald-500"
     },
@@ -39,7 +39,7 @@ export default function Services() {
       icon: Truck,
       title: t.moving?.title || "Moving",
       description: t.moving?.description || "Professional moving services",
-      services: ["Local Moving", "Long Distance", "Packing"],
+      services: t.moving?.services || ["Local Moving", "Long Distance", "Packing"],
       image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
       color: "bg-orange-500"
     }
@@ -59,7 +59,7 @@ export default function Services() {
         </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 services-grid-mobile">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services && services.map((service, index) => (
             <div
               key={service.title}
@@ -86,7 +86,7 @@ export default function Services() {
                   {service.description}
                 </p>
                 <div className="space-y-3">
-                  {service.services && service.services.map((item: string, idx: number) => (
+                  {service.services && service.services.map((item, idx) => (
                     <div key={idx} className="flex items-center gap-2">
                       <div className="w-2 h-2 bg-clentra-accent rounded-full"></div>
                       <span className="text-sm text-gray-700">{item}</span>

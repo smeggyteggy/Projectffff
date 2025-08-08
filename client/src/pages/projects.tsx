@@ -58,7 +58,7 @@ export default function ProjectsPage() {
       category: "Construction",
       location: "Amsterdam",
       completedDate: "2024",
-      image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
       description: "Complete renovation of a 5-story office building including modern interior design, HVAC systems, and sustainable materials.",
       services: ["Construction", "Interior Design", "Project Management"]
     },
@@ -68,7 +68,7 @@ export default function ProjectsPage() {
       category: "Landscaping",
       location: "Utrecht",
       completedDate: "2024",
-      image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80",
       description: "Design and installation of a premium garden space with sustainable landscaping and automated irrigation systems.",
       services: ["Garden Design", "Irrigation", "Maintenance"]
     },
@@ -78,7 +78,7 @@ export default function ProjectsPage() {
       category: "Moving",
       location: "The Hague",
       completedDate: "2024",
-      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80",
       description: "Seamless relocation of a 200-employee corporate headquarters with minimal downtime and secure handling of sensitive equipment.",
       services: ["Office Moving", "Equipment Handling", "Setup"]
     },
@@ -88,7 +88,7 @@ export default function ProjectsPage() {
       category: "Cleaning",
       location: "Rotterdam",
       completedDate: "2024",
-      image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
       description: "Comprehensive deep cleaning and sanitization of a major hospital facility with specialized medical-grade procedures.",
       services: ["Deep Cleaning", "Sanitization", "Medical Standards"]
     },
@@ -98,7 +98,7 @@ export default function ProjectsPage() {
       category: "Construction",
       location: "Almere",
       completedDate: "2023",
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80",
       description: "New residential complex with 50 units featuring energy-efficient design and modern amenities.",
       services: ["New Construction", "Energy Efficiency", "Modern Design"]
     },
@@ -108,7 +108,7 @@ export default function ProjectsPage() {
       category: "Cleaning",
       location: "Eindhoven",
       completedDate: "2024",
-      image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&h=600&q=80",
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80",
       description: "Ongoing maintenance and cleaning services for a large shopping center with high foot traffic.",
       services: ["Daily Cleaning", "Maintenance", "Floor Care"]
     }
@@ -223,10 +223,10 @@ export default function ProjectsPage() {
                       </Badge>
                     ))}
                   </div>
-                  <div className="flex items-center justify-between text-sm text-clentra-accent font-medium">
-                    <span>Project Completed</span>
-                    <span className="text-clentra-navy">✓</span>
-                  </div>
+                  <Button variant="outline" size="sm" className="w-full group-hover:bg-clentra-navy group-hover:text-white transition-colors">
+                    <Eye className="h-4 w-4 mr-2" />
+                    View Details
+                  </Button>
                 </CardContent>
               </Card>
             ))}
