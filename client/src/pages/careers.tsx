@@ -68,7 +68,7 @@ export default function CareersPage() {
       department: "Construction",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€45,000 - €55,000",
+      salary: "€35,000 - €42,000",
       icon: Building2,
       description: "Lead construction projects from planning to completion. Manage teams, coordinate with clients, and ensure quality delivery.",
       requirements: [
@@ -85,7 +85,7 @@ export default function CareersPage() {
       department: "Cleaning Services",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€32,000 - €38,000",
+      salary: "€26,000 - €30,000",
       icon: Sparkles,
       description: "Provide high-quality cleaning services for commercial and residential clients. Train junior staff and maintain quality standards.",
       requirements: [
@@ -102,7 +102,7 @@ export default function CareersPage() {
       department: "Landscaping",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€38,000 - €45,000",
+      salary: "€28,000 - €35,000",
       icon: Home,
       description: "Design and implement landscape projects. Work with clients to create beautiful and functional outdoor spaces.",
       requirements: [
@@ -119,7 +119,7 @@ export default function CareersPage() {
       department: "Moving Services",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€35,000 - €42,000",
+      salary: "€24,000 - €30,000",
       icon: Truck,
       description: "Coordinate moving services, manage logistics, and ensure smooth relocations for residential and commercial clients.",
       requirements: [
@@ -136,7 +136,7 @@ export default function CareersPage() {
       department: "Administration",
       location: "Almere, Netherlands",
       type: "Full-time",
-      salary: "€28,000 - €34,000",
+      salary: "€22,000 - €28,000",
       icon: Users,
       description: "Handle customer inquiries, schedule services, and provide excellent customer support across all service departments.",
       requirements: [
@@ -153,7 +153,7 @@ export default function CareersPage() {
       department: "Quality Assurance",
       location: "Almere, Netherlands",
       type: "Part-time",
-      salary: "€25,000 - €30,000",
+      salary: "€20,000 - €25,000",
       icon: Shield,
       description: "Inspect completed work across all departments to ensure quality standards are met and maintained.",
       requirements: [
@@ -186,11 +186,11 @@ export default function CareersPage() {
   ];
 
   const handleEmailApplication = () => {
-    window.location.href = `mailto:${t.contactInfo.email}?subject=Job Application - Clentra B.V.&body=Dear Hiring Team,%0D%0A%0D%0AI am interested in applying for a position at Clentra B.V.%0D%0A%0D%0APlease find my details below:%0D%0AName: %0D%0APosition of Interest: %0D%0AExperience: %0D%0A%0D%0AThank you for your consideration.%0D%0A%0D%0ABest regards`;
+    window.location.href = '/contact';
   };
 
   const handlePhoneContact = () => {
-    window.location.href = `tel:${t.contactInfo.phone}`;
+    window.location.href = '/contact';
   };
 
   return (
@@ -217,7 +217,7 @@ export default function CareersPage() {
               Build your career with the Netherlands' leading multiservice contractor. Join our team of professionals delivering excellence across construction, cleaning, landscaping, and moving services.
             </p>
             <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white px-8 py-4" onClick={handleEmailApplication}>
-              <Mail className="h-5 w-5 mr-2" />
+              <Mail className="h-5 w-5 mr-2 text-white" />
               Apply Now
             </Button>
           </div>
@@ -343,10 +343,10 @@ export default function CareersPage() {
                   </div>
                   
                   <Button 
-                    className="w-full bg-clentra-navy hover:bg-clentra-light-navy text-white"
+                    className="w-full bg-clentra-navy hover:bg-clentra-accent text-white"
                     onClick={handleEmailApplication}
                   >
-                    <Send className="h-4 w-4 mr-2" />
+                    <Send className="h-4 w-4 mr-2 text-white" />
                     Apply for Position
                   </Button>
                 </CardContent>
@@ -406,7 +406,7 @@ export default function CareersPage() {
 
           <div className="text-center mt-12">
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-navy hover:text-white px-8 py-4">
+              <Button size="lg" variant="outline" className="border-clentra-navy text-clentra-navy hover:bg-clentra-accent hover:text-white px-8 py-4">
                 <Users className="h-5 w-5 mr-2" />
                 Visit Our Office
               </Button>

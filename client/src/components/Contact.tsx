@@ -221,8 +221,8 @@ export default function Contact() {
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent hover:bg-clentra-accent/90 text-white font-semibold px-8 py-4 text-lg">
-                  <Phone className="h-5 w-5 mr-2 text-white" />
-                  <span className="text-white font-semibold">Get Free Quote</span>
+                  <Phone className="h-5 w-5 mr-2" />
+                  <span className="font-semibold">Get Free Quote</span>
                 </Button>
               </Link>
               <Link href="/services">

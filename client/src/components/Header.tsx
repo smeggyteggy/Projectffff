@@ -42,11 +42,10 @@ export default function Header() {
             <div className="flex items-center cursor-pointer hover:opacity-80 transition-opacity">
               <div className="flex items-center space-x-3">
                 <img 
-                  src="/favicon.png" 
+                  src="/clentra-logo.svg" 
                   alt="Clentra B.V. Logo" 
-                  className="w-10 h-10 rounded-lg flex-shrink-0"
+                  className="w-12 h-8 flex-shrink-0"
                 />
-                <span className="text-xl font-bold text-clentra-navy whitespace-nowrap">Clentra B.V.</span>
               </div>
             </div>
           </Link>
