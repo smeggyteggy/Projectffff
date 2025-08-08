@@ -84,7 +84,7 @@ export default function Contact() {
                       onClick={handleCallNow}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
+                      <div className="bg-clentra-orange p-3 rounded-full group-hover:scale-110 transition-transform">
                         <Phone className="h-6 w-6 text-white" />
                       </div>
                       <div>
@@ -99,7 +99,7 @@ export default function Contact() {
                       onClick={handleEmailUs}>
                   <CardContent className="p-6">
                     <div className="flex items-center gap-4">
-                      <div className="bg-clentra-navy p-3 rounded-full group-hover:scale-110 transition-transform">
+                      <div className="bg-clentra-accent p-3 rounded-full group-hover:scale-110 transition-transform">
                         <Mail className="h-6 w-6 text-white" />
                       </div>
                       <div>

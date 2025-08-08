@@ -12,9 +12,7 @@ export default function Home() {
       <Hero />
       <Services />
       <About />
-      <div className="contact-section">
-        <Contact />
-      </div>
+      <Contact />
       <Footer />
     </div>
   );
