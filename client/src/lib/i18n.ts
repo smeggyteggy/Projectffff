@@ -817,6 +817,9 @@ export const translations: Record<string, TranslationStrings> = {
     // New sections
     projects: "Projecten",
     careers: "Carrières",
-    csr: "MVO"
+    csr: "MVO",
+    
+    // Footer - missing translation
+    footerDescription: "Professionele multidienst aannemer die excellentie levert in bouw, schoonmaak, tuinonderhoud en verhuisdiensten door heel Nederland."
   }
 };

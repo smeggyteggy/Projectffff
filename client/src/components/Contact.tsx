@@ -86,103 +86,38 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Testimonials Grid with Diamond Shapes */}
-        <div className="relative mb-16 testimonials-container">
-          {/* Diamond layout */}
-          <div className="flex flex-col items-center space-y-8">
-            {/* Top row - 1 testimonial */}
-            <div className="flex justify-center">
-              <Card className="glass-card hover:shadow-xl transition-all duration-300 group w-80 max-w-full mx-4">
+        {/* Testimonials Grid - Mobile Responsive */}
+        <div className="relative mb-16">
+          {/* Responsive layout */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto px-4">
+            {testimonials.map((testimonial) => (
+              <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full">
                 <CardContent className="p-6">
                   <div className="flex items-center gap-1 mb-4">
-                    {[...Array(testimonials[0].rating)].map((_, i) => (
+                    {[...Array(testimonial.rating)].map((_, i) => (
                       <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
                     ))}
                   </div>
                   <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
-                  <p className="text-gray-700 mb-6 italic">"{testimonials[0].text}"</p>
+                  <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
                   <div className="flex items-center gap-4">
                     <div className="relative">
-                      <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
+                      <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-clentra-accent bg-white">
                         <img
-                          src={testimonials[0].image}
-                          alt={testimonials[0].name}
-                          className="w-full h-full object-cover transform -rotate-45 scale-150"
+                          src={testimonial.image}
+                          alt={testimonial.name}
+                          className="w-full h-full object-cover"
                         />
                       </div>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-clentra-navy">{testimonials[0].name}</h4>
-                      <p className="text-gray-600 text-sm">{testimonials[0].role}</p>
+                      <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
+                      <p className="text-gray-600 text-sm">{testimonial.role}</p>
                     </div>
                   </div>
                 </CardContent>
               </Card>
-            </div>
-
-            {/* Middle row - 2 testimonials */}
-            <div className="flex flex-col md:flex-row justify-center gap-8 w-full px-4">
-              {testimonials.slice(1, 3).map((testimonial) => (
-                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full md:w-80 max-w-md mx-auto">
-                  <CardContent className="p-6">
-                    <div className="flex items-center gap-1 mb-4">
-                      {[...Array(testimonial.rating)].map((_, i) => (
-                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
-                      ))}
-                    </div>
-                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
-                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
-                    <div className="flex items-center gap-4">
-                      <div className="relative">
-                        <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
-                          <img
-                            src={testimonial.image}
-                            alt={testimonial.name}
-                            className="w-full h-full object-cover transform -rotate-45 scale-150"
-                          />
-                        </div>
-                      </div>
-                      <div>
-                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
-                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-
-            {/* Bottom row - 2 testimonials */}
-            <div className="flex flex-col md:flex-row justify-center gap-8 w-full px-4">
-              {testimonials.slice(3, 5).map((testimonial) => (
-                <Card key={testimonial.id} className="glass-card hover:shadow-xl transition-all duration-300 group w-full md:w-80 max-w-md mx-auto">
-                  <CardContent className="p-6">
-                    <div className="flex items-center gap-1 mb-4">
-                      {[...Array(testimonial.rating)].map((_, i) => (
-                        <Star key={i} className="h-5 w-5 text-yellow-500 fill-current" />
-                      ))}
-                    </div>
-                    <Quote className="h-8 w-8 text-clentra-accent mb-4 opacity-60" />
-                    <p className="text-gray-700 mb-6 italic">"{testimonial.text}"</p>
-                    <div className="flex items-center gap-4">
-                      <div className="relative">
-                        <div className="w-12 h-12 rounded-none overflow-hidden transform rotate-45 border-2 border-clentra-accent bg-white">
-                          <img
-                            src={testimonial.image}
-                            alt={testimonial.name}
-                            className="w-full h-full object-cover transform -rotate-45 scale-150"
-                          />
-                        </div>
-                      </div>
-                      <div>
-                        <h4 className="font-semibold text-clentra-navy">{testimonial.name}</h4>
-                        <p className="text-gray-600 text-sm">{testimonial.role}</p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
+            ))}
           </div>
         </div>
 

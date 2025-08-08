@@ -85,39 +85,57 @@ button span, .btn span, [role="button"] span {
   display: inline !important;
 }
 
-/* Icon color fixes - change black icons to white, white background icons to light blue */
-.text-black svg,
-.text-gray-900 svg,
-.text-gray-800 svg {
-  color: white !important;
-}
-
-/* Icons on white/light backgrounds should be light blue (clentra-accent) */
-.bg-white svg,
-.bg-gray-50 svg,
-.bg-gray-100 svg,
-.card svg {
+/* COMPREHENSIVE ICON COLOR FIXES */
+/* Default: ALL icons on white/light backgrounds should be light blue (clentra-accent) */
+svg {
   color: var(--clentra-accent) !important;
 }
 
-/* White icons should stay white */
-.text-white svg,
+/* Icons that should be WHITE */
 .bg-clentra-navy svg,
-.bg-clentra-accent svg,
-.bg-black svg {
+.bg-clentra-accent svg, 
+.bg-black svg,
+.bg-gray-900 svg,
+.text-white svg {
   color: white !important;
 }
 
-/* Fix button hover text visibility */
+/* COMPREHENSIVE BUTTON FIXES */
+/* Ensure all button text and icons are visible */
+button,
+button span,
+button svg,
+.btn,
+.btn span,
+.btn svg {
+  opacity: 1 !important;
+  visibility: visible !important;
+  color: inherit !important;
+}
+
+/* Button hover states - maintain visibility */
 button:hover,
 button:hover span,
-button:hover svg {
+button:hover svg,
+.btn:hover,
+.btn:hover span,
+.btn:hover svg {
   opacity: 1 !important;
   visibility: visible !important;
 }
 
-/* Prevent white-on-white hover issues */
+/* Specific button hover fixes */
+.hover\\:bg-clentra-navy:hover {
+  background-color: var(--clentra-navy) !important;
+  color: white !important;
+}
+
+.hover\\:bg-clentra-navy:hover svg {
+  color: white !important;
+}
+
 .hover\\:bg-white:hover {
+  background-color: white !important;
   color: var(--clentra-navy) !important;
 }
 
