@@ -104,32 +104,9 @@ export default function Header() {
             </Link>
           </div>
 
-          {/* Language Toggle & CTA */}
+          {/* Google Translate & CTA */}
           <div className="flex items-center space-x-4">
-            <div className="flex items-center bg-gray-100 rounded-full p-1">
-              <button
-                onClick={() => switchLanguage("en")}
-                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
-                  currentLanguage === "en"
-                    ? "text-white bg-clentra-accent"
-                    : "text-gray-700 hover:text-clentra-navy"
-                }`}
-                data-testid="lang-en"
-              >
-                EN
-              </button>
-              <button
-                onClick={() => switchLanguage("nl")}
-                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
-                  currentLanguage === "nl"
-                    ? "text-white bg-clentra-accent"
-                    : "text-gray-700 hover:text-clentra-navy"
-                }`}
-                data-testid="lang-nl"
-              >
-                NL
-              </button>
-            </div>
+            <div id="google_translate_element" className="hidden sm:block"></div>
             <Link href="/contact">
               <Button className="hidden sm:inline-flex btn-primary px-6 py-2 rounded-full font-medium"
                       data-testid="cta-quote">
@@ -156,6 +133,9 @@ export default function Header() {
         {isMenuOpen && (
           <div className="lg:hidden animate-slide-up">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+              <div className="px-3 py-2">
+                <div id="google_translate_element_mobile" className="mb-2"></div>
+              </div>
               <Link href="/">
                 <button
                   onClick={() => setIsMenuOpen(false)}
