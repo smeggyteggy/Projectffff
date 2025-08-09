@@ -274,7 +274,7 @@ button:hover svg,
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
 }
 
-/* Hide Google Translate banner */
+/* Enhanced Google Translate Styling */
 .goog-te-banner-frame {
   display: none !important;
 }
@@ -284,6 +284,21 @@ body {
 }
 
 /* Style the translate dropdown */
+.goog-te-combo {
+  padding: 0.5rem 0.75rem !important;
+  font-size: 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 0.5rem !important;
+  background: white !important;
+  min-width: 150px !important;
+}
+
+.goog-te-combo:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+  outline: none !important;
+}
+
 .goog-te-menu-value {
   padding: 0.5rem !important;
   font-size: 0.875rem !important;
@@ -293,11 +308,28 @@ body {
   color: #374151 !important;
 }
 
+/* Container styling */
+.google-translate-container {
+  display: flex;
+  align-items: center;
+}
+
 /* Mobile Google Translate */
 @media (max-width: 640px) {
-  #google_translate_element {
+  #google_translate_element,
+  #google_translate_element_mobile {
     margin-bottom: 1rem;
   }
+  
+  .goog-te-combo {
+    width: 100% !important;
+    min-width: unset !important;
+  }
+}
+
+/* Hover effects */
+.goog-te-combo:hover {
+  border-color: #9ca3af !important;
 }
 
 /*Navbar animations */
