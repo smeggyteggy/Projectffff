@@ -220,54 +220,55 @@ export default function ConstructionService() {
               Comprehensive construction solutions with expert craftsmanship and attention to detail
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
             {[
               { 
                 title: "Construction Work Helpers", 
-                description: "Professional assistance for all construction projects", 
+                description: "Professional construction workers and skilled labor for all types of construction projects", 
                 route: "/services/construction-work-helpers",
-                image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Renovations", 
-                description: "Complete home and office renovation services", 
+                description: "Complete home and office renovation services from planning to completion", 
                 route: "/services/renovations",
-                image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Painting", 
-                description: "Interior and exterior painting with premium materials", 
+                description: "Professional interior and exterior painting with premium quality materials", 
                 route: "/services/painting",
-                image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Tiling", 
-                description: "Expert tiling for walls, floors, bathrooms, and kitchens", 
+                description: "Expert ceramic, stone, and tile installation for floors, walls, and bathrooms", 
                 route: "/services/tiling",
-                image: "https://images.unsplash.com/photo-1615876063701-6b757fa80397?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom construction services tailored to your needs", 
+                description: "Custom construction services including electrical, plumbing, and specialty work", 
                 route: "/services/construction-others",
-                image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=400&h=300&q=80"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div className="aspect-video overflow-hidden rounded-t-lg">
+              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div className="aspect-[4/3] overflow-hidden relative">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
-                <CardHeader className="pb-4">
-                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
+                <CardHeader className="pb-3 pt-6 px-6">
+                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent className="pt-0">
+                <CardContent className="pt-0 px-6 pb-6">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>

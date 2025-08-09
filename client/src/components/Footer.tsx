@@ -137,12 +137,13 @@ export default function Footer() {
               <Phone className="h-5 w-5 text-white" />
               <span className="text-white">{t.urgentService.callNow}</span>
             </button>
-            <Link href="/contact">
-              <button className="bg-white text-clentra-navy hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2">
-                <Mail className="h-5 w-5 text-clentra-navy" />
-                <span className="text-clentra-navy">{t.getQuote}</span>
-              </button>
-            </Link>
+            <button 
+              onClick={() => window.location.href = `mailto:${t.contactInfo.email}`}
+              className="bg-white text-clentra-navy hover:bg-gray-100 border-2 border-white w-full px-8 py-4 rounded-lg font-semibold flex items-center justify-center space-x-2"
+            >
+              <Mail className="h-5 w-5 text-clentra-navy" />
+              <span className="text-clentra-navy">{t.urgentService.emailUs || "Email Us"}</span>
+            </button>
           </div>
         </div>
 

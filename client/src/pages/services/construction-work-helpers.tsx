@@ -115,8 +115,8 @@ export default function ConstructionWorkHelpersService() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&h=600&q=80"
-                alt="Construction workers"
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&h=600&q=80"
+                alt="Construction work helpers"
                 className="rounded-2xl shadow-2xl"
               />
             </div>
