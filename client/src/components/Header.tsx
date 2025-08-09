@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Phone, Mail, Globe } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link, useLocation } from "wouter";
@@ -141,40 +141,65 @@ export default function Header() {
             </Link>
           </div>
 
-          {/* Google Translate - Primary Translation Method */}
-          <div className="flex items-center space-x-3">
-            <div className="flex items-center bg-blue-50 text-blue-700 px-3 py-2 rounded-lg border border-blue-200">
-              <Globe className="h-4 w-4 mr-2" />
-              <span className="text-sm font-medium">Translate:</span>
+          {/* Language Toggle & CTA */}
+          <div className="flex items-center space-x-4">
+            <div className="flex items-center bg-gray-100 rounded-full p-1">
+              <button
+                onClick={() => switchLanguage("en")}
+                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
+                  currentLanguage === "en"
+                    ? "text-white bg-clentra-accent"
+                    : "text-gray-700 hover:text-clentra-navy"
+                }`}
+                data-testid="lang-en"
+              >
+                EN
+              </button>
+              <button
+                onClick={() => switchLanguage("nl")}
+                className={`px-3 py-1 text-sm font-medium rounded-full transition-all duration-300 ${
+                  currentLanguage === "nl"
+                    ? "text-white bg-clentra-accent"
+                    : "text-gray-700 hover:text-clentra-navy"
+                }`}
+                data-testid="lang-nl"
+              >
+                NL
+              </button>
             </div>
-            <div id="google_translate_element" className="google-translate-container"></div>
-          </div>
+            <Link href="/contact">
+              <Button
+                className="hidden sm:inline-flex btn-primary px-6 py-2 rounded-full font-medium"
+                data-testid="cta-quote"
+              >
+                {t.getQuote}
+              </Button>
+            </Link>
 
-          {/* Mobile Menu Button */}
-          <button
-            className="lg:hidden"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            data-testid="menu-toggle"
-          >
-            {isMenuOpen ? (
-              <X className="h-6 w-6 text-gray-700" />
-            ) : (
-              <Menu className="h-6 w-6 text-gray-700" />
-            )}
-          </button>
+            {/* Mobile Menu Button */}
+            <button
+              className="lg:hidden"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              data-testid="menu-toggle"
+            >
+              {isMenuOpen ? (
+                <X className="h-6 w-6 text-gray-700" />
+              ) : (
+                <Menu className="h-6 w-6 text-gray-700" />
+              )}
+            </button>
+          </div>
         </nav>
 
         {/* Mobile Navigation Menu */}
         {isMenuOpen && (
           <div className="lg:hidden animate-slide-up">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
-              {/* Mobile Google Translate */}
-              <div className="mt-4 pt-4 border-t border-gray-200">
-                <div className="flex items-center mb-2">
-                  <Globe className="h-4 w-4 mr-2 text-blue-600" />
-                  <span className="text-sm font-medium text-gray-700">Translate Page:</span>
-                </div>
-                <div id="google_translate_element_mobile"></div>
+              <div className="px-3 py-2">
+                <div
+                  id="google_translate_element_mobile"
+                  className="mb-2"
+                ></div>
               </div>
               <Link href="/">
                 <button
