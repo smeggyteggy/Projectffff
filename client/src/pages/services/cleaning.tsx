@@ -179,94 +179,173 @@ export default function CleaningService() {
       </section>
 
       {/* Our Services */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-emerald-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
               Our Cleaning Services
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Professional cleaning services tailored to residential and commercial spaces
             </p>
+            <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 mx-auto mt-6 rounded-full"></div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
                 title: "Glass Washing", 
-                description: "Professional window and glass surface cleaning with streak-free results", 
+                description: "Crystal clear window and glass surface cleaning with streak-free professional results and eco-friendly solutions", 
                 route: "/services/glass-washing",
-                image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Crystal Clear",
+                icon: "🪟",
+                color: "from-blue-500 to-cyan-500"
               },
               { 
                 title: "Solar Panel Cleaning", 
-                description: "Specialized cleaning to maintain maximum solar panel efficiency and performance", 
+                description: "Specialized eco-friendly cleaning to maintain maximum solar panel efficiency and optimal energy performance", 
                 route: "/services/solar-panel-cleaning",
-                image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Eco-Efficient",
+                icon: "☀️",
+                color: "from-yellow-500 to-orange-500"
               },
               { 
                 title: "Office Cleaning", 
-                description: "Comprehensive commercial office and workspace cleaning solutions", 
+                description: "Comprehensive commercial office workspace cleaning solutions with flexible scheduling and professional standards", 
                 route: "/services/office-cleaning",
-                image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Professional Grade",
+                icon: "🏢",
+                color: "from-indigo-500 to-purple-500"
               },
               { 
                 title: "Disinfecting", 
-                description: "Professional disinfection and sanitization for health and safety", 
+                description: "Advanced professional disinfection and sanitization services for optimal health, safety, and peace of mind", 
                 route: "/services/disinfecting",
-                image: "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Health First",
+                icon: "🦠",
+                color: "from-green-500 to-teal-500"
               },
               { 
                 title: "Housekeeping", 
-                description: "Regular housekeeping and home maintenance services for busy families", 
+                description: "Regular comprehensive housekeeping and home maintenance services designed for busy families and professionals", 
                 route: "/services/housekeeping",
-                image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Home Care",
+                icon: "🏠",
+                color: "from-pink-500 to-rose-500"
               },
               { 
                 title: "School Cleaning", 
-                description: "Specialized cleaning for educational facilities and learning environments", 
+                description: "Specialized cleaning and maintenance for educational facilities and safe learning environments for students", 
                 route: "/services/school-cleaning",
-                image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Education Focus",
+                icon: "🎓",
+                color: "from-emerald-500 to-green-500"
               },
               { 
                 title: "Floor Cleaning", 
-                description: "Expert floor cleaning and maintenance for all surface types and materials", 
+                description: "Expert floor cleaning, polishing, and maintenance for all surface types, materials, and commercial spaces", 
                 route: "/services/floor-cleaning",
-                image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Surface Expert",
+                icon: "🧽",
+                color: "from-amber-500 to-orange-500"
               },
               { 
                 title: "Move-in / Move-out Cleaning", 
-                description: "Deep cleaning services for seamless property transitions", 
+                description: "Comprehensive deep cleaning services for seamless property transitions and new beginning preparations", 
                 route: "/services/move-in-move-out-cleaning",
-                image: "https://images.unsplash.com/photo-1503652601-557d5e24c52f?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1503652601-557d5e24c52f?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Fresh Start",
+                icon: "📦",
+                color: "from-violet-500 to-purple-500"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom cleaning services tailored to your specific requirements", 
+                description: "Custom specialized cleaning services tailored to your unique requirements and specific cleaning challenges", 
                 route: "/services/cleaning-others",
-                image: "https://images.unsplash.com/photo-1559548331-f9cb98001426?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1559548331-f9cb98001426?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Custom Solutions",
+                icon: "✨",
+                color: "from-slate-500 to-gray-500"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
-                <div className="aspect-[4/3] overflow-hidden relative">
+              <Card key={index} className="group relative bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-700 hover:-translate-y-3 overflow-hidden rounded-3xl" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                {/* Animated Background Gradient */}
+                <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl`}></div>
+                
+                {/* Image Container */}
+                <div className="relative aspect-[5/4] overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  {/* Dynamic Gradient Overlay */}
+                  <div className={`absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent`}></div>
+                  
+                  {/* Floating Badge */}
+                  <div className="absolute top-4 left-4 transform group-hover:scale-110 transition-transform duration-300">
+                    <span className={`bg-gradient-to-r ${service.color} text-white px-4 py-2 rounded-full text-xs font-bold shadow-xl backdrop-blur-sm`}>
+                      {service.badge}
+                    </span>
+                  </div>
+                  
+                  {/* Animated Icon */}
+                  <div className="absolute top-4 right-4 w-14 h-14 bg-white/95 backdrop-blur-md rounded-full flex items-center justify-center shadow-xl group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                    <span className="text-2xl">{service.icon}</span>
+                  </div>
+                  
+                  {/* Premium Hover Effect */}
+                  <div className={`absolute inset-0 bg-gradient-to-t ${service.color} opacity-0 group-hover:opacity-30 transition-all duration-500`}></div>
                 </div>
-                <CardHeader className="pb-3 pt-6 px-6">
-                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
-                </CardHeader>
-                <CardContent className="pt-0 px-6 pb-6">
+                
+                {/* Content */}
+                <div className="p-8 relative">
+                  <h3 className="text-2xl font-bold text-clentra-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-clentra-accent group-hover:to-clentra-navy group-hover:bg-clip-text transition-all duration-300">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    {service.description}
+                  </p>
+                  
+                  {/* Enhanced Stats */}
+                  <div className="flex items-center justify-between mb-6 text-sm">
+                    <div className="flex items-center gap-1 text-yellow-500">
+                      <Star className="w-4 h-4 fill-current" />
+                      <span className="font-semibold">4.9</span>
+                    </div>
+                    <div className="flex items-center gap-1 text-green-500">
+                      <Sparkles className="w-4 h-4" />
+                      <span className="font-medium">Eco-Friendly</span>
+                    </div>
+                    <div className="flex items-center gap-1 text-blue-500">
+                      <Shield className="w-4 h-4" />
+                      <span className="font-medium">Insured</span>
+                    </div>
+                  </div>
+                  
+                  {/* Enhanced Button */}
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
-                      <ArrowRight className="mr-2 h-4 w-4" />
-                      {t.learnMore}
+                    <Button className={`w-full bg-gradient-to-r ${service.color} text-white hover:shadow-2xl font-bold py-4 rounded-2xl transition-all duration-500 group-hover:scale-105 relative overflow-hidden`} data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                      <span className="flex items-center justify-center gap-2 relative z-10">
+                        <Sparkles className="w-5 h-5 group-hover:rotate-180 transition-transform duration-500" />
+                        Book This Service
+                        <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                      </span>
+                      {/* Button Shine Effect */}
+                      <div className="absolute inset-0 bg-white/20 transform skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                     </Button>
                   </Link>
-                </CardContent>
+                </div>
+                
+                {/* Decorative Elements */}
+                <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-br from-white/10 to-transparent rounded-full blur-xl group-hover:scale-150 transition-all duration-700"></div>
+                <div className="absolute -top-2 -left-2 w-16 h-16 bg-gradient-to-br from-white/5 to-transparent rounded-full blur-lg group-hover:scale-125 transition-all duration-500"></div>
               </Card>
             ))}
           </div>

@@ -169,58 +169,142 @@ export default function LandscapingService() {
       </section>
 
       {/* Our Services */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gradient-to-br from-green-50 to-emerald-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
               Our Landscaping Services
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Expert landscaping and garden maintenance services to transform your outdoor space
             </p>
+            <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-emerald-500 mx-auto mt-6 rounded-full"></div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
                 title: "Garden Design", 
-                description: "Custom garden design and planning services for beautiful outdoor spaces", 
+                description: "Custom garden design and planning services for beautiful, sustainable outdoor spaces with expert landscape architecture", 
                 route: "/services/garden-design",
-                image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Design Expert",
+                icon: "🌺",
+                color: "from-pink-500 to-rose-500",
+                seasonIcon: "🌸"
               },
               { 
                 title: "Garden Maintenance", 
-                description: "Regular maintenance and care to keep your garden thriving year-round", 
+                description: "Professional maintenance and care services to keep your garden thriving, healthy, and beautiful year-round", 
                 route: "/services/garden-maintenance",
-                image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Year-Round Care",
+                icon: "🌿",
+                color: "from-green-500 to-emerald-500",
+                seasonIcon: "🍃"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom landscaping services tailored to your specific needs and vision", 
+                description: "Custom landscaping services including irrigation, hardscaping, and specialty features tailored to your unique vision", 
                 route: "/services/landscaping-others",
-                image: "https://images.unsplash.com/photo-1588417792896-7b3d90ca8e3b?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1588417792896-7b3d90ca8e3b?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Custom Solutions",
+                icon: "🏡",
+                color: "from-blue-500 to-cyan-500",
+                seasonIcon: "🌻"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div className="aspect-[4/3] overflow-hidden relative">
+              <Card key={index} className="group relative bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-700 hover:-translate-y-3 overflow-hidden rounded-3xl" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                {/* Nature-Inspired Background */}
+                <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-0 group-hover:opacity-15 transition-opacity duration-500 rounded-3xl`}></div>
+                
+                {/* Seasonal Animation Particles */}
+                <div className="absolute inset-0 overflow-hidden rounded-3xl">
+                  <div className="absolute top-4 left-1/4 text-lg opacity-30 group-hover:opacity-60 group-hover:translate-y-2 transition-all duration-1000">🌸</div>
+                  <div className="absolute top-8 right-1/3 text-sm opacity-20 group-hover:opacity-50 group-hover:-translate-y-1 transition-all duration-1500">🍃</div>
+                  <div className="absolute bottom-8 left-1/3 text-base opacity-25 group-hover:opacity-55 group-hover:translate-x-2 transition-all duration-1200">🌿</div>
+                </div>
+                
+                {/* Image Container */}
+                <div className="relative aspect-[5/4] overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  {/* Nature Gradient Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-green-900/10 to-transparent"></div>
+                  
+                  {/* Seasonal Badge */}
+                  <div className="absolute top-4 left-4 transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                    <span className={`bg-gradient-to-r ${service.color} text-white px-4 py-2 rounded-full text-xs font-bold shadow-xl backdrop-blur-sm border border-white/30`}>
+                      {service.badge}
+                    </span>
+                  </div>
+                  
+                  {/* Animated Nature Icon */}
+                  <div className="absolute top-4 right-4 w-14 h-14 bg-white/95 backdrop-blur-md rounded-full flex items-center justify-center shadow-xl group-hover:rotate-12 group-hover:scale-110 transition-all duration-500">
+                    <span className="text-2xl group-hover:scale-125 transition-transform duration-300">{service.icon}</span>
+                  </div>
+                  
+                  {/* Growth Effect */}
+                  <div className="absolute bottom-0 left-0 right-0 h-2 bg-gradient-to-r from-green-400 via-emerald-500 to-green-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  
+                  {/* Floating Season Icon */}
+                  <div className="absolute bottom-4 right-4 text-2xl opacity-0 group-hover:opacity-80 group-hover:translate-y-2 group-hover:rotate-12 transition-all duration-700">
+                    {service.seasonIcon}
+                  </div>
                 </div>
-                <CardHeader className="pb-3 pt-6 px-6">
-                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
-                </CardHeader>
-                <CardContent className="pt-0 px-6 pb-6">
+                
+                {/* Content */}
+                <div className="p-8 relative">
+                  <h3 className="text-2xl font-bold text-clentra-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-green-600 group-hover:to-emerald-600 group-hover:bg-clip-text transition-all duration-300">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    {service.description}
+                  </p>
+                  
+                  {/* Garden Stats */}
+                  <div className="flex items-center justify-between mb-6 text-sm">
+                    <div className="flex items-center gap-1 text-yellow-500">
+                      <Star className="w-4 h-4 fill-current" />
+                      <span className="font-semibold">4.9</span>
+                    </div>
+                    <div className="flex items-center gap-1 text-green-500">
+                      <Trees className="w-4 h-4" />
+                      <span className="font-medium">Eco-Friendly</span>
+                    </div>
+                    <div className="flex items-center gap-1 text-blue-500">
+                      <Shield className="w-4 h-4" />
+                      <span className="font-medium">Guaranteed</span>
+                    </div>
+                  </div>
+                  
+                  {/* Nature-Inspired Button */}
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                      <ArrowRight className="mr-2 h-4 w-4" />
-                      {t.learnMore}
+                    <Button className={`w-full bg-gradient-to-r ${service.color} text-white hover:shadow-2xl font-bold py-4 rounded-2xl transition-all duration-500 group-hover:scale-105 relative overflow-hidden`} data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                      <span className="flex items-center justify-center gap-2 relative z-10">
+                        <Trees className="w-5 h-5 group-hover:rotate-12 transition-transform duration-500" />
+                        Transform My Garden
+                        <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                      </span>
+                      {/* Growth Animation */}
+                      <div className="absolute inset-0 bg-white/20 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left"></div>
                     </Button>
                   </Link>
-                </CardContent>
+                </div>
+                
+                {/* Nature Elements */}
+                <div className="absolute -bottom-8 -right-8 w-32 h-32 bg-gradient-to-br from-green-200/20 to-emerald-200/20 rounded-full blur-xl group-hover:scale-150 group-hover:rotate-45 transition-all duration-700"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-br from-emerald-200/10 to-green-200/10 rounded-full blur-lg group-hover:scale-125 group-hover:-rotate-12 transition-all duration-500"></div>
+                
+                {/* Growing Vine Effect */}
+                <div className="absolute bottom-0 left-0 w-1 h-0 bg-gradient-to-t from-green-500 to-emerald-500 group-hover:h-full transition-all duration-1000"></div>
+                
+                {/* Seasonal Leaf Animation */}
+                <div className="absolute top-1/2 right-4 opacity-0 group-hover:opacity-60 transition-all duration-1000 group-hover:animate-bounce">
+                  🌱
+                </div>
               </Card>
             ))}
           </div>

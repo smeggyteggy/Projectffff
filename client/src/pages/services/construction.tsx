@@ -210,70 +210,144 @@ export default function ConstructionService() {
       </section>
 
       {/* Our Services */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-clentra-navy mb-4">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
               Our Construction Services
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Comprehensive construction solutions with expert craftsmanship and attention to detail
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              Expert construction and renovation services for residential and commercial projects
             </p>
+            <div className="w-24 h-1 bg-gradient-to-r from-clentra-accent to-clentra-navy mx-auto mt-6 rounded-full"></div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
                 title: "Construction Work Helpers", 
-                description: "Professional construction workers and skilled labor for all types of construction projects", 
+                description: "Skilled construction assistants and laborers for all types of building projects with expert craftsmanship", 
                 route: "/services/construction-work-helpers",
-                image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Expert Crew",
+                icon: "👷‍♂️"
               },
               { 
                 title: "Renovations", 
-                description: "Complete home and office renovation services from planning to completion", 
+                description: "Complete home and office renovation services with modern design solutions and premium finishes", 
                 route: "/services/renovations",
-                image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Complete Transform",
+                icon: "🏠"
+              },
+              { 
+                title: "Bathroom Remodel", 
+                description: "Transform your bathroom with luxury fixtures, contemporary design, and spa-like experiences", 
+                route: "/services/bathroom-remodel",
+                image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Luxury Design",
+                icon: "🛁"
+              },
+              { 
+                title: "Kitchen Renovation", 
+                description: "Custom kitchen design and renovation with premium appliances, smart storage, and elegant finishes", 
+                route: "/services/kitchen-renovation",
+                image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Premium Quality",
+                icon: "🍳"
               },
               { 
                 title: "Painting", 
-                description: "Professional interior and exterior painting with premium quality materials", 
+                description: "Professional interior and exterior painting services with premium materials and perfect finishes", 
                 route: "/services/painting",
-                image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Artistic Touch",
+                icon: "🎨"
               },
               { 
                 title: "Tiling", 
-                description: "Expert ceramic, stone, and tile installation for floors, walls, and bathrooms", 
+                description: "Expert ceramic, porcelain, stone, and luxury tile installation for floors, walls, and specialty areas", 
                 route: "/services/tiling",
-                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Precision Work",
+                icon: "🔳"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom construction services including electrical, plumbing, and specialty work", 
+                description: "Custom construction services including electrical, plumbing, carpentry, and specialty contractor work", 
                 route: "/services/construction-others",
-                image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=400&h=300&q=80"
+                image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=500&h=400&q=90",
+                badge: "Custom Solutions",
+                icon: "🔧"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div className="aspect-[4/3] overflow-hidden relative">
+              <Card key={index} className="group relative bg-white border-0 shadow-xl hover:shadow-2xl transition-all duration-700 hover:-translate-y-3 overflow-hidden rounded-3xl" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                {/* Gradient Border Effect */}
+                <div className="absolute inset-0 bg-gradient-to-br from-clentra-accent/20 via-transparent to-clentra-navy/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl"></div>
+
+                {/* Image Container */}
+                <div className="relative aspect-[5/4] overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  {/* Gradient Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+
+                  {/* Badge */}
+                  <div className="absolute top-4 left-4">
+                    <span className="bg-white/90 backdrop-blur-sm text-clentra-navy px-3 py-1 rounded-full text-xs font-semibold shadow-lg">
+                      {service.badge}
+                    </span>
+                  </div>
+
+                  {/* Icon */}
+                  <div className="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center shadow-lg">
+                    <span className="text-xl">{service.icon}</span>
+                  </div>
+
+                  {/* Hover Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-clentra-navy/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 </div>
-                <CardHeader className="pb-3 pt-6 px-6">
-                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
-                </CardHeader>
-                <CardContent className="pt-0 px-6 pb-6">
+
+                {/* Content */}
+                <div className="p-8">
+                  <h3 className="text-2xl font-bold text-clentra-navy mb-4 group-hover:text-clentra-accent transition-colors duration-300">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    {service.description}
+                  </p>
+
+                  {/* Stats or Features */}
+                  <div className="flex items-center gap-4 mb-6 text-sm text-gray-500">
+                    <div className="flex items-center gap-1">
+                      <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                      <span>4.9</span>
+                    </div>
+                    <div className="flex items-center gap-1">
+                      <Clock className="w-4 h-4" />
+                      <span>Fast Service</span>
+                    </div>
+                    <div className="flex items-center gap-1">
+                      <Shield className="w-4 h-4" />
+                      <span>Insured</span>
+                    </div>
+                  </div>
+
+                  {/* Button */}
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                      <ArrowRight className="mr-2 h-4 w-4" />
-                      {t.learnMore}
+                    <Button className="w-full bg-gradient-to-r from-clentra-accent to-clentra-navy text-white hover:from-clentra-navy hover:to-clentra-accent font-semibold py-4 rounded-2xl transition-all duration-500 shadow-lg hover:shadow-xl group-hover:scale-105" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                      <span className="flex items-center justify-center gap-2">
+                        <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                        Explore Service
+                      </span>
                     </Button>
                   </Link>
-                </CardContent>
+                </div>
+
+                {/* Floating Elements */}
+                <div className="absolute -bottom-2 -right-2 w-20 h-20 bg-gradient-to-br from-clentra-accent/10 to-clentra-navy/10 rounded-full opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500"></div>
               </Card>
             ))}
           </div>
