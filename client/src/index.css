@@ -47,6 +47,64 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+/* Google Translate Widget Styling */
+.goog-te-gadget {
+  font-family: inherit !important;
+  font-size: 12px !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+  background: #f3f4f6 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 4px 8px !important;
+  font-size: 12px !important;
+  color: #374151 !important;
+}
+
+.goog-te-gadget .goog-te-combo:hover {
+  background: #e5e7eb !important;
+  border-color: #9ca3af !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+.goog-te-menu-value {
+  color: #374151 !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+/* Hide Google Translate top banner */
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+.goog-te-gadget-icon {
+  display: none !important;
+}
+
+/* Custom notification styles */
+#google-translate-notification {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
 }
 
 .animate-fade-in {
