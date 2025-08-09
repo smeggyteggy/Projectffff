@@ -5786,7 +5786,8 @@ export interface TranslationStrings {
   };
 }
 
-export const translations: { [key: string]: TranslationStrings } = {
+export const translations: { [key: string]: 
+                              TranslationStrings } = {
   en: englishTranslations,
   nl: dutchTranslations,
 };
