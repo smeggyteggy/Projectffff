@@ -1,9 +1,10 @@
+
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Home, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Sparkles, Heart } from "lucide-react";
+import { Home, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Heart, Sparkles } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -12,21 +13,21 @@ export default function HousekeepingService() {
   const { t } = useLanguage();
 
   const housekeepingServices = [
-    "Regular housekeeping",
-    "Weekly cleaning",
-    "Bi-weekly service",
-    "Monthly deep clean",
-    "Kitchen maintenance",
-    "Bathroom cleaning",
-    "Dusting & vacuuming",
-    "Laundry assistance"
+    "Regular house cleaning",
+    "Laundry & ironing",
+    "Kitchen organization",
+    "Bedroom tidying",
+    "Bathroom maintenance",
+    "Dusting & polishing",
+    "Grocery shopping",
+    "Light meal preparation"
   ];
 
   const serviceFeatures = [
-    { icon: Home, title: "Complete Care", description: "Comprehensive housekeeping for all areas of your home" },
-    { icon: Heart, title: "Personal Touch", description: "Caring attention to your home's unique needs" },
-    { icon: Sparkles, title: "Consistent Quality", description: "Reliable, high-quality service every visit" },
-    { icon: Clock, title: "Flexible Scheduling", description: "Regular schedules that fit your lifestyle" }
+    { icon: Heart, title: "Personal Care", description: "Compassionate housekeeping with attention to your family's needs" },
+    { icon: Clock, title: "Flexible Hours", description: "Housekeeping services scheduled around your busy life" },
+    { icon: Users, title: "Trusted Staff", description: "Background-checked, reliable housekeeping professionals" },
+    { icon: Shield, title: "Home Security", description: "Bonded and insured team for your peace of mind" }
   ];
 
   return (
@@ -36,7 +37,7 @@ export default function HousekeepingService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&h=1080&q=90)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
@@ -44,24 +45,24 @@ export default function HousekeepingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Home Care
+              Home Care Services
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
               Housekeeping Services
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Regular housekeeping and maintenance services to keep your home clean, comfortable, and organized
+              Comprehensive housekeeping and home maintenance services for busy families and professionals
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
-                  <Home className="h-5 w-5 mr-2" />
-                  Get Quote
+                  <Home className="h-5 w-5 mr-2 text-white" />
+                  <span className="text-white">Get Quote</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
-                <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <Phone className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -77,7 +78,7 @@ export default function HousekeepingService() {
                 Professional Housekeeping Services
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Enjoy a clean, organized home with our regular housekeeping services. We provide reliable, caring attention to keep your home comfortable and welcoming.
+                Keep your home perfectly maintained with our comprehensive housekeeping services designed for modern families and busy professionals.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {housekeepingServices.map((service, index) => (
@@ -91,7 +92,7 @@ export default function HousekeepingService() {
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80"
-                alt="Professional housekeeping"
+                alt="Professional housekeeping service"
                 className="rounded-2xl shadow-2xl"
               />
             </div>
@@ -107,7 +108,7 @@ export default function HousekeepingService() {
               Why Choose Our Housekeeping Services?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Reliable, caring service with flexible scheduling to keep your home clean and comfortable
+              Personal care, trusted professionals, and flexible service designed around your family's needs
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -130,19 +131,19 @@ export default function HousekeepingService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready for a Clean, Comfortable Home?
+            Ready for a Well-Maintained Home?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for regular housekeeping services that keep your home welcoming and organized.
+            Contact us today for reliable housekeeping services that keep your home beautiful and organized.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3" data-testid="button-contact-us">
-                {t.getQuote}
+                <span className="text-white">Get Quote</span>
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              Call Now: +31 20 123 4567
+              <span className="text-white">Call Now: +31 20 123 4567</span>
             </Button>
           </div>
         </div>

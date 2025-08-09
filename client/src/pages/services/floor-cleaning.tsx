@@ -1,9 +1,10 @@
+
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Sparkles, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Grid3X3, Droplets } from "lucide-react";
+import { Layers, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Sparkles, Zap } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -13,20 +14,20 @@ export default function FloorCleaningService() {
 
   const floorServices = [
     "Hardwood floor cleaning",
-    "Tile and grout cleaning",
-    "Carpet cleaning",
-    "Laminate floor care",
-    "Stone floor maintenance",
-    "Vinyl floor cleaning",
-    "Floor stripping & waxing",
-    "Deep sanitization"
+    "Tile & grout cleaning",
+    "Carpet deep cleaning",
+    "Vinyl floor maintenance",
+    "Stone floor polishing",
+    "Industrial floor cleaning",
+    "Floor waxing & sealing",
+    "Stain removal"
   ];
 
   const serviceFeatures = [
-    { icon: Sparkles, title: "Surface-Specific Care", description: "Specialized techniques for each floor type" },
-    { icon: Grid3X3, title: "Deep Cleaning", description: "Thorough cleaning including grout and hard-to-reach areas" },
-    { icon: Droplets, title: "Professional Products", description: "Premium cleaning solutions for optimal results" },
-    { icon: Shield, title: "Surface Protection", description: "Gentle methods that preserve floor integrity" }
+    { icon: Sparkles, title: "Surface Expertise", description: "Specialized cleaning for all floor types and materials" },
+    { icon: Zap, title: "Advanced Equipment", description: "Professional-grade equipment for deep cleaning results" },
+    { icon: Shield, title: "Safe Products", description: "Floor-appropriate products that protect and preserve" },
+    { icon: Clock, title: "Efficient Service", description: "Quick drying times with minimal disruption" }
   ];
 
   return (
@@ -36,7 +37,7 @@ export default function FloorCleaningService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1920&h=1080&q=90)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
@@ -44,24 +45,24 @@ export default function FloorCleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Floor Care Specialists
+              Professional Floor Care
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
               Floor Cleaning Services
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Expert floor cleaning for all surface types with specialized care and professional results
+              Expert floor cleaning, polishing, and maintenance for all surface types and commercial spaces
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
-                  <Sparkles className="h-5 w-5 mr-2" />
-                  Get Quote
+                  <Layers className="h-5 w-5 mr-2 text-white" />
+                  <span className="text-white">Get Quote</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
-                <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <Phone className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -77,7 +78,7 @@ export default function FloorCleaningService() {
                 Professional Floor Cleaning
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Transform your floors with our specialized cleaning services. We provide expert care for all floor types using the right techniques and products for each surface.
+                Restore and maintain the beauty of your floors with our expert cleaning services for all types of surfaces and materials.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {floorServices.map((service, index) => (
@@ -90,7 +91,7 @@ export default function FloorCleaningService() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&h=600&q=80"
+                src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=800&h=600&q=80"
                 alt="Professional floor cleaning"
                 className="rounded-2xl shadow-2xl"
               />
@@ -107,7 +108,7 @@ export default function FloorCleaningService() {
               Why Choose Our Floor Cleaning Services?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Specialized expertise, surface-specific care, and professional results for every floor type
+              Surface expertise, advanced equipment, and specialized care for all types of flooring materials
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -130,19 +131,19 @@ export default function FloorCleaningService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready for Spotless Floors?
+            Ready for Beautiful Floors?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for professional floor cleaning services tailored to your specific floor type.
+            Contact us today for expert floor cleaning services that restore and protect your valuable surfaces.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3" data-testid="button-contact-us">
-                {t.getQuote}
+                <span className="text-white">Get Quote</span>
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              Call Now: +31 20 123 4567
+              <span className="text-white">Call Now: +31 20 123 4567</span>
             </Button>
           </div>
         </div>

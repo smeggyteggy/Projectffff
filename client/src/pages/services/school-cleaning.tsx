@@ -1,9 +1,10 @@
+
 import { useLanguage } from "@/hooks/useLanguage";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { GraduationCap, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Sparkles, BookOpen } from "lucide-react";
+import { GraduationCap, Check, Star, ArrowRight, Shield, Clock, Users, Award, Phone, Heart, Sparkles } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -13,20 +14,20 @@ export default function SchoolCleaningService() {
 
   const schoolServices = [
     "Classroom cleaning",
-    "Cafeteria sanitization",
-    "Bathroom maintenance",
+    "Restroom sanitization",
+    "Cafeteria maintenance",
     "Gymnasium cleaning",
-    "Library cleaning",
-    "Administrative offices",
-    "Playground equipment",
-    "Deep sanitization"
+    "Library organization",
+    "Hallway maintenance",
+    "Playground cleaning",
+    "Administrative areas"
   ];
 
   const serviceFeatures = [
-    { icon: GraduationCap, title: "Educational Environment", description: "Specialized cleaning for learning spaces" },
-    { icon: Shield, title: "Child-Safe Products", description: "Non-toxic, eco-friendly cleaning solutions" },
-    { icon: Sparkles, title: "Comprehensive Coverage", description: "All areas including classrooms, restrooms, and common areas" },
-    { icon: Clock, title: "Flexible Timing", description: "Cleaning scheduled around school hours and activities" }
+    { icon: Heart, title: "Child-Safe Products", description: "Non-toxic, child-safe cleaning products and procedures" },
+    { icon: Clock, title: "Flexible Timing", description: "Cleaning scheduled during off-hours to avoid disruption" },
+    { icon: Users, title: "Trained Staff", description: "Specialized training for educational facility cleaning" },
+    { icon: Shield, title: "Health Focus", description: "Extra attention to hygiene and health standards for students" }
   ];
 
   return (
@@ -36,7 +37,7 @@ export default function SchoolCleaningService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1920&h=1080&q=90)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
@@ -44,24 +45,24 @@ export default function SchoolCleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Educational Facilities
+              Educational Facility Cleaning
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
               School Cleaning Services
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Specialized cleaning for educational facilities to maintain healthy, safe learning environments
+              Specialized cleaning and maintenance for educational facilities and safe learning environments
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
-                  <GraduationCap className="h-5 w-5 mr-2" />
-                  Get Quote
+                  <GraduationCap className="h-5 w-5 mr-2 text-white" />
+                  <span className="text-white">Get Quote</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
-                <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <Phone className="h-5 w-5 mr-2 text-white" />
+                <span className="text-white font-semibold">Call Now</span>
               </Button>
             </div>
           </div>
@@ -77,7 +78,7 @@ export default function SchoolCleaningService() {
                 Professional School Cleaning
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Create a healthy learning environment with our specialized school cleaning services. We understand the unique needs of educational facilities and prioritize student and staff safety.
+                Create a clean, healthy learning environment with our specialized school cleaning services designed for educational facilities and student safety.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {schoolServices.map((service, index) => (
@@ -90,8 +91,8 @@ export default function SchoolCleaningService() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=800&h=600&q=80"
-                alt="School classroom cleaning"
+                src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&h=600&q=80"
+                alt="Professional school cleaning"
                 className="rounded-2xl shadow-2xl"
               />
             </div>
@@ -107,7 +108,7 @@ export default function SchoolCleaningService() {
               Why Choose Our School Cleaning Services?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Specialized expertise, child-safe products, and flexible scheduling for educational environments
+              Child-safe products, specialized training, and focus on creating healthy learning environments
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -130,19 +131,19 @@ export default function SchoolCleaningService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Create a Healthy Learning Environment
+            Ready for a Clean Learning Environment?
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for specialized school cleaning services that prioritize student and staff safety.
+            Contact us today for specialized school cleaning services that prioritize student health and safety.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3" data-testid="button-contact-us">
-                {t.getQuote}
+                <span className="text-white">Get Quote</span>
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              Call Now: +31 20 123 4567
+              <span className="text-white">Call Now: +31 20 123 4567</span>
             </Button>
           </div>
         </div>
