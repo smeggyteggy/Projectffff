@@ -36,7 +36,7 @@ export default function DisinfectingService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
@@ -90,7 +90,7 @@ export default function DisinfectingService() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&h=600&q=80"
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&h=600&q=80"
                 alt="Professional disinfection"
                 className="rounded-2xl shadow-2xl"
               />

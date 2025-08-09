@@ -36,7 +36,7 @@ export default function GardenMaintenanceService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>
@@ -90,7 +90,7 @@ export default function GardenMaintenanceService() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&h=600&q=80"
+                src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&h=600&q=80"
                 alt="Garden maintenance"
                 className="rounded-2xl shadow-2xl"
               />

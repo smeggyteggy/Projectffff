@@ -193,74 +193,75 @@ export default function CleaningService() {
             {[
               { 
                 title: "Glass Washing", 
-                description: "Professional window and glass surface cleaning", 
+                description: "Professional window and glass surface cleaning with streak-free results", 
                 route: "/services/glass-washing",
                 image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Solar Panel Cleaning", 
-                description: "Specialized cleaning to maintain solar panel efficiency", 
+                description: "Specialized cleaning to maintain maximum solar panel efficiency and performance", 
                 route: "/services/solar-panel-cleaning",
                 image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Office Cleaning", 
-                description: "Comprehensive office and workspace cleaning", 
+                description: "Comprehensive commercial office and workspace cleaning solutions", 
                 route: "/services/office-cleaning",
                 image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Disinfecting", 
-                description: "Professional disinfection and sanitization services", 
+                description: "Professional disinfection and sanitization for health and safety", 
                 route: "/services/disinfecting",
                 image: "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Housekeeping", 
-                description: "Regular housekeeping and maintenance services", 
+                description: "Regular housekeeping and home maintenance services for busy families", 
                 route: "/services/housekeeping",
                 image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "School Cleaning", 
-                description: "Specialized cleaning for educational facilities", 
+                description: "Specialized cleaning for educational facilities and learning environments", 
                 route: "/services/school-cleaning",
                 image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Floor Cleaning", 
-                description: "Expert floor cleaning for all surface types", 
+                description: "Expert floor cleaning and maintenance for all surface types and materials", 
                 route: "/services/floor-cleaning",
                 image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Move-in / Move-out Cleaning", 
-                description: "Deep cleaning for property transitions", 
+                description: "Deep cleaning services for seamless property transitions", 
                 route: "/services/move-in-move-out-cleaning",
                 image: "https://images.unsplash.com/photo-1503652601-557d5e24c52f?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom cleaning services tailored to your needs", 
+                description: "Custom cleaning services tailored to your specific requirements", 
                 route: "/services/cleaning-others",
                 image: "https://images.unsplash.com/photo-1559548331-f9cb98001426?auto=format&fit=crop&w=400&h=300&q=80"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
-                <div className="aspect-video overflow-hidden rounded-t-lg">
+              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                <div className="aspect-[4/3] overflow-hidden relative">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
-                <CardHeader className="pb-4">
-                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
+                <CardHeader className="pb-3 pt-6 px-6">
+                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent className="pt-0">
+                <CardContent className="pt-0 px-6 pb-6">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>

@@ -36,7 +36,7 @@ export default function SchoolCleaningService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>

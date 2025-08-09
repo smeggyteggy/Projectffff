@@ -14,7 +14,7 @@ export default function FloorCleaningService() {
   const floorServices = [
     "Hardwood floor cleaning",
     "Tile and grout cleaning",
-    "Carpet cleaning", 
+    "Carpet cleaning",
     "Laminate floor care",
     "Stone floor maintenance",
     "Vinyl floor cleaning",
@@ -36,7 +36,7 @@ export default function FloorCleaningService() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden text-white"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1584622781564-1d987ba011c1?auto=format&fit=crop&w=1920&h=1080&q=80)',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1920&h=1080&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}>

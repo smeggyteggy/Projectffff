@@ -183,38 +183,39 @@ export default function LandscapingService() {
             {[
               { 
                 title: "Garden Design", 
-                description: "Custom garden design and planning services", 
+                description: "Custom garden design and planning services for beautiful outdoor spaces", 
                 route: "/services/garden-design",
                 image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Garden Maintenance", 
-                description: "Regular maintenance to keep your garden beautiful", 
+                description: "Regular maintenance and care to keep your garden thriving year-round", 
                 route: "/services/garden-maintenance",
                 image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=400&h=300&q=80"
               },
               { 
                 title: "Others on Request", 
-                description: "Custom landscaping services tailored to your needs", 
+                description: "Custom landscaping services tailored to your specific needs and vision", 
                 route: "/services/landscaping-others",
                 image: "https://images.unsplash.com/photo-1588417792896-7b3d90ca8e3b?auto=format&fit=crop&w=400&h=300&q=80"
               }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div className="aspect-video overflow-hidden rounded-t-lg">
+              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 bg-white border-0 shadow-lg hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div className="aspect-[4/3] overflow-hidden relative">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
-                <CardHeader className="pb-4">
-                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
-                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
+                <CardHeader className="pb-3 pt-6 px-6">
+                  <CardTitle className="text-clentra-navy text-xl font-bold mb-3 group-hover:text-clentra-accent transition-colors">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed line-clamp-3">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent className="pt-0">
+                <CardContent className="pt-0 px-6 pb-6">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-navy font-semibold py-3 transition-colors duration-300 shadow-lg hover:shadow-xl" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>
