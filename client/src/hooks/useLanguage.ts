@@ -1,23 +1,49 @@
-import { useState, useEffect } from 'react';
-import { translations, TranslationStrings } from '../lib/i18n';
+import { useState, useEffect } from "react";
+import { translations, TranslationStrings } from "../lib/i18n";
 
 export function useLanguage() {
-  // Always use English as base language since Google Translate will handle translations
-  const currentLanguage = 'en';
-  
-  // Use English translations as base
-  const t: TranslationStrings = translations['en'];
+  const [currentLanguage, setCurrentLanguage] = useState<string>(() => {
+    if (typeof window === "undefined") return "en";
+    const saved = localStorage.getItem("clentra-language");
+    return saved && (saved === "en" || saved === "nl") ? saved : "en";
+  });
 
-  // Keep switchLanguage for compatibility but make it a no-op
+  // Force re-render when language changes
+  const [forceRender, setForceRender] = useState(0);
+
+  // Use actual translations from the translation system - no hardcoding!
+  const t: TranslationStrings =
+    translations[currentLanguage] || translations["en"];
+
   const switchLanguage = (lang: string) => {
-    // Google Translate will handle language switching
+    if (lang === "en" || lang === "nl") {
+      setCurrentLanguage(lang);
+      if (typeof window !== "undefined") {
+        localStorage.setItem("clentra-language", lang);
+        const langCode = lang === "nl" ? "nl-NL" : "en-US";
+        document.documentElement.lang = langCode;
+        // Force complete page reload to ensure all components update
+        window.location.reload();
+      }
+    }
   };
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      document.documentElement.lang = 'en-US';
+    if (typeof window !== "undefined") {
+      document.documentElement.lang =
+        currentLanguage === "nl" ? "nl-NL" : "en-US";
+
+      // Listen for language change events to force re-render
+      const handleLanguageChange = () => {
+        // Force component re-render by updating state
+        setForceRender((prev) => prev + 1);
+      };
+
+      window.addEventListener("languagechange", handleLanguageChange);
+      return () =>
+        window.removeEventListener("languagechange", handleLanguageChange);
     }
-  }, []);
+  }, [currentLanguage]);
 
   return {
     currentLanguage,
