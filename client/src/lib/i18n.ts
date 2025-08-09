@@ -130,6 +130,33 @@ export interface TranslationStrings {
   privacyPolicy: string;
   termsOfService: string;
 
+  // Missing keys that are causing errors
+  whyChoose: {
+    title: string;
+    subtitle: string;
+    features: {
+      [key: string]: {
+        title: string;
+        description: string;
+      };
+    };
+  };
+
+  testimonials: {
+    title: string;
+    subtitle: string;
+    reviews: Array<{
+      name: string;
+      role: string;
+      content: string;
+      rating: number;
+    }>;
+  };
+
+  projects: string;
+  careers: string;
+  csr: string;
+
   // Common buttons
   commonButtons: {
     getQuote: string;
@@ -363,5 +390,57 @@ export const translations: TranslationStrings = {
       title: "Stress-Free Moving Solutions",
       description: "Professional moving services designed to make your relocation smooth and hassle-free, whether local or long-distance."
     }
-  }
+  },
+
+  whyChoose: {
+    title: "Why Choose Clentra B.V.?",
+    subtitle: "Experience the difference with our professional multiservice approach",
+    features: {
+      expertise: {
+        title: "Professional Expertise",
+        description: "Certified professionals with years of experience in construction, cleaning, landscaping, and moving services."
+      },
+      reliability: {
+        title: "Trusted & Reliable",
+        description: "Fully licensed and insured with a proven track record of delivering quality results on time."
+      },
+      comprehensive: {
+        title: "One-Stop Solution",
+        description: "Four specialized services under one roof for seamless project coordination and consistent quality."
+      },
+      satisfaction: {
+        title: "Customer Satisfaction",
+        description: "Dedicated to exceeding expectations with personalized service and attention to detail."
+      }
+    }
+  },
+
+  testimonials: {
+    title: "What Our Clients Say",
+    subtitle: "Don't just take our word for it - hear from our satisfied customers",
+    reviews: [
+      {
+        name: "Maria van der Berg",
+        role: "Homeowner, Amsterdam",
+        content: "Clentra B.V. transformed our kitchen renovation project. Their construction team was professional, and the cleaning service afterward was impeccable. Highly recommended!",
+        rating: 5
+      },
+      {
+        name: "Jan Bakker",
+        role: "Business Owner, Utrecht",
+        content: "We've been using their office cleaning services for over a year. Consistent quality and reliable service. They also helped us with our office relocation - seamless experience!",
+        rating: 5
+      },
+      {
+        name: "Sophie Janssen",
+        role: "Property Manager, The Hague",
+        content: "Their landscaping team created a beautiful garden space for our residential complex. The ongoing maintenance service keeps everything looking perfect year-round.",
+        rating: 5
+      }
+    ]
+  },
+
+  projects: "Projects",
+  careers: "Careers", 
+  csr: "CSR"
 };
