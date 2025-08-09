@@ -181,29 +181,40 @@ export default function LandscapingService() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { title: "Garden Design", description: "Custom garden design and planning services", route: "/services/garden-design" },
-              { title: "Garden Maintenance", description: "Regular maintenance to keep your garden beautiful", route: "/services/garden-maintenance" },
-              { title: "Others on Request", description: "Custom landscaping services tailored to your needs", route: "/services/landscaping-others" }
+              { 
+                title: "Garden Design", 
+                description: "Custom garden design and planning services", 
+                route: "/services/garden-design",
+                image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Garden Maintenance", 
+                description: "Regular maintenance to keep your garden beautiful", 
+                route: "/services/garden-maintenance",
+                image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Others on Request", 
+                description: "Custom landscaping services tailored to your needs", 
+                route: "/services/landscaping-others",
+                image: "https://images.unsplash.com/photo-1588417792896-7b3d90ca8e3b?auto=format&fit=crop&w=400&h=300&q=80"
+              }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                 <div className="aspect-video overflow-hidden rounded-t-lg">
                   <img
-                    src={`https://images.unsplash.com/photo-${[
-                      '1416879595882-3373a0480b5b',
-                      '1585320806297-9794b3e3d72c',
-                      '1588417792896-7b3d90ca8e3b'
-                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    src={service.image}
                     alt={service.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <CardHeader>
-                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
-                  <CardDescription>{service.description}</CardDescription>
+                <CardHeader className="pb-4">
+                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="pt-0">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>

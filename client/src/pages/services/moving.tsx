@@ -171,33 +171,52 @@ export default function MovingService() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { title: "Local Residential Moves", description: "Professional local home moving services", route: "/services/local-residential-moves" },
-              { title: "Office / Business Relocations", description: "Commercial relocation with minimal downtime", route: "/services/office-business-relocations" },
-              { title: "Student Moves", description: "Affordable moving services for students", route: "/services/student-moves" },
-              { title: "Senior Relocation / Assisted Moves", description: "Specialized moving assistance for seniors", route: "/services/senior-relocation-assisted-moves" },
-              { title: "Packing, Furniture Disassembly & Reassembly", description: "Complete packing and furniture services", route: "/services/packing-furniture-services" }
+              { 
+                title: "Local Residential Moves", 
+                description: "Professional local home moving services", 
+                route: "/services/local-residential-moves",
+                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Office / Business Relocations", 
+                description: "Commercial relocation with minimal downtime", 
+                route: "/services/office-business-relocations",
+                image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Student Moves", 
+                description: "Affordable moving services for students", 
+                route: "/services/student-moves",
+                image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Senior Relocation / Assisted Moves", 
+                description: "Specialized moving assistance for seniors", 
+                route: "/services/senior-relocation-assisted-moves",
+                image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Packing, Furniture Disassembly & Reassembly", 
+                description: "Complete packing and furniture services", 
+                route: "/services/packing-furniture-services",
+                image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&h=300&q=80"
+              }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
                 <div className="aspect-video overflow-hidden rounded-t-lg">
                   <img
-                    src={`https://images.unsplash.com/photo-${[
-                      '1558618885-fbd51aa2ecb1',
-                      '1521791136064-9d62738b637a',
-                      '1541888946425-d81bb19240f5',
-                      '1527515637462-cff94eecc1ac',
-                      '1581578731548-c64695cc6952'
-                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    src={service.image}
                     alt={service.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <CardHeader>
-                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
-                  <CardDescription>{service.description}</CardDescription>
+                <CardHeader className="pb-4">
+                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="pt-0">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>

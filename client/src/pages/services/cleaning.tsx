@@ -191,41 +191,76 @@ export default function CleaningService() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { title: "Glass Washing", description: "Professional window and glass surface cleaning", route: "/services/glass-washing" },
-              { title: "Solar Panel Cleaning", description: "Specialized cleaning to maintain solar panel efficiency", route: "/services/solar-panel-cleaning" },
-              { title: "Office Cleaning", description: "Comprehensive office and workspace cleaning", route: "/services/office-cleaning" },
-              { title: "Disinfecting", description: "Professional disinfection and sanitization services", route: "/services/disinfecting" },
-              { title: "Housekeeping", description: "Regular housekeeping and maintenance services", route: "/services/housekeeping" },
-              { title: "School Cleaning", description: "Specialized cleaning for educational facilities", route: "/services/school-cleaning" },
-              { title: "Floor Cleaning", description: "Expert floor cleaning for all surface types", route: "/services/floor-cleaning" },
-              { title: "Move-in / Move-out Cleaning", description: "Deep cleaning for property transitions", route: "/services/move-in-move-out-cleaning" },
-              { title: "Others on Request", description: "Custom cleaning services tailored to your needs", route: "/services/cleaning-others" }
+              { 
+                title: "Glass Washing", 
+                description: "Professional window and glass surface cleaning", 
+                route: "/services/glass-washing",
+                image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Solar Panel Cleaning", 
+                description: "Specialized cleaning to maintain solar panel efficiency", 
+                route: "/services/solar-panel-cleaning",
+                image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Office Cleaning", 
+                description: "Comprehensive office and workspace cleaning", 
+                route: "/services/office-cleaning",
+                image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Disinfecting", 
+                description: "Professional disinfection and sanitization services", 
+                route: "/services/disinfecting",
+                image: "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Housekeeping", 
+                description: "Regular housekeeping and maintenance services", 
+                route: "/services/housekeeping",
+                image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "School Cleaning", 
+                description: "Specialized cleaning for educational facilities", 
+                route: "/services/school-cleaning",
+                image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Floor Cleaning", 
+                description: "Expert floor cleaning for all surface types", 
+                route: "/services/floor-cleaning",
+                image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Move-in / Move-out Cleaning", 
+                description: "Deep cleaning for property transitions", 
+                route: "/services/move-in-move-out-cleaning",
+                image: "https://images.unsplash.com/photo-1503652601-557d5e24c52f?auto=format&fit=crop&w=400&h=300&q=80"
+              },
+              { 
+                title: "Others on Request", 
+                description: "Custom cleaning services tailored to your needs", 
+                route: "/services/cleaning-others",
+                image: "https://images.unsplash.com/photo-1559548331-f9cb98001426?auto=format&fit=crop&w=400&h=300&q=80"
+              }
             ].map((service, index) => (
-              <Card key={index} className="group hover:shadow-xl transition-all duration-300" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+              <Card key={index} className="group hover:shadow-xl transition-all duration-300 bg-white" data-testid={`card-service-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
                 <div className="aspect-video overflow-hidden rounded-t-lg">
                   <img
-                    src={`https://images.unsplash.com/photo-${[
-                      '1581578731548-c64695cc6952',
-                      '1527515637462-cff94eecc1ac',
-                      '1558618047-3c8c76ca7d13',
-                      '1584464491033-06628f3a6b7b',
-                      '1516975080664-ed2fc6a32937',
-                      '1504307651254-35680f356dfd',
-                      '1581091226825-a6a2a5aee158',
-                      '1503652601-557d5e24c52f',
-                      '1559548331-f9cb98001426'
-                    ][index]}?auto=format&fit=crop&w=400&h=300&q=80`}
+                    src={service.image}
                     alt={service.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <CardHeader>
-                  <CardTitle className="text-clentra-navy">{service.title}</CardTitle>
-                  <CardDescription>{service.description}</CardDescription>
+                <CardHeader className="pb-4">
+                  <CardTitle className="text-clentra-navy text-xl font-bold">{service.title}</CardTitle>
+                  <CardDescription className="text-gray-600 text-sm leading-relaxed">{service.description}</CardDescription>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="pt-0">
                   <Link href={service.route}>
-                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
+                    <Button className="w-full bg-clentra-accent text-white hover:bg-clentra-accent/90 font-semibold py-3" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
                       <ArrowRight className="mr-2 h-4 w-4" />
                       {t.learnMore}
                     </Button>
