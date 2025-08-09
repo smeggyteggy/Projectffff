@@ -1117,6 +1117,432 @@ export interface TranslationStrings {
       getQuote: string;
     };
   };
+
+  // Garden Design Service
+  gardenDesignService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      custom: {
+        title: string;
+        description: string;
+      };
+      seasonal: {
+        title: string;
+        description: string;
+      };
+      expert: {
+        title: string;
+        description: string;
+      };
+      plants: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Garden Maintenance Service
+  gardenMaintenanceService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      regular: {
+        title: string;
+        description: string;
+      };
+      expert: {
+        title: string;
+        description: string;
+      };
+      irrigation: {
+        title: string;
+        description: string;
+      };
+      seasonal: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Moving Services
+  localResidentialMovesService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      local: {
+        title: string;
+        description: string;
+      };
+      equipment: {
+        title: string;
+        description: string;
+      };
+      handling: {
+        title: string;
+        description: string;
+      };
+      timing: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  officeBusinessRelocationsService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      minimal: {
+        title: string;
+        description: string;
+      };
+      coordination: {
+        title: string;
+        description: string;
+      };
+      equipment: {
+        title: string;
+        description: string;
+      };
+      planning: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  packingFurnitureService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      professional: {
+        title: string;
+        description: string;
+      };
+      materials: {
+        title: string;
+        description: string;
+      };
+      assembly: {
+        title: string;
+        description: string;
+      };
+      protection: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  seniorRelocationService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      compassionate: {
+        title: string;
+        description: string;
+      };
+      coordination: {
+        title: string;
+        description: string;
+      };
+      support: {
+        title: string;
+        description: string;
+      };
+      gentle: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  studentMovesService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      affordable: {
+        title: string;
+        description: string;
+      };
+      flexible: {
+        title: string;
+        description: string;
+      };
+      quick: {
+        title: string;
+        description: string;
+      };
+      storage: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Landscaping Services  
+  landscapingOthersService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      comprehensive: {
+        title: string;
+        description: string;
+      };
+      design: {
+        title: string;
+        description: string;
+      };
+      maintenance: {
+        title: string;
+        description: string;
+      };
+      expertise: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Cleaning Services
+  cleaningOthersService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      specialized: {
+        title: string;
+        description: string;
+      };
+      equipment: {
+        title: string;
+        description: string;
+      };
+      flexible: {
+        title: string;
+        description: string;
+      };
+      quality: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
+
+  // Construction Services
+  constructionOthersService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+      getQuote: string;
+      callNow: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+    services: string[];
+    features: {
+      expertise: {
+        title: string;
+        description: string;
+      };
+      quality: {
+        title: string;
+        description: string;
+      };
+      licensed: {
+        title: string;
+        description: string;
+      };
+      timeline: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+  };
 }
 
 export const translations: Record<string, TranslationStrings> = {
