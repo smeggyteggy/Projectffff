@@ -242,6 +242,49 @@ body {
   }
 }
 
+/* Ensure translated content is visible and properly styled */
+.translated-ltr,
+.translated-rtl {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Fix translated text visibility */
+font[style*="color: rgb(0, 0, 0)"] {
+  color: inherit !important;
+}
+
+/* Ensure Google Translate doesn't break layout */
+.goog-te-spinner {
+  display: none !important;
+}
+
+/* Override Google Translate's font styling */
+body.translated-ltr,
+body.translated-rtl {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Ensure translated text maintains proper contrast */
+.translated-ltr *,
+.translated-rtl * {
+  color: inherit !important;
+}
+
+/* Fix Google Translate affecting button text */
+.translated-ltr button,
+.translated-rtl button,
+.translated-ltr .btn,
+.translated-rtl .btn {
+  color: inherit !important;
+}
+
+/* Ensure icons remain visible during translation */
+.translated-ltr svg,
+.translated-rtl svg {
+  color: inherit !important;
+  opacity: 1 !important;
+}
+
 /*Navbar animations */
 .animate-slide-up {
   animation: slide-up 0.3s ease-out;

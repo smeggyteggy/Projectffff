@@ -28,9 +28,10 @@
         if (document.getElementById('google_translate_element')) {
           new google.translate.TranslateElement({
             pageLanguage: 'en',
-            includedLanguages: 'en,nl,de,fr,es,it,pt,pl,ru,zh,ja,ar',
+            includedLanguages: 'en,nl,de,fr,es,it,pt,pl,ru,zh,ja,ar,tr,sv,da,no,fi',
             layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-            autoDisplay: false
+            autoDisplay: false,
+            multilanguagePage: true
           }, 'google_translate_element');
         }
 
@@ -38,12 +39,18 @@
         if (document.getElementById('google_translate_element_mobile')) {
           new google.translate.TranslateElement({
             pageLanguage: 'en',
-            includedLanguages: 'en,nl,de,fr,es,it,pt,pl,ru,zh,ja,ar',
+            includedLanguages: 'en,nl,de,fr,es,it,pt,pl,ru,zh,ja,ar,tr,sv,da,no,fi',
             layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-            autoDisplay: false
+            autoDisplay: false,
+            multilanguagePage: true
           }, 'google_translate_element_mobile');
         }
       }
+
+      // Ensure Google Translate is reinitialized when navigating between pages
+      window.addEventListener('load', function() {
+        setTimeout(googleTranslateElementInit, 1000);
+      });
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
   </head>
