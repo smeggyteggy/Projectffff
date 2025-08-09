@@ -173,6 +173,62 @@ export interface TranslationStrings {
   csr: string;
   ourGallery: string;
   viewProject: string;
+
+  // Main Service Category Translations
+  cleaningService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+  };
+
+  constructionService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+  };
+
+  landscapingService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+  };
+
+  movingService: {
+    hero: {
+      badge: string;
+      title: string;
+      subtitle: string;
+    };
+    overview: {
+      title: string;
+      description: string;
+    };
+  };
+
+  // Common buttons
+  commonButtons: {
+    getQuote: string;
+    callNow: string;
+    learnMore: string;
+  };
   qualityFeatures: string;
   processTitle: string;
   processSubtitle: string;
@@ -1711,12 +1767,62 @@ export const translations: Record<string, TranslationStrings> = {
       }
     },
 
+    // Main Service Category Translations
+    cleaningService: {
+      hero: {
+        badge: "Professional Cleaning Services",
+        title: "Cleaning Services",
+        subtitle: "Comprehensive cleaning solutions for homes, offices, and commercial spaces across the Netherlands."
+      },
+      overview: {
+        title: "Professional Cleaning Solutions",
+        description: "From regular house cleaning to specialized commercial services, we provide reliable and thorough cleaning solutions tailored to your needs."
+      }
+    },
+
+    constructionService: {
+      hero: {
+        badge: "Professional Construction Services",
+        title: "Construction Services", 
+        subtitle: "Complete construction and renovation solutions for residential and commercial projects across the Netherlands."
+      },
+      overview: {
+        title: "Quality Construction Solutions",
+        description: "From kitchen renovations to complete home remodeling, we deliver high-quality construction services with expert craftsmanship and attention to detail."
+      }
+    },
+
+    landscapingService: {
+      hero: {
+        badge: "Professional Landscaping Services",
+        title: "Landscaping Services",
+        subtitle: "Beautiful outdoor spaces and professional garden maintenance services across the Netherlands."
+      },
+      overview: {
+        title: "Transform Your Outdoor Space",
+        description: "Create and maintain stunning outdoor environments with our comprehensive landscaping and garden care services."
+      }
+    },
+
+    movingService: {
+      hero: {
+        badge: "Professional Moving Services", 
+        title: "Moving Services",
+        subtitle: "Reliable and efficient moving services for residential and commercial relocations across the Netherlands."
+      },
+      overview: {
+        title: "Stress-Free Moving Solutions",
+        description: "Professional moving services designed to make your relocation smooth and hassle-free, whether local or long-distance."
+      }
+    },
+
     // Common Buttons
     commonButtons: {
       getFreeQuote: "Get Free Quote",
       learnMore: "Learn More",
       callNow: "Call Now",
       emailUs: "Email Us",
+      getQuote: "Get Quote",
       viewServices: "View Services",
       getStarted: "Get Started",
       contactUs: "Contact Us",
