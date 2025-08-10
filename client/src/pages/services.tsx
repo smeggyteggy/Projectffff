@@ -152,21 +152,21 @@ export default function Services() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Ready to Get Started?
+              {t.servicesPage?.cta?.title || t.readyToStart || "Ready to Get Started?"}
             </h2>
             <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-              Contact us today for a free consultation and detailed quote for your project needs.
+              {t.servicesPage?.cta?.description || t.contactForQuote || "Contact us today for a free consultation and detailed quote for your project needs."}
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary font-semibold px-8 py-4 text-lg">
                   <Phone className="h-5 w-5 mr-2" />
-                  <span className="font-semibold">Get Free Quote</span>
+                  <span className="font-semibold">{t.commonButtons?.getFreeQuote || t.getQuote}</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold px-8 py-4 text-lg">
                 <Mail className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Learn More</span>
+                <span className="text-white font-semibold">{t.commonButtons?.learnMore || "Learn More"}</span>
               </Button>
             </div>
           </div>

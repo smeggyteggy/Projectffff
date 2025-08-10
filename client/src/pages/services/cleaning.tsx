@@ -1,4 +1,5 @@
 import { useLanguage } from "@/hooks/useLanguage";
+import { translations } from "@/lib/i18n";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -9,7 +10,8 @@ import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
 export default function CleaningService() {
-  const { t } = useLanguage();
+  const { t, currentLanguage } = useLanguage();
+  const lang = currentLanguage === 'nl' ? translations.nl : translations.en;
 
   const cleaningServices = [
     "Regular House Cleaning",
@@ -48,23 +50,23 @@ export default function CleaningService() {
   const features = [
     {
       icon: Shield,
-      title: "Eco-Friendly Products",
-      description: "Safe, non-toxic cleaning products for your family and pets"
+      title: currentLanguage === 'nl' ? "Milieuvriendelijke Producten" : "Eco-Friendly Products",
+      description: currentLanguage === 'nl' ? "Veilige, niet-giftige schoonmaakproducten voor uw gezin en huisdieren" : "Safe, non-toxic cleaning products for your family and pets"
     },
     {
       icon: Award,
-      title: "Trained Professionals",
-      description: "Experienced cleaning staff with attention to detail"
+      title: currentLanguage === 'nl' ? "Getrainde Professionals" : "Trained Professionals",
+      description: currentLanguage === 'nl' ? "Ervaren schoonmaakpersoneel met aandacht voor detail" : "Experienced cleaning staff with attention to detail"
     },
     {
       icon: Clock,
-      title: "Flexible Scheduling",
-      description: "Weekly, bi-weekly, or one-time cleaning services"
+      title: currentLanguage === 'nl' ? "Flexibele Planning" : "Flexible Scheduling",
+      description: currentLanguage === 'nl' ? "Wekelijkse, tweewekelijkse of eenmalige schoonmaakdiensten" : "Weekly, bi-weekly, or one-time cleaning services"
     },
     {
       icon: Users,
-      title: "Insured & Bonded",
-      description: "Fully insured team for your peace of mind"
+      title: currentLanguage === 'nl' ? "Verzekerd & Gebonden" : "Insured & Bonded",
+      description: currentLanguage === 'nl' ? "Volledig verzekerd team voor uw gemoedsrust" : "Fully insured team for your peace of mind"
     }
   ];
 
@@ -84,7 +86,7 @@ export default function CleaningService() {
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Sparkles className="h-4 w-4 mr-2" />
-              Professional Cleaning Services
+              {t.cleaningService?.hero?.badge || "Professional Cleaning Services"}
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               {t.cleaningService.hero.title}
@@ -114,13 +116,13 @@ export default function CleaningService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Our Cleaning Services
+                {t.servicesTitle || "Our Cleaning Services"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                From regular house cleaning to specialized commercial services, we provide comprehensive cleaning solutions tailored to your needs.
+                {t.cleaningService?.overview?.description || "From regular house cleaning to specialized commercial services, we provide comprehensive cleaning solutions tailored to your needs."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {cleaningServices?.map((service, index) => (
+                {t.cleaningService.services?.map((service, index) => (
                   <div key={index} className="flex items-center gap-3">
                     <Check className="h-5 w-5 text-green-500 flex-shrink-0" />
                     <span className="text-gray-700">{service}</span>
@@ -128,21 +130,21 @@ export default function CleaningService() {
                 ))}
               </div>
               <div className="mb-6">
-                <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
+                <h3 className="text-lg font-semibold text-clentra-navy mb-4">{t.servicesPage?.availableServices || "Specialized Services:"}</h3>
                 <div className="flex flex-wrap gap-3">
                   <Link href="/services/house-cleaning">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">House Cleaning</span>
+                      <span className="font-semibold">{t.cleaningService.services?.[0] || "House Cleaning"}</span>
                     </Button>
                   </Link>
                   <Link href="/services/office-cleaning">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">Office Cleaning</span>
+                      <span className="font-semibold">{t.cleaningService.services?.[1] || "Office Cleaning"}</span>
                     </Button>
                   </Link>
                   <Link href="/services/deep-cleaning">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">Deep Cleaning</span>
+                      <span className="font-semibold">{t.cleaningService.services?.[2] || "Deep Cleaning"}</span>
                     </Button>
                   </Link>
                 </div>
@@ -150,12 +152,12 @@ export default function CleaningService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary">
-                    Book Now
+                    {t.commonButtons?.getStarted || "Book Now"}
                   </Button>
                 </Link>
                 <Link href="/about">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Learn More</span>
+                    <span className="font-semibold">{t.commonButtons?.learnMore || "Learn More"}</span>
                   </Button>
                 </Link>
               </div>
@@ -171,7 +173,7 @@ export default function CleaningService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -183,93 +185,93 @@ export default function CleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
-              Our Cleaning Services
+              {t.servicesTitle || "Our Cleaning Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Professional cleaning services tailored to residential and commercial spaces
+              {t.cleaningService?.overview?.description || "Professional cleaning services tailored to residential and commercial spaces"}
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 mx-auto mt-6 rounded-full"></div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
-                title: "Glass Washing", 
-                description: "Crystal clear window and glass surface cleaning with streak-free professional results and eco-friendly solutions", 
+                title: currentLanguage === 'nl' ? "Glaswassen" : "Glass Washing", 
+                description: currentLanguage === 'nl' ? "Kristalheldere ramen en glasoppervlakken met streeploze professionele resultaten en milieuvriendelijke oplossingen" : "Crystal clear window and glass surface cleaning with streak-free professional results and eco-friendly solutions", 
                 route: "/services/glass-washing",
                 image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Crystal Clear",
+                badge: currentLanguage === 'nl' ? "Kristalhelder" : "Crystal Clear",
                 icon: "🪟",
                 color: "from-blue-500 to-cyan-500"
               },
               { 
-                title: "Solar Panel Cleaning", 
-                description: "Specialized eco-friendly cleaning to maintain maximum solar panel efficiency and optimal energy performance", 
+                title: currentLanguage === 'nl' ? "Zonnepaneelreiniging" : "Solar Panel Cleaning", 
+                description: currentLanguage === 'nl' ? "Gespecialiseerde, milieuvriendelijke reiniging om maximale energieopbrengst en prestaties te behouden" : "Specialized eco-friendly cleaning to maintain maximum solar panel efficiency and optimal energy performance", 
                 route: "/services/solar-panel-cleaning",
                 image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Eco-Efficient",
+                badge: currentLanguage === 'nl' ? "Zonnepanelen Onderhoud" : "Eco-Efficient",
                 icon: "☀️",
                 color: "from-yellow-500 to-orange-500"
               },
               { 
-                title: "Office Cleaning", 
-                description: "Comprehensive commercial office workspace cleaning solutions with flexible scheduling and professional standards", 
+                title: lang.officeCleaningService?.hero?.title || "Office Cleaning", 
+                description: lang.officeCleaningService?.overview?.description || "Comprehensive commercial office workspace cleaning solutions with flexible scheduling and professional standards", 
                 route: "/services/office-cleaning",
                 image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Professional Grade",
+                badge: lang.officeCleaningService?.hero?.badge || "Professional Grade",
                 icon: "🏢",
                 color: "from-indigo-500 to-purple-500"
               },
               { 
-                title: "Disinfecting", 
-                description: "Advanced professional disinfection and sanitization services for optimal health, safety, and peace of mind", 
+                title: lang.disinfectingService?.hero?.title || "Disinfecting", 
+                description: lang.disinfectingService?.overview?.description || "Advanced professional disinfection and sanitization services for optimal health, safety, and peace of mind", 
                 route: "/services/disinfecting",
                 image: "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Health First",
+                badge: lang.disinfectingService?.hero?.badge || "Health First",
                 icon: "🦠",
                 color: "from-green-500 to-teal-500"
               },
               { 
-                title: "Housekeeping", 
-                description: "Regular comprehensive housekeeping and home maintenance services designed for busy families and professionals", 
+                title: currentLanguage === 'nl' ? "Huishoudelijke Hulp" : "Housekeeping", 
+                description: currentLanguage === 'nl' ? "Regelmatige, uitgebreide huishoudelijke hulp en onderhoud voor drukke gezinnen en professionals" : "Regular comprehensive housekeeping and home maintenance services designed for busy families and professionals", 
                 route: "/services/housekeeping",
                 image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Home Care",
+                badge: currentLanguage === 'nl' ? "Thuiszorg" : "Home Care",
                 icon: "🏠",
                 color: "from-pink-500 to-rose-500"
               },
               { 
-                title: "School Cleaning", 
-                description: "Specialized cleaning and maintenance for educational facilities and safe learning environments for students", 
+                title: lang.schoolCleaningService?.hero?.title || "School Cleaning", 
+                description: lang.schoolCleaningService?.overview?.description || "Specialized cleaning and maintenance for educational facilities and safe learning environments for students", 
                 route: "/services/school-cleaning",
                 image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Education Focus",
+                badge: lang.schoolCleaningService?.hero?.badge || "Education Focus",
                 icon: "🎓",
                 color: "from-emerald-500 to-green-500"
               },
               { 
-                title: "Floor Cleaning", 
-                description: "Expert floor cleaning, polishing, and maintenance for all surface types, materials, and commercial spaces", 
+                title: lang.floorCleaningService?.hero?.title || "Floor Cleaning", 
+                description: lang.floorCleaningService?.overview?.description || "Expert floor cleaning, polishing, and maintenance for all surface types, materials, and commercial spaces", 
                 route: "/services/floor-cleaning",
                 image: "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Surface Expert",
+                badge: lang.floorCleaningService?.hero?.badge || "Surface Expert",
                 icon: "🧽",
                 color: "from-amber-500 to-orange-500"
               },
               { 
-                title: "Move-in / Move-out Cleaning", 
-                description: "Comprehensive deep cleaning services for seamless property transitions and new beginning preparations", 
+                title: (lang.moveInMoveOutCleaningService || (lang as any).moveInOutCleaningService)?.hero?.title || "Move-in / Move-out Cleaning", 
+                description: (lang.moveInMoveOutCleaningService || (lang as any).moveInOutCleaningService)?.overview?.description || "Comprehensive deep cleaning services for seamless property transitions and new beginning preparations", 
                 route: "/services/move-in-move-out-cleaning",
                 image: "https://images.unsplash.com/photo-1503652601-557d5e24c52f?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Fresh Start",
+                badge: (lang.moveInMoveOutCleaningService || (lang as any).moveInOutCleaningService)?.hero?.badge || "Fresh Start",
                 icon: "📦",
                 color: "from-violet-500 to-purple-500"
               },
               { 
-                title: "Others on Request", 
-                description: "Custom specialized cleaning services tailored to your unique requirements and specific cleaning challenges", 
+                title: currentLanguage === 'nl' ? "Anderen op Aanvraag" : "Others on Request", 
+                description: currentLanguage === 'nl' ? "Aangepaste schoonmaakdiensten op maat van uw specifieke wensen en uitdagingen" : "Custom specialized cleaning services tailored to your unique requirements and specific cleaning challenges", 
                 route: "/services/cleaning-others",
                 image: "https://images.unsplash.com/photo-1559548331-f9cb98001426?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Custom Solutions",
+                badge: currentLanguage === 'nl' ? "Maatwerk Oplossingen" : "Custom Solutions",
                 icon: "✨",
                 color: "from-slate-500 to-gray-500"
               }
@@ -334,7 +336,7 @@ export default function CleaningService() {
                     <Button className={`w-full bg-gradient-to-r ${service.color} text-white hover:shadow-2xl font-bold py-4 rounded-2xl transition-all duration-500 group-hover:scale-105 relative overflow-hidden`} data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/]/g, '-')}`}>
                       <span className="flex items-center justify-center gap-2 relative z-10">
                         <Sparkles className="w-5 h-5 group-hover:rotate-180 transition-transform duration-500" />
-                        Book This Service
+                        {t.commonButtons?.requestQuote || t.commonButtons?.contactUs || "Book This Service"}
                         <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                       </span>
                       {/* Button Shine Effect */}
@@ -357,10 +359,10 @@ export default function CleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Cleaning Services?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Cleaning Services?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Reliable, professional, and eco-friendly cleaning solutions you can trust
+              {t.features?.excellence?.description || "Reliable, professional, and eco-friendly cleaning solutions you can trust"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -389,15 +391,15 @@ export default function CleaningService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready for a Sparkling Clean Space?
+            {t.servicesPage?.cta?.title || t.readyToStart || "Ready for a Sparkling Clean Space?"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Book your cleaning service today and experience the difference professional cleaning makes.
+            {t.servicesPage?.cta?.description || t.contactForQuote || "Book your cleaning service today and experience the difference professional cleaning makes."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="btn-primary px-8 py-3">
-                Book Cleaning Service
+                {t.commonButtons?.requestQuote || t.getQuote}
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">

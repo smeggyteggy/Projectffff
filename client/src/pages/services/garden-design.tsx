@@ -50,24 +50,24 @@ export default function GardenDesignService() {
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Flower className="h-4 w-4 mr-2" />
-              Garden Design
+              {t.gardenDesignService?.hero?.badge || t.landscapingService?.hero?.badge || "Garden Design"}
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-              Custom Garden Design
+              {t.gardenDesignService?.hero?.title || "Custom Garden Design"}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Transform your outdoor space with custom garden design featuring beautiful plants, pathways, and landscape elements.
+              {t.gardenDesignService?.hero?.subtitle || t.landscapingService?.overview?.description || "Transform your outdoor space with custom garden design featuring beautiful plants, pathways, and landscape elements."}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4 font-semibold">
-                  <span className="font-semibold">Get Garden Quote</span>
+                  <span className="font-semibold">{t.gardenDesignService?.hero?.getQuote || t.commonButtons?.requestQuote || t.getQuote}</span>
                   <ArrowRight className="h-5 w-5 ml-2 text-white" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.commonButtons?.callNow || "Call Now"}</span>
               </Button>
             </div>
           </div>
@@ -80,10 +80,10 @@ export default function GardenDesignService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Professional Garden Design
+                {t.gardenDesignService?.overview?.title || "Professional Garden Design"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Our garden design service creates beautiful, functional outdoor spaces with carefully selected plants, hardscaping, and landscape features.
+                {t.gardenDesignService?.overview?.description || "Our garden design service creates beautiful, functional outdoor spaces with carefully selected plants, hardscaping, and landscape features."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {[
@@ -105,12 +105,12 @@ export default function GardenDesignService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary font-semibold">
-                    <span className="font-semibold">Start Design</span>
+                   <span className="font-semibold">{t.commonButtons?.getStarted || "Start Design"}</span>
                   </Button>
                 </Link>
                 <Link href="/services/landscaping">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Back to Landscaping</span>
+                    <span className="font-semibold">{t.commonButtons?.viewServices || "Back to Landscaping"}</span>
                   </Button>
                 </Link>
               </div>
@@ -126,7 +126,7 @@ export default function GardenDesignService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -138,10 +138,10 @@ export default function GardenDesignService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Garden Design?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Garden Design?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional garden design with beautiful plants and expert installation
+              {t.features?.excellence?.description || "Professional garden design with beautiful plants and expert installation"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

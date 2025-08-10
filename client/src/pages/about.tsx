@@ -196,10 +196,10 @@ export default function About() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Clentra B.V.?
+              {t.aboutPage?.whyChoose?.title || "Why Choose Clentra B.V.?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We are your trusted partner for comprehensive multiservice solutions across the Netherlands
+              {t.aboutPage?.whyChoose?.subtitle || "We are your trusted partner for comprehensive multiservice solutions across the Netherlands"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -209,10 +209,10 @@ export default function About() {
                   <Shield className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                  Licensed & Insured
+                  {t.aboutPage?.whyChoose?.licensed?.title || "Licensed & Insured"}
                 </h3>
                 <p className="text-gray-600">
-                  Fully licensed contractor with comprehensive insurance coverage for complete peace of mind
+                  {t.aboutPage?.whyChoose?.licensed?.description || "Fully licensed contractor with comprehensive insurance coverage for complete peace of mind"}
                 </p>
               </CardContent>
             </Card>
@@ -222,10 +222,10 @@ export default function About() {
                   <Users className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                  Expert Team
+                  {t.aboutPage?.whyChoose?.expertTeam?.title || "Expert Team"}
                 </h3>
                 <p className="text-gray-600">
-                  Skilled professionals with years of experience in construction, cleaning, landscaping, and moving services
+                  {t.aboutPage?.whyChoose?.expertTeam?.description || "Skilled professionals with years of experience in construction, cleaning, landscaping, and moving services"}
                 </p>
               </CardContent>
             </Card>
@@ -235,10 +235,10 @@ export default function About() {
                   <CheckCircle className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-clentra-navy mb-3">
-                  Quality Guarantee
+                  {t.aboutPage?.whyChoose?.qualityGuarantee?.title || "Quality Guarantee"}
                 </h3>
                 <p className="text-gray-600">
-                  100% satisfaction guarantee on all our services with transparent pricing and reliable delivery
+                  {t.aboutPage?.whyChoose?.qualityGuarantee?.description || "100% satisfaction guarantee on all our services with transparent pricing and reliable delivery"}
                 </p>
               </CardContent>
             </Card>
@@ -248,21 +248,21 @@ export default function About() {
 
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Work Together?
-          </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Let's discuss your project and find the perfect solution for your needs.
-          </p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+              {t.aboutPage?.cta?.title || t.readyToStart || "Ready to Work Together?"}
+            </h2>
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+              {t.aboutPage?.cta?.description || t.contactForQuote || "Let's discuss your project and find the perfect solution for your needs."}
+            </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/services">
               <Button size="lg" className="bg-white text-clentra-navy hover:bg-gray-100 font-semibold">
-                <span className="text-clentra-navy font-semibold">View Our Services</span>
+                  <span className="text-clentra-navy font-semibold">{t.aboutPage?.cta?.services || t.commonButtons?.viewServices || "View Our Services"}</span>
               </Button>
             </Link>
             <Link href="/contact">
               <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-clentra-navy font-semibold">
-                <span className="text-white font-semibold">Get Free Quote</span>
+                  <span className="text-white font-semibold">{t.commonButtons?.getFreeQuote || t.getQuote}</span>
               </Button>
             </Link>
           </div>

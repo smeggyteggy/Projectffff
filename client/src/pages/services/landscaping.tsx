@@ -11,15 +11,17 @@ import ScrollToTop from "@/components/ScrollToTop";
 export default function LandscapingService() {
   const { t } = useLanguage();
 
+  const { currentLanguage } = useLanguage();
+  
   const landscapingServices = [
-    "Garden Design & Planning",
-    "Lawn Installation & Care",
-    "Tree & Shrub Planting",
-    "Irrigation Systems",
-    "Outdoor Lighting",
-    "Hardscaping & Patios",
-    "Seasonal Maintenance",
-    "Commercial Landscaping"
+    currentLanguage === 'nl' ? "Tuinontwerp & Planning" : "Garden Design & Planning",
+    currentLanguage === 'nl' ? "Gazon Installatie & Onderhoud" : "Lawn Installation & Care",
+    currentLanguage === 'nl' ? "Boom & Struik Planten" : "Tree & Shrub Planting",
+    currentLanguage === 'nl' ? "Irrigatiesystemen" : "Irrigation Systems",
+    currentLanguage === 'nl' ? "Buitenverlichting" : "Outdoor Lighting",
+    currentLanguage === 'nl' ? "Bestrating & Terrassen" : "Hardscaping & Patios",
+    currentLanguage === 'nl' ? "Seizoensonderhoud" : "Seasonal Maintenance",
+    currentLanguage === 'nl' ? "Commercieel Tuinonderhoud" : "Commercial Landscaping"
   ];
 
   const portfolioProjects = [
@@ -48,23 +50,23 @@ export default function LandscapingService() {
   const features = [
     {
       icon: Shield,
-      title: "Sustainable Design",
-      description: "Eco-friendly landscaping with native and drought-resistant plants"
+      title: currentLanguage === 'nl' ? "Duurzaam Ontwerp" : "Sustainable Design",
+      description: currentLanguage === 'nl' ? "Milieuvriendelijk tuinonderhoud met inheemse en droogtebestendige planten" : "Eco-friendly landscaping with native and drought-resistant plants"
     },
     {
       icon: Award,
-      title: "Expert Knowledge",
-      description: "Certified landscapers with horticultural expertise"
+      title: currentLanguage === 'nl' ? "Deskundige Kennis" : "Expert Knowledge",
+      description: currentLanguage === 'nl' ? "Gecertificeerde tuinarchitecten met tuinbouwkundige expertise" : "Certified landscapers with horticultural expertise"
     },
     {
       icon: Clock,
-      title: "Year-Round Service",
-      description: "Seasonal maintenance and care programs available"
+      title: currentLanguage === 'nl' ? "Jaarrond Service" : "Year-Round Service",
+      description: currentLanguage === 'nl' ? "Seizoensonderhoud en verzorgingsprogramma's beschikbaar" : "Seasonal maintenance and care programs available"
     },
     {
       icon: Users,
-      title: "Custom Solutions",
-      description: "Tailored designs to match your style and budget"
+      title: currentLanguage === 'nl' ? "Maatwerk Oplossingen" : "Custom Solutions",
+      description: currentLanguage === 'nl' ? "Aangepaste ontwerpen die passen bij uw stijl en budget" : "Tailored designs to match your style and budget"
     }
   ];
 
@@ -84,24 +86,24 @@ export default function LandscapingService() {
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Trees className="h-4 w-4 mr-2" />
-              Professional Landscaping Services
+              {t.landscapingService?.hero?.badge || "Professional Landscaping Services"}
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               {typeof t.landscaping.title === 'string' ? t.landscaping.title : 'Landscaping Services'}
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Transform your outdoor space with our professional landscaping and garden design services throughout the Netherlands.
+              {t.landscapingService?.hero?.subtitle || "Transform your outdoor space with our professional landscaping and garden design services throughout the Netherlands."}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4">
-                  Get Free Consultation
+                  {currentLanguage === 'nl' ? "Gratis Consultatie" : (t.freeConsultation || t.commonButtons?.getFreeQuote || "Get Free Consultation")}
                   <ArrowRight className="h-5 w-5 ml-2" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.commonButtons?.callNow || "Call Now"}</span>
               </Button>
             </div>
           </div>
@@ -114,10 +116,10 @@ export default function LandscapingService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Our Landscaping Services
+                {t.servicesTitle || "Our Landscaping Services"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                From concept to completion, we create beautiful outdoor spaces that enhance your property value and provide years of enjoyment.
+                {t.landscapingService?.overview?.description || "From concept to completion, we create beautiful outdoor spaces that enhance your property value and provide years of enjoyment."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {landscapingServices.map((service, index) => (
@@ -128,11 +130,11 @@ export default function LandscapingService() {
                 ))}
               </div>
               <div className="mb-6">
-                <h3 className="text-lg font-semibold text-clentra-navy mb-4">Specialized Services:</h3>
+                <h3 className="text-lg font-semibold text-clentra-navy mb-4">{t.servicesPage?.availableServices || "Specialized Services:"}</h3>
                 <div className="flex flex-wrap gap-3">
                   <Link href="/services/garden-design">
                     <Button variant="outline" size="sm" className="btn-secondary font-semibold">
-                      <span className="font-semibold">Garden Design</span>
+                      <span className="font-semibold">{t.landscaping?.services?.[0] || "Garden Design"}</span>
                     </Button>
                   </Link>
                 </div>
@@ -140,12 +142,12 @@ export default function LandscapingService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary">
-                    Get Started
+                    {t.commonButtons?.getStarted || "Get Started"}
                   </Button>
                 </Link>
                 <Link href="/about">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Learn More</span>
+                    <span className="font-semibold">{t.commonButtons?.learnMore || "Learn More"}</span>
                   </Button>
                 </Link>
               </div>
@@ -161,7 +163,7 @@ export default function LandscapingService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -173,41 +175,41 @@ export default function LandscapingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
-              Our Landscaping Services
+              {t.servicesTitle || "Our Landscaping Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Expert landscaping and garden maintenance services to transform your outdoor space
+              {t.landscapingService?.overview?.description || "Expert landscaping and garden maintenance services to transform your outdoor space"}
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-emerald-500 mx-auto mt-6 rounded-full"></div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
-                title: "Garden Design", 
-                description: "Custom garden design and planning services for beautiful, sustainable outdoor spaces with expert landscape architecture", 
+                title: currentLanguage === 'nl' ? "Tuinontwerp" : "Garden Design", 
+                description: currentLanguage === 'nl' ? "Aangepaste tuinontwerp en planningsdiensten voor mooie, duurzame buitenruimtes met deskundige landschapsarchitectuur" : "Custom garden design and planning services for beautiful, sustainable outdoor spaces with expert landscape architecture", 
                 route: "/services/garden-design",
                 image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Design Expert",
+                badge: currentLanguage === 'nl' ? "Ontwerp Expert" : "Design Expert",
                 icon: "🌺",
                 color: "from-pink-500 to-rose-500",
                 seasonIcon: "🌸"
               },
               { 
-                title: "Garden Maintenance", 
-                description: "Professional maintenance and care services to keep your garden thriving, healthy, and beautiful year-round", 
+                title: currentLanguage === 'nl' ? "Tuinonderhoud" : "Garden Maintenance", 
+                description: currentLanguage === 'nl' ? "Professionele onderhouds- en verzorgingsdiensten om uw tuin het hele jaar door bloeiend, gezond en mooi te houden" : "Professional maintenance and care services to keep your garden thriving, healthy, and beautiful year-round", 
                 route: "/services/garden-maintenance",
                 image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Year-Round Care",
+                badge: currentLanguage === 'nl' ? "Jaarrond Zorg" : "Year-Round Care",
                 icon: "🌿",
                 color: "from-green-500 to-emerald-500",
                 seasonIcon: "🍃"
               },
               { 
-                title: "Others on Request", 
-                description: "Custom landscaping services including irrigation, hardscaping, and specialty features tailored to your unique vision", 
+                title: currentLanguage === 'nl' ? "Anderen op Aanvraag" : "Others on Request", 
+                description: currentLanguage === 'nl' ? "Aangepaste tuinonderhoudsdiensten inclusief irrigatie, bestrating en speciale functies afgestemd op uw unieke visie" : "Custom landscaping services including irrigation, hardscaping, and specialty features tailored to your unique vision", 
                 route: "/services/landscaping-others",
                 image: "https://images.unsplash.com/photo-1588417792896-7b3d90ca8e3b?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Custom Solutions",
+                badge: currentLanguage === 'nl' ? "Maatwerk Oplossingen" : "Custom Solutions",
                 icon: "🏡",
                 color: "from-blue-500 to-cyan-500",
                 seasonIcon: "🌻"
@@ -285,7 +287,7 @@ export default function LandscapingService() {
                     <Button className={`w-full bg-gradient-to-r ${service.color} text-white hover:shadow-2xl font-bold py-4 rounded-2xl transition-all duration-500 group-hover:scale-105 relative overflow-hidden`} data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                       <span className="flex items-center justify-center gap-2 relative z-10">
                         <Trees className="w-5 h-5 group-hover:rotate-12 transition-transform duration-500" />
-                        Transform My Garden
+                        {currentLanguage === 'nl' ? "Transformeer Mijn Tuin" : (t.transformOutdoorSpace || "Transform My Garden")}
                         <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                       </span>
                       {/* Growth Animation */}
@@ -316,10 +318,10 @@ export default function LandscapingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Landscaping Services?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Landscaping Services?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional design, quality plants, and sustainable practices for lasting beauty
+              {t.features?.excellence?.description || "Professional design, quality plants, and sustainable practices for lasting beauty"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -355,10 +357,42 @@ export default function LandscapingService() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { season: t.spring || "Spring", tasks: [t.gardenCleanup || "Garden cleanup", t.plantingPrep || "Planting prep", t.fertilization || "Fertilization"], icon: "🌱" },
-              { season: t.summer || "Summer", tasks: [t.irrigationSetup || "Irrigation setup", t.lawnCare || "Lawn care", t.pestControl || "Pest control"], icon: "☀️" },
-              { season: t.fall || "Fall", tasks: [t.leafRemoval || "Leaf removal", t.plantProtection || "Plant protection", t.winterPrep || "Winter preparation"], icon: "🍂" },
-              { season: t.winter || "Winter", tasks: [t.treeCare || "Tree care", t.gardenPlanning || "Garden planning", t.hardscapeMaintenance || "Hardscape maintenance"], icon: "❄️" }
+              { 
+                season: currentLanguage === 'nl' ? "Lente" : (t.spring || "Spring"), 
+                tasks: [
+                  currentLanguage === 'nl' ? "Tuin opruimen" : (t.gardenCleanup || "Garden cleanup"), 
+                  currentLanguage === 'nl' ? "Plant voorbereiding" : (t.plantingPrep || "Planting prep"), 
+                  currentLanguage === 'nl' ? "Bemesting" : (t.fertilization || "Fertilization")
+                ], 
+                icon: "🌱" 
+              },
+              { 
+                season: currentLanguage === 'nl' ? "Zomer" : (t.summer || "Summer"), 
+                tasks: [
+                  currentLanguage === 'nl' ? "Irrigatie opzetten" : (t.irrigationSetup || "Irrigation setup"), 
+                  currentLanguage === 'nl' ? "Gazononderhoud" : (t.lawnCare || "Lawn care"), 
+                  currentLanguage === 'nl' ? "Plaagbestrijding" : (t.pestControl || "Pest control")
+                ], 
+                icon: "☀️" 
+              },
+              { 
+                season: currentLanguage === 'nl' ? "Herfst" : (t.fall || "Fall"), 
+                tasks: [
+                  currentLanguage === 'nl' ? "Blad verwijdering" : (t.leafRemoval || "Leaf removal"), 
+                  currentLanguage === 'nl' ? "Plant bescherming" : (t.plantProtection || "Plant protection"), 
+                  currentLanguage === 'nl' ? "Winter voorbereiding" : (t.winterPrep || "Winter preparation")
+                ], 
+                icon: "🍂" 
+              },
+              { 
+                season: currentLanguage === 'nl' ? "Winter" : (t.winter || "Winter"), 
+                tasks: [
+                  currentLanguage === 'nl' ? "Boomverzorging" : (t.treeCare || "Tree care"), 
+                  currentLanguage === 'nl' ? "Tuinplanning" : (t.gardenPlanning || "Garden planning"), 
+                  currentLanguage === 'nl' ? "Bestrating onderhoud" : (t.hardscapeMaintenance || "Hardscape maintenance")
+                ], 
+                icon: "❄️" 
+              }
             ].map((season, index) => (
               <div key={index} className="text-center">
                 <Card className="p-6 hover:shadow-xl transition-shadow">
@@ -380,15 +414,15 @@ export default function LandscapingService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.transformOutdoorSpace || "Ready to Transform Your Outdoor Space?"}
+            {currentLanguage === 'nl' ? "Klaar om Uw Buitenruimte te Transformeren?" : (t.transformOutdoorSpace || "Ready to Transform Your Outdoor Space?")}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.landscapingConsultation || "Contact us today for a free consultation and bring your landscaping vision to life."}
+            {currentLanguage === 'nl' ? "Neem vandaag contact met ons op voor een gratis consultatie en breng uw tuinvisie tot leven." : (t.landscapingConsultation || "Contact us today for a free consultation and bring your landscaping vision to life.")}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
-                {t.freeConsultation || "Get Free Consultation"}
+              {currentLanguage === 'nl' ? "Gratis Consultatie" : (t.freeConsultation || t.commonButtons?.getFreeQuote || "Get Free Consultation")}
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">

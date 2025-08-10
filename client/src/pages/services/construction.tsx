@@ -85,7 +85,7 @@ export default function ConstructionService() {
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Building2 className="h-4 w-4 mr-2" />
-              Premium Construction Services
+              {t.constructionService.hero.badge}
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               {t.constructionService.hero.title}
@@ -167,7 +167,7 @@ export default function ConstructionService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -214,69 +214,69 @@ export default function ConstructionService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
-              Our Construction Services
+              {t.servicesTitle || "Our Construction Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Expert construction and renovation services for residential and commercial projects
+              {t.constructionService.overview.description}
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-clentra-accent to-clentra-navy mx-auto mt-6 rounded-full"></div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
-                title: "Construction Work Helpers", 
-                description: "Skilled construction assistants and laborers for all types of building projects with expert craftsmanship", 
+                title: t.constructionService.serviceCards.constructionWorkHelpers.title, 
+                description: t.constructionService.serviceCards.constructionWorkHelpers.description, 
                 route: "/services/construction-work-helpers",
                 image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Expert Crew",
+                badge: t.constructionService.serviceCards.constructionWorkHelpers.badge,
                 icon: "👷‍♂️"
               },
               { 
-                title: "Renovations", 
-                description: "Complete home and office renovation services with modern design solutions and premium finishes", 
+                title: t.constructionService.serviceCards.renovations.title, 
+                description: t.constructionService.serviceCards.renovations.description, 
                 route: "/services/renovations",
                 image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Complete Transform",
+                badge: t.constructionService.serviceCards.renovations.badge,
                 icon: "🏠"
               },
               { 
-                title: "Bathroom Remodel", 
-                description: "Transform your bathroom with luxury fixtures, contemporary design, and spa-like experiences", 
+                title: t.constructionService.serviceCards.bathroomRemodel.title, 
+                description: t.constructionService.serviceCards.bathroomRemodel.description, 
                 route: "/services/bathroom-remodel",
                 image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Luxury Design",
+                badge: t.constructionService.serviceCards.bathroomRemodel.badge,
                 icon: "🛁"
               },
               { 
-                title: "Kitchen Renovation", 
-                description: "Custom kitchen design and renovation with premium appliances, smart storage, and elegant finishes", 
+                title: t.constructionService.serviceCards.kitchenRenovation.title, 
+                description: t.constructionService.serviceCards.kitchenRenovation.description, 
                 route: "/services/kitchen-renovation",
                 image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Premium Quality",
+                badge: t.constructionService.serviceCards.kitchenRenovation.badge,
                 icon: "🍳"
               },
               { 
-                title: "Painting", 
-                description: "Professional interior and exterior painting services with premium materials and perfect finishes", 
+                title: t.constructionService.serviceCards.painting.title, 
+                description: t.constructionService.serviceCards.painting.description, 
                 route: "/services/painting",
                 image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Artistic Touch",
+                badge: t.constructionService.serviceCards.painting.badge,
                 icon: "🎨"
               },
               { 
-                title: "Tiling", 
-                description: "Expert ceramic, porcelain, stone, and luxury tile installation for floors, walls, and specialty areas", 
+                title: t.constructionService.serviceCards.tiling.title, 
+                description: t.constructionService.serviceCards.tiling.description, 
                 route: "/services/tiling",
                 image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Precision Work",
+                badge: t.constructionService.serviceCards.tiling.badge,
                 icon: "🔳"
               },
               { 
-                title: "Others on Request", 
-                description: "Custom construction services including electrical, plumbing, carpentry, and specialty contractor work", 
+                title: t.constructionService.serviceCards.othersOnRequest.title, 
+                description: t.constructionService.serviceCards.othersOnRequest.description, 
                 route: "/services/construction-others",
                 image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Custom Solutions",
+                badge: t.constructionService.serviceCards.othersOnRequest.badge,
                 icon: "🔧"
               }
             ].map((service, index) => (
@@ -327,11 +327,11 @@ export default function ConstructionService() {
                     </div>
                     <div className="flex items-center gap-1">
                       <Clock className="w-4 h-4" />
-                      <span>Fast Service</span>
+                      <span>{t.constructionService.features.onTime.title}</span>
                     </div>
                     <div className="flex items-center gap-1">
                       <Shield className="w-4 h-4" />
-                      <span>Insured</span>
+                      <span>{t.constructionService.features.licensed.title}</span>
                     </div>
                   </div>
 
@@ -340,7 +340,7 @@ export default function ConstructionService() {
                     <Button className="w-full bg-gradient-to-r from-clentra-accent to-clentra-navy text-white hover:from-clentra-navy hover:to-clentra-accent font-semibold py-4 rounded-2xl transition-all duration-500 shadow-lg hover:shadow-xl group-hover:scale-105" data-testid={`button-learn-more-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                       <span className="flex items-center justify-center gap-2">
                         <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
-                        Explore Service
+                        {t.learnMore}
                       </span>
                     </Button>
                   </Link>
@@ -367,10 +367,10 @@ export default function ConstructionService() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { step: "01", title: "Consultation", description: "Free consultation and project assessment" },
-              { step: "02", title: "Planning", description: "Detailed planning and design phase" },
-              { step: "03", title: "Construction", description: "Professional construction execution" },
-              { step: "04", title: "Completion", description: "Final inspection and project handover" }
+              { step: t.constructionService.process.steps.consultation.step, title: t.constructionService.process.steps.consultation.title, description: t.constructionService.process.steps.consultation.description },
+              { step: t.constructionService.process.steps.planning.step, title: t.constructionService.process.steps.planning.title, description: t.constructionService.process.steps.planning.description },
+              { step: t.constructionService.process.steps.construction.step, title: t.constructionService.process.steps.construction.title, description: t.constructionService.process.steps.construction.description },
+              { step: t.constructionService.process.steps.completion.step, title: t.constructionService.process.steps.completion.title, description: t.constructionService.process.steps.completion.description }
             ].map((phase, index) => (
               <div key={index} className="text-center">
                 <Card className="p-6 hover:shadow-xl transition-shadow">
@@ -390,9 +390,9 @@ export default function ConstructionService() {
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             {t.constructionService.cta.title}
           </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            {t.constructionService.cta.description}
-          </p>
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+              {t.constructionService.cta.description}
+            </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3">
@@ -400,7 +400,7 @@ export default function ConstructionService() {
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3">
-              Call Now: +31 20 123 4567
+                {t.urgentService.callNow}: {t.contactInfo.phone}
             </Button>
           </div>
         </div>

@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
 export default function MovingService() {
-  const { t } = useLanguage();
+  const { t, currentLanguage } = useLanguage();
 
   const movingServices = [
     "Residential Moving",
@@ -84,7 +84,7 @@ export default function MovingService() {
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="bg-white/20 text-white border-white/30 mb-6">
               <Truck className="h-4 w-4 mr-2" />
-              Professional Moving Services
+              {t.movingService?.hero?.badge || "Professional Moving Services"}
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               {t.moving.title}
@@ -151,7 +151,7 @@ export default function MovingService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                 <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -163,57 +163,57 @@ export default function MovingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
             <h2 className="text-5xl font-bold text-clentra-navy mb-6 tracking-tight">
-              Our Moving Services
+              {t.servicesTitle || "Our Moving Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Comprehensive moving solutions for all your relocation needs
+              {t.movingService?.overview?.description || "Comprehensive moving solutions for all your relocation needs"}
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-orange-500 to-red-500 mx-auto mt-6 rounded-full"></div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {[
               { 
-                title: "Local Residential Moves", 
-                description: "Professional local home moving services with careful handling, prompt delivery, and stress-free experience", 
+                title: currentLanguage === 'nl' ? "Lokale Woningverhuizingen" : "Local Residential Moves", 
+                description: currentLanguage === 'nl' ? "Professionele lokale woningverhuisservices met zorgvuldige behandeling, snelle levering en stressvrije ervaring" : "Professional local home moving services with careful handling, prompt delivery, and stress-free experience", 
                 route: "/services/local-residential-moves",
                 image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Local Expert",
+                badge: currentLanguage === 'nl' ? "Lokale Expert" : "Local Expert",
                 icon: "🏡",
                 color: "from-blue-500 to-cyan-500"
               },
               { 
-                title: "Office / Business Relocations", 
-                description: "Commercial relocation services with minimal downtime, business continuity, and professional coordination", 
+                title: currentLanguage === 'nl' ? "Kantoor / Bedrijfsverhuizingen" : "Office / Business Relocations", 
+                description: currentLanguage === 'nl' ? "Commerciële verhuisservices met minimale downtime, bedrijfscontinuïteit en professionele coördinatie" : "Commercial relocation services with minimal downtime, business continuity, and professional coordination", 
                 route: "/services/office-business-relocations",
                 image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Business Focus",
+                badge: currentLanguage === 'nl' ? "Bedrijfsfocus" : "Business Focus",
                 icon: "🏢",
                 color: "from-indigo-500 to-purple-500"
               },
               { 
-                title: "Student Moves", 
-                description: "Affordable and efficient moving services designed specifically for students with flexible scheduling options", 
+                title: currentLanguage === 'nl' ? "Studentenverhuizingen" : "Student Moves", 
+                description: currentLanguage === 'nl' ? "Betaalbare en efficiënte verhuisservices specifiek ontworpen voor studenten met flexibele planningsopties" : "Affordable and efficient moving services designed specifically for students with flexible scheduling options", 
                 route: "/services/student-moves",
                 image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Student Friendly",
+                badge: currentLanguage === 'nl' ? "Studentvriendelijk" : "Student Friendly",
                 icon: "🎓",
                 color: "from-green-500 to-emerald-500"
               },
               { 
-                title: "Senior Relocation / Assisted Moves", 
-                description: "Compassionate moving assistance and specialized care for senior relocations with extra attention and support", 
+                title: currentLanguage === 'nl' ? "Seniorenverhuizing / Begeleide Verhuizingen" : "Senior Relocation / Assisted Moves", 
+                description: currentLanguage === 'nl' ? "Compassievolle verhuishulp en gespecialiseerde zorg voor seniorenverhuizingen met extra aandacht en ondersteuning" : "Compassionate moving assistance and specialized care for senior relocations with extra attention and support", 
                 route: "/services/senior-relocation-assisted-moves",
                 image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Care Focused",
+                badge: currentLanguage === 'nl' ? "Zorggericht" : "Care Focused",
                 icon: "👴",
                 color: "from-pink-500 to-rose-500"
               },
               { 
-                title: "Packing, Furniture Disassembly & Reassembly", 
-                description: "Complete packing and furniture services with professional handling, secure transport, and expert setup", 
+                title: currentLanguage === 'nl' ? "Inpakken, Meubel Demontage & Herassemblage" : "Packing, Furniture Disassembly & Reassembly", 
+                description: currentLanguage === 'nl' ? "Complete inpak- en meubelservices met professionele behandeling, veilig transport en deskundige setup" : "Complete packing and furniture services with professional handling, secure transport, and expert setup", 
                 route: "/services/packing-furniture-services",
                 image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&h=400&q=90",
-                badge: "Full Service",
+                badge: currentLanguage === 'nl' ? "Volledige Service" : "Full Service",
                 icon: "📦",
                 color: "from-amber-500 to-orange-500"
               }
@@ -283,7 +283,7 @@ export default function MovingService() {
                     <Button className={`w-full bg-gradient-to-r ${service.color} text-white hover:shadow-2xl font-bold py-4 rounded-2xl transition-all duration-500 group-hover:scale-105 relative overflow-hidden`} data-testid={`button-learn-more-${service.title.toLowerCase().replace(/[\s\/&]/g, '-')}`}>
                       <span className="flex items-center justify-center gap-2 relative z-10">
                         <Truck className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
-                        Get Moving Quote
+                         {currentLanguage === 'nl' ? "Verhuis Offerte Aanvragen" : (t.freeMovingQuote || t.movingService?.cta?.getQuote || t.commonButtons?.requestQuote || "Get Moving Quote")}
                         <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                       </span>
                       {/* Moving Light Effect */}
@@ -344,18 +344,38 @@ export default function MovingService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              {t.movingProcess || "Our Moving Process"}
+              {currentLanguage === 'nl' ? "Ons Verhuisproces" : (t.movingProcess || "Our Moving Process")}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              {t.movingProcessDesc || "Simple, organized, and stress-free moving process from start to finish"}
+              {currentLanguage === 'nl' ? "We volgen een systematische aanpak om ervoor te zorgen dat uw verhuizing stressvrij en efficiënt is" : (t.movingProcessDesc || "Simple, organized, and stress-free moving process from start to finish")}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
-              { step: "01", icon: Home, title: t.assessment || "Assessment", description: t.assessmentDesc || "Free in-home estimate and planning" },
-              { step: "02", icon: Package, title: t.packing || "Packing", description: t.packingDesc || "Professional packing and preparation" },
-              { step: "03", icon: Truck, title: "Moving", description: t.movingDesc || "Safe transport to your new location" },
-              { step: "04", icon: Check, title: t.setup || "Setup", description: t.setupDesc || "Unpacking and furniture placement" }
+              { 
+                step: "01", 
+                icon: Home, 
+                title: currentLanguage === 'nl' ? "Beoordeling" : (t.assessment || "Assessment"), 
+                description: currentLanguage === 'nl' ? "Gratis thuisinschatting en planning" : (t.assessmentDesc || "Free in-home estimate and planning") 
+              },
+              { 
+                step: "02", 
+                icon: Package, 
+                title: currentLanguage === 'nl' ? "Inpakken" : (t.packing || "Packing"), 
+                description: currentLanguage === 'nl' ? "Professioneel inpakken en voorbereiding" : (t.packingDesc || "Professional packing and preparation") 
+              },
+              { 
+                step: "03", 
+                icon: Truck, 
+                title: currentLanguage === 'nl' ? "Verhuizen" : "Moving", 
+                description: currentLanguage === 'nl' ? "Veilig transport naar uw nieuwe locatie" : (t.movingDesc || "Safe transport to your new location") 
+              },
+              { 
+                step: "04", 
+                icon: Check, 
+                title: currentLanguage === 'nl' ? "Setup" : (t.setup || "Setup"), 
+                description: currentLanguage === 'nl' ? "Uitpakken en meubelplaatsing" : (t.setupDesc || "Unpacking and furniture placement") 
+              }
             ].map((phase, index) => (
               <div key={index} className="text-center">
                 <Card className="p-6 hover:shadow-xl transition-shadow">

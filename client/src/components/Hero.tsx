@@ -1,15 +1,21 @@
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/hooks/useLanguage";
+import { useLocation } from "wouter";
 import { ArrowRight, Building2, Sparkles, Home, Truck } from "lucide-react";
 
 export default function Hero() {
   const { t } = useLanguage();
+  const [, setLocation] = useLocation();
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
+  };
+
+  const navigateToContact = () => {
+    setLocation("/contact");
   };
 
   return (
@@ -40,7 +46,7 @@ export default function Hero() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
               <Button
-                onClick={() => scrollToSection("contact")}
+                onClick={navigateToContact}
                 variant="outline"
                 size="lg"
                 className="btn-secondary px-8 py-4 text-lg"

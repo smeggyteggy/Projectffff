@@ -46,7 +46,7 @@ export default function About() {
         <div className="text-center mb-12">
           <h3 className="text-3xl font-bold text-clentra-navy mb-8 flex items-center justify-center gap-2">
             <span className="text-green-500">✅</span>
-            Why Choose Clentra?
+            {t.homePage.whyChoose.title}
           </h3>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">

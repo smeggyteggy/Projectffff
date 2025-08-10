@@ -44,24 +44,24 @@ export default function OfficeBusinessRelocationsService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Commercial Moving
+              {t.officeBusinessRelocationsService?.hero?.badge || "Commercial Moving"}
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Office & Business Relocations
+              {t.officeBusinessRelocationsService?.hero?.title || "Office & Business Relocations"}
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Commercial relocation services with minimal downtime and professional handling of business assets
+              {t.officeBusinessRelocationsService?.hero?.subtitle || "Commercial relocation services with minimal downtime and professional handling of business assets"}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
                   <Building2 className="h-5 w-5 mr-2" />
-                  Get Quote
+                  {t.getQuote}
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.commonButtons?.callNow || "Call Now"}</span>
               </Button>
             </div>
           </div>
@@ -74,10 +74,10 @@ export default function OfficeBusinessRelocationsService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Professional Business Relocations
+                {t.officeBusinessRelocationsService?.overview?.title || "Professional Business Relocations"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Keep your business moving with our specialized commercial relocation services. We understand the importance of minimal downtime and secure handling of business assets.
+                {t.officeBusinessRelocationsService?.overview?.description || "Keep your business moving with our specialized commercial relocation services. We understand the importance of minimal downtime and secure handling of business assets."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {businessServices.map((service, index) => (
@@ -104,10 +104,10 @@ export default function OfficeBusinessRelocationsService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Business Relocation Services?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Business Relocation Services?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Commercial expertise, secure handling, and efficient planning to minimize business disruption
+              {t.features?.excellence?.description || "Commercial expertise, secure handling, and efficient planning to minimize business disruption"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -130,10 +130,10 @@ export default function OfficeBusinessRelocationsService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Planning a Business Move?
+            {t.officeBusinessRelocationsService?.cta?.title || t.readyToStart || "Planning a Business Move?"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for professional business relocation services that minimize downtime and protect your assets.
+            {t.officeBusinessRelocationsService?.cta?.description || t.contactForQuote || "Contact us today for professional business relocation services that minimize downtime and protect your assets."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
@@ -142,7 +142,7 @@ export default function OfficeBusinessRelocationsService() {
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              Call Now: +31 20 123 4567
+              {t.urgentService?.callNow}: {t.contactInfo?.phone}
             </Button>
           </div>
         </div>

@@ -45,24 +45,24 @@ export default function OfficeCleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-clentra-accent text-white px-4 py-2 text-sm font-semibold">
-              Commercial Office Cleaning
+              {t.officeCleaningService?.hero?.badge || "Commercial Office Cleaning"}
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Office Cleaning Services
+              {t.officeCleaningService?.hero?.title || "Office Cleaning Services"}
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Professional office cleaning services to maintain a healthy and productive workplace environment
+              {t.officeCleaningService?.hero?.subtitle || "Professional office cleaning services to maintain a healthy and productive workplace environment"}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-4 font-semibold" data-testid="button-get-quote">
                   <Building2 className="h-5 w-5 mr-2 text-white" />
-                  <span className="text-white">Get Quote</span>
+                  <span className="text-white">{t.getQuote}</span>
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold" data-testid="button-call-now">
                 <Phone className="h-5 w-5 mr-2 text-white" />
-                <span className="text-white font-semibold">Call Now</span>
+                <span className="text-white font-semibold">{t.commonButtons?.callNow || "Call Now"}</span>
               </Button>
             </div>
           </div>
@@ -75,10 +75,10 @@ export default function OfficeCleaningService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Professional Office Cleaning
+                {t.officeCleaningService?.overview?.title || "Professional Office Cleaning"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Maintain a clean, healthy, and professional workspace with our comprehensive office cleaning services designed for modern businesses.
+                {t.officeCleaningService?.overview?.description || "Maintain a clean, healthy, and professional workspace with our comprehensive office cleaning services designed for modern businesses."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {officeServices.map((service, index) => (
@@ -105,10 +105,10 @@ export default function OfficeCleaningService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Office Cleaning Services?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Office Cleaning Services?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional standards, flexible scheduling, and expert care for your business environment
+              {t.features?.excellence?.description || "Professional standards, flexible scheduling, and expert care for your business environment"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -131,19 +131,19 @@ export default function OfficeCleaningService() {
       <section className="py-16 bg-clentra-navy">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready for a Professional Workspace?
+            {t.servicesPage?.cta?.title || t.readyToStart || "Ready for a Professional Workspace?"}
           </h2>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-            Contact us today for reliable office cleaning services that maintain your professional environment.
+            {t.servicesPage?.cta?.description || t.contactForQuote || "Contact us today for reliable office cleaning services that maintain your professional environment."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-clentra-accent text-white hover:bg-clentra-accent/90 px-8 py-3" data-testid="button-contact-us">
-                <span className="text-white">Get Quote</span>
+                <span className="text-white">{t.getQuote}</span>
               </Button>
             </Link>
             <Button size="lg" variant="outline" className="btn-secondary px-8 py-3" data-testid="button-call-now-cta">
-              <span className="text-white">Call Now: +31 20 123 4567</span>
+              <span className="text-white">{t.urgentService?.callNow}: {t.contactInfo?.phone}</span>
             </Button>
           </div>
         </div>

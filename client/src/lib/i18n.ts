@@ -110,6 +110,8 @@ export interface TranslationStrings {
   contactTitle: string;
   contactSubtitle: string;
   contactDescription: string;
+  
+
 
   form: {
     firstName: string;
@@ -149,6 +151,7 @@ export interface TranslationStrings {
     title: string;
     description: string;
     callNow: string;
+    emailUs: string;
   };
 
   // Missing translation keys
@@ -192,10 +195,122 @@ export interface TranslationStrings {
       badge: string;
       title: string;
       subtitle: string;
+      getQuote: string;
+      callNow: string;
     };
     overview: {
       title: string;
       description: string;
+      specializedServices: string;
+      kitchenRenovation: string;
+      bathroomRemodel: string;
+      getStarted: string;
+      learnMore: string;
+    };
+    services: string[];
+    projectGallery: {
+      modernKitchen: {
+        title: string;
+        description: string;
+      };
+      bathroomRemodel: {
+        title: string;
+        description: string;
+      };
+      homeExtension: {
+        title: string;
+        description: string;
+      };
+      commercialProject: {
+        title: string;
+        description: string;
+      };
+    };
+    features: {
+      licensed: {
+        title: string;
+        description: string;
+      };
+      quality: {
+        title: string;
+        description: string;
+      };
+      onTime: {
+        title: string;
+        description: string;
+      };
+      expertTeam: {
+        title: string;
+        description: string;
+      };
+    };
+    process: {
+      title: string;
+      subtitle: string;
+      steps: {
+        consultation: {
+          step: string;
+          title: string;
+          description: string;
+        };
+        planning: {
+          step: string;
+          title: string;
+          description: string;
+        };
+        construction: {
+          step: string;
+          title: string;
+          description: string;
+        };
+        completion: {
+          step: string;
+          title: string;
+          description: string;
+        };
+      };
+    };
+    cta: {
+      title: string;
+      description: string;
+      getQuote: string;
+    };
+    serviceCards: {
+      constructionWorkHelpers: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      renovations: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      bathroomRemodel: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      kitchenRenovation: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      painting: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      tiling: {
+        title: string;
+        description: string;
+        badge: string;
+      };
+      othersOnRequest: {
+        title: string;
+        description: string;
+        badge: string;
+      };
     };
   };
 
@@ -567,6 +682,87 @@ export interface TranslationStrings {
       description: string;
       startProject: string;
       viewServices: string;
+    };
+  };
+
+  // About Page
+  aboutPage: {
+    title: string;
+    subtitle: string;
+    experience: string;
+    badges: {
+      certified: string;
+      insured: string;
+      rated: string;
+    };
+    story: {
+      title: string;
+      paragraph1: string;
+      paragraph2: string;
+      paragraph3: string;
+      cta: string;
+    };
+    achievements: {
+      title: string;
+      subtitle: string;
+      satisfaction: string;
+    };
+    values: {
+      title: string;
+      subtitle: string;
+      excellence: {
+        title: string;
+        description: string;
+      };
+      reliability: {
+        title: string;
+        description: string;
+      };
+      customer: {
+        title: string;
+        description: string;
+      };
+      innovation: {
+        title: string;
+        description: string;
+      };
+    };
+    team: {
+      title: string;
+      subtitle: string;
+      founder: {
+        role: string;
+        description: string;
+      };
+      operations: {
+        role: string;
+        description: string;
+      };
+      construction: {
+        role: string;
+        description: string;
+      };
+    };
+    cta: {
+      title: string;
+      description: string;
+      services: string;
+    };
+    whyChoose: {
+      title: string;
+      subtitle: string;
+      licensed: {
+        title: string;
+        description: string;
+      };
+      expertTeam: {
+        title: string;
+        description: string;
+      };
+      qualityGuarantee: {
+        title: string;
+        description: string;
+      };
     };
   };
 
@@ -1620,6 +1816,8 @@ export const translations: Record<string, TranslationStrings> = {
     servicesTitle: "Our Professional Services",
     servicesSubtitle: "Comprehensive solutions across four key sectors, delivered with expertise and reliability you can trust.",
     learnMore: "Learn More",
+    
+
 
     construction: {
       title: "Construction",
@@ -1661,6 +1859,87 @@ export const translations: Record<string, TranslationStrings> = {
         title: "Trusted & Reliable",
         description: "Fully insured and bonded with a proven track record of reliability and customer satisfaction throughout the Netherlands."
       },
+    },
+
+    // About Page
+    aboutPage: {
+      title: "About Clentra B.V.",
+      subtitle: "Your trusted Dutch multiservice contractor with a commitment to excellence, reliability, and customer satisfaction.",
+      experience: "Years of Experience",
+      badges: {
+        certified: "Certified Professional",
+        insured: "Fully Insured",
+        rated: "5-Star Rated"
+      },
+      story: {
+        title: "Our Story",
+        paragraph1: "Founded in the heart of Amsterdam, Clentra B.V. was born from a simple vision: to provide comprehensive, reliable services that meet all of our clients' needs under one roof. What started as a small team of dedicated professionals has grown into a trusted multiservice contractor serving clients throughout the Netherlands.",
+        paragraph2: "Our journey began with construction services, but we quickly recognized the need for integrated solutions. Today, we offer construction, cleaning, landscaping, and moving services, all delivered with the same commitment to quality and customer satisfaction that has defined us from the beginning.",
+        paragraph3: "With over 500 completed projects and 200+ satisfied clients, we've built our reputation on trust, quality, and reliability. Every member of our team shares our commitment to excellence, ensuring that every project, regardless of size, receives the attention and expertise it deserves.",
+        cta: "Work With Us"
+      },
+      achievements: {
+        title: "Our Achievements",
+        subtitle: "Numbers that speak to our commitment to excellence and customer satisfaction.",
+        satisfaction: "Customer Satisfaction"
+      },
+      values: {
+        title: "Our Core Values",
+        subtitle: "The principles that guide every aspect of our work and define who we are as a company.",
+        excellence: {
+          title: "Professional Excellence",
+          description: "We maintain the highest standards in every project, using quality materials and proven techniques."
+        },
+        reliability: {
+          title: "Trust & Reliability",
+          description: "Our clients count on us to deliver on time, within budget, and according to their exact specifications."
+        },
+        customer: {
+          title: "Customer Focus",
+          description: "Every decision we make is focused on delivering exceptional value and service to our customers."
+        },
+        innovation: {
+          title: "Innovation",
+          description: "We embrace new technologies and methods to deliver better, more efficient solutions."
+        }
+      },
+      team: {
+        title: "Meet Our Team",
+        subtitle: "The experienced professionals who make Clentra B.V. your trusted partner for all your service needs.",
+        founder: {
+          role: "Founder & CEO",
+          description: "With over 15 years of industry experience, Jan leads our team with a vision for excellence and customer satisfaction."
+        },
+        operations: {
+          role: "Operations Manager",
+          description: "Maria ensures smooth operations across all our services, maintaining quality and efficiency."
+        },
+        construction: {
+          role: "Construction Manager",
+          description: "Pieter brings 20+ years of construction expertise and leads our construction and renovation projects."
+        }
+      },
+      cta: {
+        title: "Ready to Work Together?",
+        description: "Join the 200+ satisfied clients who trust Clentra B.V. for their service needs.",
+        services: "View Services"
+      },
+      whyChoose: {
+        title: "Why Choose Clentra B.V.?",
+        subtitle: "We are your trusted partner for comprehensive multiservice solutions across the Netherlands",
+        licensed: {
+          title: "Licensed & Insured",
+          description: "Fully licensed contractor with comprehensive insurance coverage for complete peace of mind"
+        },
+        expertTeam: {
+          title: "Expert Team",
+          description: "Skilled professionals with years of experience in construction, cleaning, landscaping, and moving services"
+        },
+        qualityGuarantee: {
+          title: "Quality Guarantee",
+          description: "100% satisfaction guarantee on all our services with transparent pricing and reliable delivery"
+        }
+      }
     },
 
     // Home Page Sections
@@ -1732,40 +2011,7 @@ export const translations: Record<string, TranslationStrings> = {
       }
     },
 
-    // Contact Page Sections
-    contactPage: {
-      contactMethods: {
-        callUs: {
-          title: "Call Us Now",
-          subtitle: "Speak directly with our team",
-          phone: "+31 (6) 86131907"
-        },
-        emailUs: {
-          title: "Email Us",
-          subtitle: "Send us your project details",
-          email: "info@clentra.nl"
-        },
-        location: {
-          title: "Our Location",
-          subtitle: "Visit our office or service area",
-          address: "Operetteweg 21R, 1323 VK, Almere"
-        }
-      },
-      whyChoose: {
-        title: "Why Choose Clentra Complete Section",
-        subtitle: "Your reliable partner for all multiservice needs",
-        features: {
-          licensed: "Licensed & Insured",
-          rated: "5-Star Rated",
-          experienced: "10+ Years Experience",
-          guarantee: "100% Satisfaction Guarantee"
-        }
-      },
-      professionalServices: {
-        title: "Our Professional Services",
-        subtitle: "Comprehensive solutions across four key sectors"
-      }
-    },
+
 
     // Main Service Category Translations
     cleaningService: {
@@ -1784,11 +2030,203 @@ export const translations: Record<string, TranslationStrings> = {
       hero: {
         badge: "Professional Construction Services",
         title: "Construction Services", 
-        subtitle: "Complete construction and renovation solutions for residential and commercial projects across the Netherlands."
+        subtitle: "Complete construction and renovation solutions for residential and commercial projects across the Netherlands.",
+        getQuote: "Get Free Quote",
+        callNow: "Call Now"
       },
       overview: {
         title: "Quality Construction Solutions",
         description: "From kitchen renovations to complete home remodeling, we deliver high-quality construction services with expert craftsmanship and attention to detail."
+      },
+      services: [
+        "Kitchen Renovations",
+        "Bathroom Remodeling", 
+        "Home Extensions",
+        "Roofing & Repairs",
+        "Flooring Installation",
+        "Interior Painting",
+        "Electrical Work",
+        "Plumbing Services"
+      ],
+      projectGallery: {
+        modernKitchen: {
+          title: "Modern Kitchen Renovation",
+          description: "Complete kitchen transformation with modern appliances"
+        },
+        bathroomRemodel: {
+          title: "Bathroom Remodel",
+          description: "Luxury bathroom renovation with premium fixtures"
+        },
+        homeExtension: {
+          title: "Home Extension",
+          description: "Beautiful home extension adding extra living space"
+        },
+        commercialProject: {
+          title: "Commercial Project",
+          description: "Professional office renovation project"
+        }
+      },
+      features: {
+        licensed: {
+          title: "Licensed & Insured",
+          description: "Fully licensed contractors with comprehensive insurance coverage"
+        },
+        quality: {
+          title: "Quality Guaranteed",
+          description: "We stand behind our work with a satisfaction guarantee"
+        },
+        onTime: {
+          title: "On-Time Completion",
+          description: "Projects completed on schedule and within budget"
+        },
+        expertTeam: {
+          title: "Expert Team",
+          description: "Skilled craftsmen with years of experience"
+        }
+      },
+      process: {
+        title: "Our Professional Services",
+        subtitle: "Our streamlined process ensures quality results from start to finish",
+        steps: {
+          consultation: {
+            step: "01",
+            title: "Consultation",
+            description: "Free consultation and project assessment"
+          },
+          planning: {
+            step: "02", 
+            title: "Planning",
+            description: "Detailed planning and design phase"
+          },
+          construction: {
+            step: "03",
+            title: "Construction", 
+            description: "Professional construction execution"
+          },
+          completion: {
+            step: "04",
+            title: "Completion",
+            description: "Final inspection and project handover"
+          }
+        }
+      },
+      cta: {
+        title: "Ready to Start Your Construction Project?",
+        description: "Get a free consultation and quote for your construction needs",
+        getQuote: "Get Free Quote"
+      }
+    },
+
+    // Cleaning service detail pages (NL)
+    glassWashingService: {
+      hero: {
+        badge: "Kristalhelder",
+        title: "Glaswassen",
+        subtitle: "Kristalheldere ramen en glasoppervlakken met streeploze, professionele resultaten."
+      },
+      overview: {
+        title: "Glas- en Ramenreiniging",
+        description: "Kristalheldere ramen en glasoppervlakken met streeploze professionele resultaten en milieuvriendelijke oplossingen."
+      }
+    },
+
+    solarPanelCleaningService: {
+      hero: {
+        badge: "Zonnepanelen Onderhoud",
+        title: "Zonnepaneelreiniging",
+        subtitle: "Maximaliseer de efficiëntie van uw zonnepanelen met professionele, veilige reiniging."
+      },
+      overview: {
+        title: "Reiniging van Zonnepanelen",
+        description: "Gespecialiseerde, milieuvriendelijke reiniging om maximale energieopbrengst en prestaties te behouden."
+      }
+    },
+    disinfectingService: {
+      hero: {
+        badge: "Gezondheid Eerst",
+        title: "Desinfectie",
+        subtitle: "Professionele desinfectie en sanering voor optimale gezondheid en veiligheid."
+      },
+      overview: {
+        title: "Professionele Desinfectie",
+        description: "Geavanceerde desinfectie en sanering voor een veilige, hygiënische omgeving."
+      }
+    },
+    glassWashingService: {
+      hero: {
+        badge: "Kristalhelder",
+        title: "Glaswassen",
+        subtitle: "Kristalheldere ramen en glasoppervlakken met streeploze, professionele resultaten."
+      },
+      overview: {
+        title: "Glas- en Ramenreiniging",
+        description: "Kristalheldere ramen en glasoppervlakken met streeploze professionele resultaten en milieuvriendelijke oplossingen."
+      }
+    },
+    solarPanelCleaningService: {
+      hero: {
+        badge: "Zonnepanelen Onderhoud",
+        title: "Zonnepaneelreiniging",
+        subtitle: "Maximaliseer de efficiëntie van uw zonnepanelen met professionele, veilige reiniging."
+      },
+      overview: {
+        title: "Reiniging van Zonnepanelen",
+        description: "Gespecialiseerde milieuvriendelijke reiniging om maximale zonnepaneel efficiëntie en optimale energieprestaties te behouden."
+      }
+    },
+    housekeepingService: {
+      hero: {
+        badge: "Thuiszorg",
+        title: "Huishoudelijke Hulp",
+        subtitle: "Regelmatige huishoudelijke ondersteuning en onderhoud, afgestemd op uw gezin."
+      },
+      overview: {
+        title: "Huishoudelijke Diensten",
+        description: "Regelmatige, uitgebreide huishoudelijke hulp en onderhoud voor drukke gezinnen en professionals."
+      }
+    },
+    schoolCleaningService: {
+      hero: {
+        badge: "Onderwijsfocus",
+        title: "Schoolreiniging",
+        subtitle: "Gespecialiseerde schoonmaak en onderhoud voor onderwijsinstellingen en veilige leeromgevingen."
+      },
+      overview: {
+        title: "Schoonmaak van Scholen",
+        description: "Gespecialiseerde schoonmaak en onderhoud voor onderwijsfaciliteiten en veilige leeromgevingen voor studenten."
+      }
+    },
+    floorCleaningService: {
+      hero: {
+        badge: "Oppervlakte-expert",
+        title: "Vloerreiniging",
+        subtitle: "Specialistische vloerreiniging, polijsten en onderhoud voor alle vloertypen."
+      },
+      overview: {
+        title: "Professionele Vloerreiniging",
+        description: "Professionele vloerreiniging, polijsten en onderhoud voor alle oppervlaktetypen, materialen en commerciële ruimtes."
+      }
+    },
+    moveInOutCleaningService: {
+      hero: {
+        badge: "Frisse Start",
+        title: "Verhuis Schoonmaak",
+        subtitle: "Grondige schoonmaak voor in- en uitverhuissituaties voor een naadloze overdracht."
+      },
+      overview: {
+        title: "In-/Uit Verhuis Schoonmaak",
+        description: "Uitgebreide grondige schoonmaak voor een vlekkeloze woningoverdracht en een frisse start."
+      }
+    },
+    cleaningOthersService: {
+      hero: {
+        badge: "Maatwerk Oplossingen",
+        title: "Anderen op Aanvraag",
+        subtitle: "Aangepaste gespecialiseerde schoonmaakdiensten voor unieke vereisten."
+      },
+      overview: {
+        title: "Specialistische Diensten",
+        description: "Aangepaste schoonmaakdiensten op maat van uw specifieke wensen en uitdagingen."
       }
     },
 
@@ -1877,7 +2315,8 @@ export const translations: Record<string, TranslationStrings> = {
     urgentService: {
       title: "Need Immediate Service?",
       description: "For urgent requests or emergency services, call us directly. We're here to help!",
-      callNow: "Call Now"
+      callNow: "Call Now",
+      emailUs: "Email Us"
     },
 
     companyDescription: "Clentra B.V. is your trusted Dutch multiservice contractor, delivering premium solutions across construction, cleaning, landscaping, and relocation services. Professional, reliable, and comprehensive.",
@@ -2340,12 +2779,55 @@ export const translations: Record<string, TranslationStrings> = {
       },
       process: {
         title: "Our Construction Process",
-        subtitle: "From initial consultation to project completion, we follow a proven process to ensure exceptional results."
+        subtitle: "From initial consultation to project completion, we follow a proven process to ensure exceptional results.",
+        steps: {
+          consultation: { step: "01", title: "Consultation", description: "Free consultation and project assessment" },
+          planning: { step: "02", title: "Planning", description: "Detailed planning and design phase" },
+          construction: { step: "03", title: "Construction", description: "Professional construction execution" },
+          completion: { step: "04", title: "Completion", description: "Final inspection and project handover" }
+        }
       },
       cta: {
         title: "Ready to Start Your Construction Project?",
         description: "Contact us today for a free consultation and detailed quote for your construction needs.",
         getQuote: "Get Free Construction Quote"
+      },
+      serviceCards: {
+        constructionWorkHelpers: {
+          title: "Construction Work Helpers",
+          description: "Skilled construction assistants and laborers for all types of building projects with expert craftsmanship",
+          badge: "Expert Crew"
+        },
+        renovations: {
+          title: "Renovations",
+          description: "Complete home and office renovation services with modern design solutions and premium finishes",
+          badge: "Complete Transform"
+        },
+        bathroomRemodel: {
+          title: "Bathroom Remodel",
+          description: "Transform your bathroom with luxury fixtures, contemporary design, and spa-like experiences",
+          badge: "Luxury Design"
+        },
+        kitchenRenovation: {
+          title: "Kitchen Renovation",
+          description: "Custom kitchen design and renovation with premium appliances, smart storage, and elegant finishes",
+          badge: "Premium Quality"
+        },
+        painting: {
+          title: "Painting",
+          description: "Professional interior and exterior painting services with premium materials and perfect finishes",
+          badge: "Artistic Touch"
+        },
+        tiling: {
+          title: "Tiling",
+          description: "Expert ceramic, porcelain, stone, and luxury tile installation for floors, walls, and specialty areas",
+          badge: "Precision Work"
+        },
+        othersOnRequest: {
+          title: "Others on Request",
+          description: "Custom construction services including electrical, plumbing, carpentry, and specialty contractor work",
+          badge: "Custom Solutions"
+        }
       }
     },
 
@@ -3084,50 +3566,13 @@ export const translations: Record<string, TranslationStrings> = {
       hero: {
         badge: "Professional Window Cleaning",
         title: "Glass & Window Washing",
-        subtitle: "Crystal-clear windows and glass surfaces with professional cleaning techniques. Residential and commercial glass cleaning services.",
+        subtitle: "Crystal-clear windows and glass surfaces with professional cleaning techniques.",
         getQuote: "Get Window Quote",
         callNow: "Call Now"
       },
       overview: {
         title: "Crystal Clear Results",
-        description: "Achieve spotless, streak-free windows and glass surfaces with our professional glass cleaning services for homes and businesses."
-      },
-      services: [
-        "Interior Window Cleaning",
-        "Exterior Window Cleaning",
-        "Glass Door Cleaning",
-        "Storefront Glass Cleaning",
-        "Skylight Cleaning",
-        "Mirror Cleaning",
-        "Screen Cleaning",
-        "Frame & Sill Cleaning"
-      ],
-      features: {
-        crystal: {
-          title: "Crystal Clear Results",
-          description: "Professional techniques ensure streak-free, spotless glass surfaces"
-        },
-        safety: {
-          title: "Safety First",
-          description: "Proper safety equipment and procedures for all glass cleaning tasks"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Specialized tools and eco-friendly solutions for superior results"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Consistent, dependable service you can count on"
-        }
-      },
-      process: {
-        title: "Glass Cleaning Process",
-        subtitle: "Professional window cleaning process ensures crystal clear results every time."
-      },
-      cta: {
-        title: "See the Difference Clear Windows Make",
-        description: "Transform your view with our professional glass and window cleaning services.",
-        getQuote: "Get Window Cleaning Quote"
+        description: "Crystal clear window and glass surface cleaning with streak-free professional results and eco-friendly solutions"
       }
     },
 
@@ -3136,2735 +3581,43 @@ export const translations: Record<string, TranslationStrings> = {
       hero: {
         badge: "Solar Panel Maintenance",
         title: "Solar Panel Cleaning",
-        subtitle: "Maximize your solar panel efficiency with professional cleaning services. Safe, effective cleaning to optimize energy production.",
+        subtitle: "Maximize your solar panel efficiency with professional cleaning services.",
         getQuote: "Get Solar Quote",
         callNow: "Call Now"
       },
       overview: {
         title: "Maximize Solar Efficiency",
-        description: "Keep your solar panels operating at peak efficiency with our specialized cleaning services designed specifically for photovoltaic systems."
-      },
-      services: [
-        "Solar Panel Washing",
-        "Efficiency Assessment",
-        "Debris Removal",
-        "Panel Inspection",
-        "Inverter Cleaning",
-        "System Monitoring",
-        "Maintenance Planning",
-        "Performance Optimization"
-      ],
-      features: {
-        efficiency: {
-          title: "Maximize Efficiency",
-          description: "Clean panels can increase energy production by up to 25%"
-        },
-        specialized: {
-          title: "Specialized Service",
-          description: "Techniques and equipment designed specifically for solar panels"
-        },
-        safe: {
-          title: "Safe Methods",
-          description: "Gentle cleaning methods that won't damage sensitive panel surfaces"
-        },
-        maintenance: {
-          title: "Regular Maintenance",
-          description: "Scheduled cleaning to maintain optimal performance year-round"
-        }
-      },
-      process: {
-        title: "Solar Panel Cleaning Process",
-        subtitle: "Specialized process designed to safely and effectively clean photovoltaic systems."
-      },
-      cta: {
-        title: "Boost Your Solar Performance",
-        description: "Maximize your solar investment with professional panel cleaning and maintenance services.",
-        getQuote: "Get Solar Cleaning Quote"
+        description: "Specialized eco-friendly cleaning to maintain maximum solar panel efficiency and optimal energy performance"
       }
     },
 
     // Housekeeping Service
     housekeepingService: {
       hero: {
-        badge: "Professional Housekeeping",
+        badge: "Home Care",
+        title: "Housekeeping",
+        subtitle: "Regular comprehensive housekeeping and home maintenance services.",
+        getQuote: "Get Quote",
+        callNow: "Call Now"
+      },
+      overview: {
         title: "Housekeeping Services",
-        subtitle: "Regular housekeeping services to maintain a clean, organized home. Flexible scheduling and personalized service plans.",
-        getQuote: "Get Housekeeping Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Regular Housekeeping Excellence",
-        description: "Maintain a consistently clean and organized home with our professional housekeeping services tailored to your lifestyle and preferences."
-      },
-      services: [
-        "Regular Housekeeping",
-        "Laundry Services",
-        "Bed Making & Linen Care",
-        "Kitchen Maintenance",
-        "Bathroom Upkeep",
-        "Organization Services",
-        "Light Meal Preparation",
-        "Pet Care Assistance"
-      ],
-      features: {
-        regular: {
-          title: "Regular Schedule",
-          description: "Consistent housekeeping service to maintain your home's cleanliness"
-        },
-        trustworthy: {
-          title: "Trustworthy Staff",
-          description: "Background-checked, reliable housekeepers you can trust in your home"
-        },
-        customized: {
-          title: "Customized Service",
-          description: "Personalized housekeeping plans tailored to your specific needs"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Dependable service you can count on week after week"
-        }
-      },
-      process: {
-        title: "Housekeeping Process",
-        subtitle: "Personalized housekeeping service designed around your lifestyle and preferences."
-      },
-      cta: {
-        title: "Enjoy a Well-Maintained Home",
-        description: "Free up your time with professional housekeeping services tailored to your needs.",
-        getQuote: "Get Housekeeping Quote"
+        description: "Regular comprehensive housekeeping and home maintenance services designed for busy families and professionals"
       }
     },
 
-    // Painting Service
-    paintingService: {
+    // Cleaning Others Service
+    cleaningOthersService: {
       hero: {
-        badge: "Professional Painting Services",
-        title: "Painting Services",
-        subtitle: "Interior and exterior painting services with premium paints and expert application. Transform your space with professional results.",
-        getQuote: "Get Painting Quote",
+        badge: "Custom Solutions",
+        title: "Others on Request",
+        subtitle: "Custom specialized cleaning services tailored to your unique requirements.",
+        getQuote: "Get Quote",
         callNow: "Call Now"
       },
       overview: {
-        title: "Professional Painting Excellence",
-        description: "Transform your home or business with our professional painting services using premium paints and expert techniques for beautiful, lasting results."
-      },
-      services: [
-        "Interior Painting",
-        "Exterior Painting",
-        "Wall Preparation",
-        "Trim & Detail Work",
-        "Ceiling Painting",
-        "Color Consultation",
-        "Wallpaper Removal",
-        "Surface Repair"
-      ],
-      features: {
-        quality: {
-          title: "Premium Quality Paints",
-          description: "High-quality paints and materials for beautiful, long-lasting results"
-        },
-        color: {
-          title: "Color Expertise",
-          description: "Professional color consultation to achieve your perfect look"
-        },
-        preparation: {
-          title: "Thorough Preparation",
-          description: "Proper surface preparation ensures optimal paint adhesion and finish"
-        },
-        cleanup: {
-          title: "Complete Cleanup",
-          description: "Thorough cleanup leaves your space ready to enjoy immediately"
-        }
-      },
-      process: {
-        title: "Painting Process",
-        subtitle: "Professional painting process ensures beautiful results that stand the test of time."
-      },
-      cta: {
-        title: "Ready to Transform Your Space?",
-        description: "Give your home or business a fresh new look with our professional painting services.",
-        getQuote: "Get Painting Quote"
-      }
-    },
-
-    // Renovations Service
-    renovationsService: {
-      hero: {
-        badge: "Complete Renovations",
-        title: "Home & Office Renovations",
-        subtitle: "Complete renovation services for homes and businesses. From concept to completion with quality craftsmanship and attention to detail.",
-        getQuote: "Get Renovation Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Renovation Services",
-        description: "Transform your space with our comprehensive renovation services covering everything from design planning to final finishing touches."
-      },
-      services: [
-        "Complete Home Renovations",
-        "Office Renovations",
-        "Room Additions",
-        "Structural Modifications",
-        "Design & Planning",
-        "Permit Assistance",
-        "Project Management",
-        "Final Finishing"
-      ],
-      features: {
-        comprehensive: {
-          title: "Comprehensive Service",
-          description: "Complete renovation services from initial design to final walkthrough"
-        },
-        design: {
-          title: "Design Expertise",
-          description: "Professional design services to maximize your space's potential"
-        },
-        quality: {
-          title: "Quality Craftsmanship",
-          description: "Skilled craftsmen dedicated to delivering superior results"
-        },
-        timeline: {
-          title: "Timeline Management",
-          description: "Efficient project management keeps renovations on schedule and budget"
-        }
-      },
-      process: {
-        title: "Renovation Process",
-        subtitle: "Systematic approach ensures your renovation project exceeds expectations."
-      },
-      cta: {
-        title: "Ready to Renovate?",
-        description: "Transform your space with our comprehensive renovation services. Contact us to discuss your project.",
-        getQuote: "Get Renovation Quote"
-      }
-    },
-
-    // Construction Work Helpers Service
-    constructionWorkHelpersService: {
-      hero: {
-        badge: "Construction Support",
-        title: "Construction Work Helpers",
-        subtitle: "Skilled construction helpers and laborers for your projects. Reliable support for contractors and construction teams.",
-        getQuote: "Get Helper Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Skilled Construction Support",
-        description: "Supplement your construction team with our skilled helpers and laborers. Flexible staffing solutions for projects of any size."
-      },
-      services: [
-        "General Labor",
-        "Material Handling",
-        "Site Cleanup",
-        "Tool & Equipment Support",
-        "Demolition Assistance",
-        "Installation Support",
-        "Safety Compliance",
-        "Project Assistance"
-      ],
-      features: {
-        skilled: {
-          title: "Skilled Workers",
-          description: "Experienced construction helpers with relevant skills and training"
-        },
-        flexible: {
-          title: "Flexible Staffing",
-          description: "Short-term or long-term staffing solutions to meet project needs"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Dependable workers who show up on time and ready to work"
-        },
-        safety: {
-          title: "Safety Focused",
-          description: "All workers trained in construction safety protocols and procedures"
-        }
-      },
-      process: {
-        title: "Helper Placement Process",
-        subtitle: "Quick, efficient process to get skilled helpers on your construction site."
-      },
-      cta: {
-        title: "Need Construction Support?",
-        description: "Get the skilled help you need for your construction projects. Reliable workers when you need them.",
-        getQuote: "Get Construction Help Quote"
-      }
-    },
-
-    // Student Moves Service
-    studentMovesService: {
-      hero: {
-        badge: "Student Moving Services",
-        title: "Student Moves",
-        subtitle: "Affordable moving services designed for students. Flexible, budget-friendly solutions for dorm, apartment, and seasonal moves.",
-        getQuote: "Get Student Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Student Moving Solutions",
-        description: "Specialized moving services for students with flexible scheduling, affordable rates, and understanding of student needs and budgets."
-      },
-      services: [
-        "Dorm Room Moves",
-        "Apartment Relocations",
-        "Seasonal Storage",
-        "Summer Break Moves",
-        "Study Abroad Storage",
-        "Shared Moving Services",
-        "Last-Minute Moves",
-        "Budget Moving Options"
-      ],
-      features: {
-        affordable: {
-          title: "Student-Friendly Pricing",
-          description: "Budget-conscious pricing designed for student finances"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Scheduling that works around academic calendars and student needs"
-        },
-        understanding: {
-          title: "Student Understanding",
-          description: "We understand the unique challenges and needs of student moves"
-        },
-        storage: {
-          title: "Storage Solutions",
-          description: "Affordable storage options for seasonal and study abroad needs"
-        }
-      },
-      process: {
-        title: "Student Move Process",
-        subtitle: "Streamlined moving process designed specifically for student needs and schedules."
-      },
-      cta: {
-        title: "Moving Made Easy for Students",
-        description: "Focus on your studies while we handle your move. Affordable, reliable service for students.",
-        getQuote: "Get Student Moving Quote"
-      }
-    },
-
-    // Senior Relocation Service
-    seniorRelocationService: {
-      hero: {
-        badge: "Senior Moving Specialists",
-        title: "Senior Relocation Services",
-        subtitle: "Compassionate moving services for seniors with comprehensive support, careful handling, and understanding of unique needs.",
-        getQuote: "Get Senior Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Compassionate Senior Moving",
-        description: "Specialized moving services for seniors with extra care, patience, and comprehensive support throughout the entire relocation process."
-      },
-      services: [
-        "Complete Relocation Management",
-        "Downsizing Assistance",
-        "Packing & Unpacking",
-        "Estate Sale Coordination",
-        "Donation Management",
-        "Setup & Organization",
-        "Family Coordination",
-        "Emotional Support"
-      ],
-      features: {
-        compassionate: {
-          title: "Compassionate Service",
-          description: "Understanding and patient approach to senior moving needs"
-        },
-        comprehensive: {
-          title: "Comprehensive Support",
-          description: "Full-service support from planning through final setup"
-        },
-        experienced: {
-          title: "Senior Experience",
-          description: "Specialized experience in senior relocation challenges and needs"
-        },
-        support: {
-          title: "Family Support",
-          description: "Support and communication with family members throughout the process"
-        }
-      },
-      process: {
-        title: "Senior Relocation Process",
-        subtitle: "Caring, comprehensive process designed specifically for senior moving needs."
-      },
-      cta: {
-        title: "Caring Support for Senior Moves",
-        description: "Make the transition easier with our compassionate senior relocation services.",
-        getQuote: "Get Senior Moving Quote"
-      }
-    },
-
-    // Packing Services
-    packingService: {
-      hero: {
-        badge: "Professional Packing",
-        title: "Packing & Furniture Services",
-        subtitle: "Expert packing services and furniture handling for moves and storage. Protect your belongings with professional packing techniques.",
-        getQuote: "Get Packing Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Packing Excellence",
-        description: "Protect your valuable belongings with our expert packing services using quality materials and proven techniques for safe transport and storage."
-      },
-      services: [
-        "Complete Packing Service",
-        "Fragile Item Packing",
-        "Furniture Wrapping",
-        "Custom Crating",
-        "Unpacking Services",
-        "Furniture Assembly",
-        "Picture & Art Packing",
-        "Electronics Packing"
-      ],
-      features: {
-        professional: {
-          title: "Professional Techniques",
-          description: "Expert packing methods to ensure maximum protection during transport"
-        },
-        materials: {
-          title: "Quality Materials",
-          description: "Premium packing materials for optimal protection of your belongings"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick, systematic packing that saves you time and stress"
-        },
-        careful: {
-          title: "Careful Handling",
-          description: "Special attention to fragile and valuable items throughout the process"
-        }
-      },
-      process: {
-        title: "Packing Process",
-        subtitle: "Systematic packing approach ensures your belongings are protected every step of the way."
-      },
-      cta: {
-        title: "Protect Your Belongings",
-        description: "Ensure safe transport of your valuable items with our professional packing services.",
-        getQuote: "Get Packing Quote"
-      }
-    },
-
-    // Tiling Service
-    tilingService: {
-      hero: {
-        badge: "Professional Tiling Services",
-        title: "Tiling Services",
-        subtitle: "Expert tile installation for bathrooms, kitchens, floors, and walls with precision and quality craftsmanship.",
-        getQuote: "Get Tiling Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Tile Installation",
-        description: "Transform your space with our expert tiling services. We specialize in ceramic, porcelain, natural stone, and mosaic tile installation for residential and commercial properties."
-      },
-      services: [
-        "Bathroom Tiling",
-        "Kitchen Backsplashes",
-        "Floor Tiling",
-        "Wall Tiling",
-        "Natural Stone Installation",
-        "Mosaic Tiling",
-        "Tile Repair & Replacement",
-        "Waterproofing"
-      ],
-      features: {
-        quality: {
-          title: "Premium Quality Materials",
-          description: "We use only the highest quality tiles and adhesives for lasting results"
-        },
-        materials: {
-          title: "Wide Range of Materials",
-          description: "Ceramic, porcelain, natural stone, and specialty tiles available"
-        },
-        precision: {
-          title: "Precise Installation",
-          description: "Meticulous attention to detail ensures perfect alignment and finish"
-        },
-        warranty: {
-          title: "Workmanship Warranty",
-          description: "All tile installations come with our comprehensive warranty"
-        }
-      },
-      process: {
-        title: "Our Tiling Process",
-        subtitle: "From surface preparation to final sealing, we ensure perfect tile installation every time."
-      },
-      cta: {
-        title: "Ready for Beautiful New Tiles?",
-        description: "Contact us today for a free consultation and detailed quote for your tiling project.",
-        getQuote: "Get Free Tiling Quote"
-      }
-    },
-
-    // Kitchen Renovation Service
-    kitchenRenovationService: {
-      hero: {
-        badge: "Kitchen Renovation Experts",
-        title: "Kitchen Renovation",
-        subtitle: "Transform your kitchen with our complete renovation services. Modern designs, quality materials, and expert craftsmanship.",
-        getQuote: "Get Kitchen Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Kitchen Transformation",
-        description: "Create the kitchen of your dreams with our full renovation services. From design consultation to final installation, we handle every aspect of your kitchen renovation project."
-      },
-      services: [
-        "Kitchen Design & Planning",
-        "Cabinet Installation",
-        "Countertop Installation",
-        "Appliance Integration",
-        "Plumbing & Electrical",
-        "Flooring Installation",
-        "Backsplash Tiling",
-        "Lighting Design"
-      ],
-      features: {
-        custom: {
-          title: "Custom Design Solutions",
-          description: "Tailored kitchen designs that match your lifestyle and preferences"
-        },
-        quality: {
-          title: "Quality Craftsmanship",
-          description: "Expert installation using premium materials and proven techniques"
-        },
-        timeline: {
-          title: "Efficient Timeline",
-          description: "Projects completed on schedule with minimal disruption to your home"
-        },
-        warranty: {
-          title: "Comprehensive Warranty",
-          description: "Full warranty coverage on all materials and workmanship"
-        }
-      },
-      process: {
-        title: "Kitchen Renovation Process",
-        subtitle: "Our systematic approach ensures your kitchen renovation is completed to perfection."
-      },
-      cta: {
-        title: "Ready for Your Dream Kitchen?",
-        description: "Start your kitchen transformation today with a free design consultation and detailed quote.",
-        getQuote: "Get Free Kitchen Quote"
-      }
-    },
-
-    // Bathroom Remodel Service
-    bathroomRemodelService: {
-      hero: {
-        badge: "Bathroom Remodeling Specialists",
-        title: "Bathroom Remodeling",
-        subtitle: "Complete bathroom renovations with modern fixtures, quality materials, and expert installation throughout the Netherlands.",
-        getQuote: "Get Bathroom Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Bathroom Renovation",
-        description: "Transform your bathroom into a modern, functional space with our comprehensive remodeling services. We handle everything from design to final installation."
-      },
-      services: [
-        "Bathroom Design & Layout",
-        "Plumbing & Electrical",
-        "Tile Installation",
-        "Fixture Installation",
-        "Vanity & Storage Solutions",
-        "Shower & Bath Installation",
-        "Waterproofing",
-        "Ventilation Systems"
-      ],
-      features: {
-        modern: {
-          title: "Modern Design Solutions",
-          description: "Contemporary bathroom designs with the latest fixtures and finishes"
-        },
-        plumbing: {
-          title: "Complete Plumbing Services",
-          description: "Full plumbing installation and updates by certified professionals"
-        },
-        waterproof: {
-          title: "Waterproofing Expertise",
-          description: "Proper waterproofing to prevent moisture damage and ensure longevity"
-        },
-        fixtures: {
-          title: "Quality Fixtures",
-          description: "Premium bathroom fixtures and accessories for lasting performance"
-        }
-      },
-      process: {
-        title: "Bathroom Remodeling Process",
-        subtitle: "Our proven process ensures your bathroom renovation meets your expectations and timeline."
-      },
-      cta: {
-        title: "Ready for a New Bathroom?",
-        description: "Transform your bathroom with our expert remodeling services. Contact us for a free consultation.",
-        getQuote: "Get Free Bathroom Quote"
-      }
-    },
-
-    // House Cleaning Service
-    houseCleaningService: {
-      hero: {
-        badge: "Professional House Cleaning",
-        title: "House Cleaning Services",
-        subtitle: "Reliable residential cleaning services to keep your home spotless. Regular, deep cleaning, and move-in/out services available.",
-        getQuote: "Get Cleaning Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Residential Cleaning Excellence",
-        description: "Keep your home clean and healthy with our professional house cleaning services. We offer flexible scheduling and customized cleaning plans for every household."
-      },
-      services: [
-        "Regular House Cleaning",
-        "Deep Cleaning Services",
-        "Kitchen Cleaning",
-        "Bathroom Sanitization",
-        "Bedroom & Living Areas",
-        "Window Cleaning",
-        "Floor Care & Vacuuming",
-        "Dusting & Polishing"
-      ],
-      features: {
-        thorough: {
-          title: "Thorough Cleaning",
-          description: "Comprehensive cleaning checklist ensures no area is overlooked"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Weekly, bi-weekly, monthly, or one-time cleaning services available"
-        },
-        trusted: {
-          title: "Trusted & Insured",
-          description: "Background-checked staff with full insurance coverage"
-        },
-        supplies: {
-          title: "Eco-Friendly Supplies",
-          description: "Safe, non-toxic cleaning products that are gentle on your family and pets"
-        }
-      },
-      process: {
-        title: "Our House Cleaning Process",
-        subtitle: "Systematic approach to ensure consistent, high-quality cleaning results every visit."
-      },
-      cta: {
-        title: "Ready for a Spotless Home?",
-        description: "Experience the convenience of professional house cleaning. Book your service today.",
-        getQuote: "Schedule House Cleaning"
-      }
-    },
-
-    // Office Cleaning Service
-    officeCleaningService: {
-      hero: {
-        badge: "Commercial Office Cleaning",
-        title: "Office Cleaning Services",
-        subtitle: "Professional commercial cleaning services for offices, retail spaces, and business facilities across the Netherlands.",
-        getQuote: "Get Office Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Office Cleaning",
-        description: "Maintain a clean, healthy work environment with our comprehensive office cleaning services. We provide flexible scheduling to minimize disruption to your business operations."
-      },
-      services: [
-        "Daily Office Cleaning",
-        "Restroom Sanitization",
-        "Floor Care & Maintenance",
-        "Desk & Workstation Cleaning",
-        "Kitchen & Break Room",
-        "Trash & Recycling",
-        "Window & Glass Cleaning",
-        "Carpet Cleaning"
-      ],
-      features: {
-        professional: {
-          title: "Professional Standards",
-          description: "Trained cleaning staff following strict commercial cleaning protocols"
-        },
-        schedule: {
-          title: "Flexible Scheduling",
-          description: "Cleaning services during off-hours to avoid business disruption"
-        },
-        health: {
-          title: "Health & Safety Focus",
-          description: "Sanitization and disinfection protocols to maintain workplace health"
-        },
-        customized: {
-          title: "Customized Service Plans",
-          description: "Tailored cleaning programs to meet your specific business needs"
-        }
-      },
-      process: {
-        title: "Office Cleaning Process",
-        subtitle: "Systematic commercial cleaning approach ensures consistent results and professional standards."
-      },
-      cta: {
-        title: "Ready for a Cleaner Workspace?",
-        description: "Improve your workplace environment with our professional office cleaning services.",
-        getQuote: "Get Office Cleaning Quote"
-      }
-    },
-
-    // Garden Design Service
-    gardenDesignService: {
-      hero: {
-        badge: "Creative Garden Design",
-        title: "Garden Design Services",
-        subtitle: "Transform your outdoor space with custom garden design and landscaping solutions tailored to the Dutch climate and your vision.",
-        getQuote: "Get Design Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Custom Garden Design",
-        description: "Create beautiful, functional outdoor spaces with our professional garden design services. We combine creativity, sustainability, and practicality to design gardens that thrive in the Netherlands."
-      },
-      services: [
-        "Garden Design & Planning",
-        "Plant Selection & Layout",
-        "Hardscape Design",
-        "Irrigation Planning",
-        "Seasonal Garden Design",
-        "Sustainable Landscaping",
-        "Garden Installation",
-        "Maintenance Planning"
-      ],
-      features: {
-        creative: {
-          title: "Creative Design Solutions",
-          description: "Unique garden designs that reflect your personality and enhance your property"
-        },
-        sustainable: {
-          title: "Sustainable Practices",
-          description: "Eco-friendly designs using native plants and water-efficient methods"
-        },
-        maintenance: {
-          title: "Low-Maintenance Options",
-          description: "Beautiful gardens designed for easy care and long-term sustainability"
-        },
-        consultation: {
-          title: "Expert Consultation",
-          description: "Professional advice on plant selection, soil conditions, and garden care"
-        }
-      },
-      process: {
-        title: "Garden Design Process",
-        subtitle: "From initial consultation to final installation, we guide you through every step of creating your perfect garden."
-      },
-      cta: {
-        title: "Ready to Transform Your Garden?",
-        description: "Start creating your dream outdoor space with our professional garden design services.",
-        getQuote: "Get Free Design Consultation"
-      }
-    },
-
-    // Garden Maintenance Service
-    gardenMaintenanceService: {
-      hero: {
-        badge: "Professional Garden Care",
-        title: "Garden Maintenance",
-        subtitle: "Keep your garden beautiful year-round with our comprehensive maintenance services including pruning, planting, and seasonal care.",
-        getQuote: "Get Maintenance Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Garden Care",
-        description: "Maintain the beauty and health of your garden with our professional maintenance services. Regular care ensures your outdoor space remains vibrant throughout the seasons."
-      },
-      services: [
-        "Lawn Care & Mowing",
-        "Pruning & Trimming",
-        "Weeding & Pest Control",
-        "Fertilization Programs",
-        "Seasonal Planting",
-        "Irrigation Maintenance",
-        "Garden Cleanup",
-        "Tree & Shrub Care"
-      ],
-      features: {
-        regular: {
-          title: "Regular Maintenance Plans",
-          description: "Scheduled visits to keep your garden healthy and beautiful year-round"
-        },
-        seasonal: {
-          title: "Seasonal Care Programs",
-          description: "Specialized treatments for spring preparation, summer care, and winter protection"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Commercial-grade tools and equipment for efficient, quality results"
-        },
-        expertise: {
-          title: "Horticultural Expertise",
-          description: "Knowledgeable staff with extensive plant and garden care experience"
-        }
-      },
-      process: {
-        title: "Garden Maintenance Process",
-        subtitle: "Our systematic approach ensures your garden receives the right care at the right time."
-      },
-      cta: {
-        title: "Keep Your Garden Beautiful",
-        description: "Maintain your garden's beauty with our professional maintenance services.",
-        getQuote: "Start Maintenance Plan"
-      }
-    },
-
-    // Local Residential Moves Service
-    localResidentialMovesService: {
-      hero: {
-        badge: "Local Moving Specialists",
-        title: "Local Residential Moves",
-        subtitle: "Stress-free local moving services for homes and apartments within the Netherlands. Professional, careful, and efficient relocations.",
-        getQuote: "Get Moving Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Local Moving Excellence",
-        description: "Make your local move smooth and stress-free with our professional residential moving services. We handle everything from packing to unpacking in your new home."
-      },
-      services: [
-        "Local Home Moving",
-        "Apartment Relocations",
-        "Packing & Unpacking",
-        "Furniture Protection",
-        "Loading & Unloading",
-        "Short-Distance Transport",
-        "Same-Day Moving",
-        "Storage Solutions"
-      ],
-      features: {
-        local: {
-          title: "Local Area Expertise",
-          description: "Extensive knowledge of local areas, traffic patterns, and best routes"
-        },
-        careful: {
-          title: "Careful Handling",
-          description: "Professional techniques to protect your furniture and belongings"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick, organized moves that minimize time and disruption"
-        },
-        affordable: {
-          title: "Transparent Pricing",
-          description: "Clear, upfront pricing with no hidden fees or surprises"
-        }
-      },
-      process: {
-        title: "Local Moving Process",
-        subtitle: "Our streamlined process ensures your local move is completed efficiently and safely."
-      },
-      cta: {
-        title: "Ready for Your Local Move?",
-        description: "Make your next move stress-free with our professional local moving services.",
-        getQuote: "Get Free Moving Quote"
-      }
-    },
-
-    // Office Business Relocations Service
-    officeBusinessRelocationsService: {
-      hero: {
-        badge: "Commercial Relocation Experts",
-        title: "Office & Business Relocations",
-        subtitle: "Professional commercial moving services for offices, retail stores, and businesses with minimal downtime and maximum efficiency.",
-        getQuote: "Get Business Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Business Relocation Specialists",
-        description: "Relocate your business with confidence. Our commercial moving services are designed to minimize downtime and ensure your business operations resume quickly in your new location."
-      },
-      services: [
-        "Office Relocations",
-        "Retail Store Moving",
-        "Equipment Transportation",
-        "Furniture Disassembly/Assembly",
-        "IT Equipment Moving",
-        "File & Document Transport",
-        "Weekend & After-Hours Moving",
-        "Storage & Logistics"
-      ],
-      features: {
-        minimal: {
-          title: "Minimal Downtime",
-          description: "Strategic planning to minimize business interruption during the move"
-        },
-        secure: {
-          title: "Secure Handling",
-          description: "Special care for sensitive equipment, documents, and valuable assets"
-        },
-        coordination: {
-          title: "Project Coordination",
-          description: "Dedicated move coordinator to manage every aspect of your relocation"
-        },
-        setup: {
-          title: "Quick Setup",
-          description: "Efficient unpacking and setup to get your business operational quickly"
-        }
-      },
-      process: {
-        title: "Business Relocation Process",
-        subtitle: "Our proven process ensures your business move is executed smoothly with minimal disruption."
-      },
-      cta: {
-        title: "Planning a Business Move?",
-        description: "Trust our commercial relocation experts for a seamless business move.",
-        getQuote: "Get Business Moving Quote"
-      }
-    },
-
-    // All new service page translations
-    bathroomRemodelService: {
-      hero: {
-        badge: "Bathroom Remodeling Specialists",
-        title: "Bathroom Remodeling",
-        subtitle: "Complete bathroom renovations with modern fixtures, quality materials, and expert installation throughout the Netherlands.",
-        getQuote: "Get Bathroom Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Bathroom Renovation",
-        description: "Transform your bathroom into a modern, functional space with our comprehensive remodeling services. We handle everything from design to final installation."
-      },
-      services: [
-        "Bathroom Design & Layout",
-        "Plumbing & Electrical",
-        "Tile Installation",
-        "Fixture Installation",
-        "Vanity & Storage Solutions",
-        "Shower & Bath Installation",
-        "Waterproofing",
-        "Ventilation Systems"
-      ],
-      features: {
-        modern: {
-          title: "Modern Design Solutions",
-          description: "Contemporary bathroom designs with the latest fixtures and finishes"
-        },
-        plumbing: {
-          title: "Complete Plumbing Services",
-          description: "Full plumbing installation and updates by certified professionals"
-        },
-        waterproof: {
-          title: "Waterproofing Expertise",
-          description: "Proper waterproofing to prevent moisture damage and ensure longevity"
-        },
-        fixtures: {
-          title: "Quality Fixtures",
-          description: "Premium bathroom fixtures and accessories for lasting performance"
-        }
-      },
-      process: {
-        title: "Bathroom Remodeling Process",
-        subtitle: "Our proven process ensures your bathroom renovation meets your expectations and timeline."
-      },
-      cta: {
-        title: "Ready for a New Bathroom?",
-        description: "Transform your bathroom with our expert remodeling services. Contact us for a free consultation.",
-        getQuote: "Get Free Bathroom Quote"
-      }
-    },
-
-    houseCleaningService: {
-      hero: {
-        badge: "Professional House Cleaning",
-        title: "House Cleaning Services",
-        subtitle: "Reliable residential cleaning services to keep your home spotless. Regular, deep cleaning, and move-in/out services available.",
-        getQuote: "Get Cleaning Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Residential Cleaning Excellence",
-        description: "Keep your home clean and healthy with our professional house cleaning services. We offer flexible scheduling and customized cleaning plans for every household."
-      },
-      services: [
-        "Regular House Cleaning",
-        "Deep Cleaning Services",
-        "Kitchen Cleaning",
-        "Bathroom Sanitization",
-        "Bedroom & Living Areas",
-        "Window Cleaning",
-        "Floor Care & Vacuuming",
-        "Dusting & Polishing"
-      ],
-      features: {
-        thorough: {
-          title: "Thorough Cleaning",
-          description: "Comprehensive cleaning checklist ensures no area is overlooked"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Weekly, bi-weekly, monthly, or one-time cleaning services available"
-        },
-        trusted: {
-          title: "Trusted & Insured",
-          description: "Background-checked staff with full insurance coverage"
-        },
-        supplies: {
-          title: "Eco-Friendly Supplies",
-          description: "Safe, non-toxic cleaning products that are gentle on your family and pets"
-        }
-      },
-      process: {
-        title: "Our House Cleaning Process",
-        subtitle: "Systematic approach to ensure consistent, high-quality cleaning results every visit."
-      },
-      cta: {
-        title: "Ready for a Spotless Home?",
-        description: "Experience the convenience of professional house cleaning. Book your service today.",
-        getQuote: "Schedule House Cleaning"
-      }
-    },
-
-    officeCleaningService: {
-      hero: {
-        badge: "Commercial Office Cleaning",
-        title: "Office Cleaning Services",
-        subtitle: "Professional commercial cleaning services for offices, retail spaces, and business facilities across the Netherlands.",
-        getQuote: "Get Office Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Office Cleaning",
-        description: "Maintain a clean, healthy work environment with our comprehensive office cleaning services. We provide flexible scheduling to minimize disruption to your business operations."
-      },
-      services: [
-        "Daily Office Cleaning",
-        "Restroom Sanitization",
-        "Floor Care & Maintenance",
-        "Desk & Workstation Cleaning",
-        "Kitchen & Break Room",
-        "Trash & Recycling",
-        "Window & Glass Cleaning",
-        "Carpet Cleaning"
-      ],
-      features: {
-        professional: {
-          title: "Professional Standards",
-          description: "Trained cleaning staff following strict commercial cleaning protocols"
-        },
-        schedule: {
-          title: "Flexible Scheduling",
-          description: "Cleaning services during off-hours to avoid business disruption"
-        },
-        health: {
-          title: "Health & Safety Focus",
-          description: "Sanitization and disinfection protocols to maintain workplace health"
-        },
-        customized: {
-          title: "Customized Service Plans",
-          description: "Tailored cleaning programs to meet your specific business needs"
-        }
-      },
-      process: {
-        title: "Office Cleaning Process",
-        subtitle: "Systematic commercial cleaning approach ensures consistent results and professional standards."
-      },
-      cta: {
-        title: "Ready for a Cleaner Workspace?",
-        description: "Improve your workplace environment with our professional office cleaning services.",
-        getQuote: "Get Office Cleaning Quote"
-      }
-    },
-
-    // Garden Design Service
-    gardenDesignService: {
-      hero: {
-        badge: "Creative Garden Design",
-        title: "Garden Design Services",
-        subtitle: "Transform your outdoor space with custom garden design and landscaping solutions tailored to the Dutch climate and your vision.",
-        getQuote: "Get Design Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Custom Garden Design",
-        description: "Create beautiful, functional outdoor spaces with our professional garden design services. We combine creativity, sustainability, and practicality to design gardens that thrive in the Netherlands."
-      },
-      services: [
-        "Garden Design & Planning",
-        "Plant Selection & Layout",
-        "Hardscape Design",
-        "Irrigation Planning",
-        "Seasonal Garden Design",
-        "Sustainable Landscaping",
-        "Garden Installation",
-        "Maintenance Planning"
-      ],
-      features: {
-        creative: {
-          title: "Creative Design Solutions",
-          description: "Unique garden designs that reflect your personality and enhance your property"
-        },
-        sustainable: {
-          title: "Sustainable Practices",
-          description: "Eco-friendly designs using native plants and water-efficient methods"
-        },
-        maintenance: {
-          title: "Low-Maintenance Options",
-          description: "Beautiful gardens designed for easy care and long-term sustainability"
-        },
-        consultation: {
-          title: "Expert Consultation",
-          description: "Professional advice on plant selection, soil conditions, and garden care"
-        }
-      },
-      process: {
-        title: "Garden Design Process",
-        subtitle: "From initial consultation to final installation, we guide you through every step of creating your perfect garden."
-      },
-      cta: {
-        title: "Ready to Transform Your Garden?",
-        description: "Start creating your dream outdoor space with our professional garden design services.",
-        getQuote: "Get Free Design Consultation"
-      }
-    },
-
-    // Garden Maintenance Service
-    gardenMaintenanceService: {
-      hero: {
-        badge: "Professional Garden Care",
-        title: "Garden Maintenance",
-        subtitle: "Keep your garden beautiful year-round with our comprehensive maintenance services including pruning, planting, and seasonal care.",
-        getQuote: "Get Maintenance Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Garden Care",
-        description: "Maintain the beauty and health of your garden with our professional maintenance services. Regular care ensures your outdoor space remains vibrant throughout the seasons."
-      },
-      services: [
-        "Lawn Care & Mowing",
-        "Pruning & Trimming",
-        "Weeding & Pest Control",
-        "Fertilization Programs",
-        "Seasonal Planting",
-        "Irrigation Maintenance",
-        "Garden Cleanup",
-        "Tree & Shrub Care"
-      ],
-      features: {
-        regular: {
-          title: "Regular Maintenance Plans",
-          description: "Scheduled visits to keep your garden healthy and beautiful year-round"
-        },
-        seasonal: {
-          title: "Seasonal Care Programs",
-          description: "Specialized treatments for spring preparation, summer care, and winter protection"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Commercial-grade tools and equipment for efficient, quality results"
-        },
-        expertise: {
-          title: "Horticultural Expertise",
-          description: "Knowledgeable staff with extensive plant and garden care experience"
-        }
-      },
-      process: {
-        title: "Garden Maintenance Process",
-        subtitle: "Our systematic approach ensures your garden receives the right care at the right time."
-      },
-      cta: {
-        title: "Keep Your Garden Beautiful",
-        description: "Maintain your garden's beauty with our professional maintenance services.",
-        getQuote: "Start Maintenance Plan"
-      }
-    },
-
-    // Local Residential Moves Service
-    localResidentialMovesService: {
-      hero: {
-        badge: "Local Moving Specialists",
-        title: "Local Residential Moves",
-        subtitle: "Stress-free local moving services for homes and apartments within the Netherlands. Professional, careful, and efficient relocations.",
-        getQuote: "Get Moving Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Local Moving Excellence",
-        description: "Make your local move smooth and stress-free with our professional residential moving services. We handle everything from packing to unpacking in your new home."
-      },
-      services: [
-        "Local Home Moving",
-        "Apartment Relocations",
-        "Packing & Unpacking",
-        "Furniture Protection",
-        "Loading & Unloading",
-        "Short-Distance Transport",
-        "Same-Day Moving",
-        "Storage Solutions"
-      ],
-      features: {
-        local: {
-          title: "Local Area Expertise",
-          description: "Extensive knowledge of local areas, traffic patterns, and best routes"
-        },
-        careful: {
-          title: "Careful Handling",
-          description: "Professional techniques to protect your furniture and belongings"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick, organized moves that minimize time and disruption"
-        },
-        affordable: {
-          title: "Transparent Pricing",
-          description: "Clear, upfront pricing with no hidden fees or surprises"
-        }
-      },
-      process: {
-        title: "Local Moving Process",
-        subtitle: "Our streamlined process ensures your local move is completed efficiently and safely."
-      },
-      cta: {
-        title: "Ready for Your Local Move?",
-        description: "Make your next move stress-free with our professional local moving services.",
-        getQuote: "Get Free Moving Quote"
-      }
-    },
-
-    // Office Business Relocations Service
-    officeBusinessRelocationsService: {
-      hero: {
-        badge: "Commercial Relocation Experts",
-        title: "Office & Business Relocations",
-        subtitle: "Professional commercial moving services for offices, retail stores, and businesses with minimal downtime and maximum efficiency.",
-        getQuote: "Get Business Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Business Relocation Specialists",
-        description: "Relocate your business with confidence. Our commercial moving services are designed to minimize downtime and ensure your business operations resume quickly in your new location."
-      },
-      services: [
-        "Office Relocations",
-        "Retail Store Moving",
-        "Equipment Transportation",
-        "Furniture Disassembly/Assembly",
-        "IT Equipment Moving",
-        "File & Document Transport",
-        "Weekend & After-Hours Moving",
-        "Storage & Logistics"
-      ],
-      features: {
-        minimal: {
-          title: "Minimal Downtime",
-          description: "Strategic planning to minimize business interruption during the move"
-        },
-        secure: {
-          title: "Secure Handling",
-          description: "Special care for sensitive equipment, documents, and valuable assets"
-        },
-        coordination: {
-          title: "Project Coordination",
-          description: "Dedicated move coordinator to manage every aspect of your relocation"
-        },
-        setup: {
-          title: "Quick Setup",
-          description: "Efficient unpacking and setup to get your business operational quickly"
-        }
-      },
-      process: {
-        title: "Business Relocation Process",
-        subtitle: "Our proven process ensures your business move is executed smoothly with minimal disruption."
-      },
-      cta: {
-        title: "Planning a Business Move?",
-        description: "Trust our commercial relocation experts for a seamless business move.",
-        getQuote: "Get Business Moving Quote"
-      }
-    },
-
-    // All new service page translations
-
-    // Deep Cleaning Service
-    deepCleaningService: {
-      hero: {
-        badge: "Deep Cleaning Specialists",
-        title: "Deep Cleaning Services",
-        subtitle: "Intensive deep cleaning services for homes and businesses. Perfect for spring cleaning, move-in preparation, or periodic deep sanitization.",
-        getQuote: "Get Deep Clean Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Comprehensive Deep Cleaning",
-        description: "Our deep cleaning service goes beyond regular cleaning to tackle every corner, surface, and hidden area of your space for a truly pristine environment."
-      },
-      services: [
-        "Complete Home Deep Clean",
-        "Kitchen Deep Sanitization",
-        "Bathroom Deep Scrub",
-        "Appliance Cleaning",
-        "Baseboard & Trim Cleaning",
-        "Light Fixture Cleaning",
-        "Cabinet Interior Cleaning",
-        "Grout & Tile Deep Clean"
-      ],
-      features: {
-        comprehensive: {
-          title: "Comprehensive Coverage",
-          description: "Every surface, corner, and hidden area receives detailed attention"
-        },
-        detailed: {
-          title: "Detailed Checklist",
-          description: "Extensive cleaning checklist ensures nothing is missed"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Industrial-grade cleaning equipment for superior results"
-        },
-        satisfaction: {
-          title: "Satisfaction Guaranteed",
-          description: "We guarantee your complete satisfaction with our deep cleaning service"
-        }
-      },
-      process: {
-        title: "Deep Cleaning Process",
-        subtitle: "Our methodical approach ensures every area receives the thorough attention it deserves."
-      },
-      cta: {
-        title: "Ready for a Deep Clean?",
-        description: "Experience the difference of professional deep cleaning. Perfect for special occasions or seasonal refreshes.",
-        getQuote: "Get Deep Cleaning Quote"
-      }
-    },
-
-    // Move In/Out Cleaning Service
-    moveInOutCleaningService: {
-      hero: {
-        badge: "Move-In/Out Cleaning",
-        title: "Move-In & Move-Out Cleaning",
-        subtitle: "Professional cleaning services for moving transitions. Ensure your new home is spotless or leave your old one pristine.",
-        getQuote: "Get Move Clean Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Moving Transition Cleaning",
-        description: "Make your move stress-free with our specialized move-in and move-out cleaning services. We ensure spaces are ready for new occupants or left immaculate."
-      },
-      services: [
-        "Move-In Deep Cleaning",
-        "Move-Out Final Cleaning",
-        "Appliance Cleaning",
-        "Cabinet Interior Cleaning",
-        "Window & Glass Cleaning",
-        "Floor Deep Cleaning",
-        "Bathroom Sanitization",
-        "Kitchen Deep Clean"
-      ],
-      features: {
-        thorough: {
-          title: "Thorough Service",
-          description: "Complete top-to-bottom cleaning for moving transitions"
-        },
-        flexible: {
-          title: "Flexible Timing",
-          description: "Scheduling that works with your moving timeline"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick turnaround to meet tight moving deadlines"
-        },
-        guarantee: {
-          title: "Move-Ready Guarantee",
-          description: "Spaces cleaned to move-in ready standards"
-        }
-      },
-      process: {
-        title: "Move Cleaning Process",
-        subtitle: "Coordinated cleaning service that fits seamlessly into your moving schedule."
-      },
-      cta: {
-        title: "Moving Soon?",
-        description: "Let us handle the cleaning so you can focus on your move. Professional service for stress-free transitions.",
-        getQuote: "Get Move Cleaning Quote"
-      }
-    },
-
-    // School Cleaning Service
-    schoolCleaningService: {
-      hero: {
-        badge: "Educational Facility Cleaning",
-        title: "School Cleaning Services",
-        subtitle: "Professional cleaning services for educational facilities. Safe, thorough, and scheduled around academic needs.",
-        getQuote: "Get School Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Educational Facility Cleaning",
-        description: "Maintain a clean, healthy learning environment with our specialized school cleaning services. We understand the unique needs of educational facilities."
-      },
-      services: [
-        "Classroom Cleaning",
-        "Restroom Sanitization",
-        "Cafeteria Deep Cleaning",
-        "Gymnasium Cleaning",
-        "Library Maintenance",
-        "Office Area Cleaning",
-        "Floor Care & Waxing",
-        "Disinfection Services"
-      ],
-      features: {
-        safe: {
-          title: "Child-Safe Products",
-          description: "Non-toxic, eco-friendly cleaning products safe for students and staff"
-        },
-        schedule: {
-          title: "Academic Schedule Friendly",
-          description: "Cleaning scheduled around school hours and academic calendar"
-        },
-        health: {
-          title: "Health Standards",
-          description: "Strict sanitization protocols to maintain healthy learning environments"
-        },
-        experienced: {
-          title: "Educational Experience",
-          description: "Specialized experience in cleaning educational facilities"
-        }
-      },
-      process: {
-        title: "School Cleaning Process",
-        subtitle: "Systematic approach designed specifically for educational facility needs."
-      },
-      cta: {
-        title: "Partner with Us for Clean Schools",
-        description: "Ensure a healthy learning environment for students and staff with our professional school cleaning services.",
-        getQuote: "Get School Cleaning Quote"
-      }
-    },
-
-    // Disinfecting Service
-    disinfectingService: {
-      hero: {
-        badge: "Professional Disinfection",
-        title: "Disinfecting Services",
-        subtitle: "Medical-grade disinfection services for homes, offices, and commercial spaces. Protect your space from harmful bacteria and viruses.",
-        getQuote: "Get Disinfection Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Medical-Grade Disinfection",
-        description: "Protect your space with our professional disinfection services using hospital-grade products and proven techniques for maximum protection."
-      },
-      services: [
-        "Electrostatic Disinfection",
-        "Surface Sanitization",
-        "Air Purification",
-        "High-Touch Point Focus",
-        "Full Facility Treatment",
-        "Ongoing Protection Plans",
-        "Emergency Disinfection",
-        "Certification Documentation"
-      ],
-      features: {
-        medical: {
-          title: "Medical-Grade Standards",
-          description: "Hospital-grade disinfectants and proven sanitization protocols"
-        },
-        certified: {
-          title: "Certified Technicians",
-          description: "Trained and certified staff following strict safety protocols"
-        },
-        safe: {
-          title: "Safe for Occupancy",
-          description: "Safe for immediate re-occupancy after treatment"
-        },
-        thorough: {
-          title: "Complete Coverage",
-          description: "Comprehensive treatment of all surfaces and air spaces"
-        }
-      },
-      process: {
-        title: "Disinfection Process",
-        subtitle: "Professional-grade disinfection process ensures maximum protection and safety."
-      },
-      cta: {
-        title: "Protect Your Space Today",
-        description: "Ensure the safety of your environment with our professional disinfection services.",
-        getQuote: "Get Disinfection Quote"
-      }
-    },
-
-    // Floor Cleaning Service
-    floorCleaningService: {
-      hero: {
-        badge: "Professional Floor Care",
-        title: "Floor Cleaning Services",
-        subtitle: "Specialized floor cleaning and maintenance for all types of flooring. Restore beauty and extend the life of your floors.",
-        getQuote: "Get Floor Care Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Floor Care",
-        description: "Restore and maintain the beauty of your floors with our specialized cleaning services for hardwood, tile, carpet, and specialty flooring materials."
-      },
-      services: [
-        "Hardwood Floor Cleaning",
-        "Tile & Grout Cleaning",
-        "Carpet Deep Cleaning",
-        "Stone Floor Restoration",
-        "Floor Polishing & Waxing",
-        "Stain Removal",
-        "Protective Coating Application",
-        "Regular Maintenance Plans"
-      ],
-      features: {
-        specialized: {
-          title: "Specialized Techniques",
-          description: "Floor-specific cleaning methods for optimal results on every surface type"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Industrial-grade cleaning equipment designed for professional floor care"
-        },
-        restoration: {
-          title: "Restoration Services",
-          description: "Restore damaged or worn floors to their original beauty"
-        },
-        maintenance: {
-          title: "Maintenance Programs",
-          description: "Regular maintenance schedules to keep floors looking their best"
-        }
-      },
-      process: {
-        title: "Floor Cleaning Process",
-        subtitle: "Specialized process tailored to your specific flooring type and condition."
-      },
-      cta: {
-        title: "Restore Your Floors Today",
-        description: "Bring back the beauty of your floors with our professional cleaning and restoration services.",
-        getQuote: "Get Floor Care Quote"
-      }
-    },
-
-    // Glass Washing Service
-    glassWashingService: {
-      hero: {
-        badge: "Professional Window Cleaning",
-        title: "Glass & Window Washing",
-        subtitle: "Crystal-clear windows and glass surfaces with professional cleaning techniques. Residential and commercial glass cleaning services.",
-        getQuote: "Get Window Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Crystal Clear Results",
-        description: "Achieve spotless, streak-free windows and glass surfaces with our professional glass cleaning services for homes and businesses."
-      },
-      services: [
-        "Interior Window Cleaning",
-        "Exterior Window Cleaning",
-        "Glass Door Cleaning",
-        "Storefront Glass Cleaning",
-        "Skylight Cleaning",
-        "Mirror Cleaning",
-        "Screen Cleaning",
-        "Frame & Sill Cleaning"
-      ],
-      features: {
-        crystal: {
-          title: "Crystal Clear Results",
-          description: "Professional techniques ensure streak-free, spotless glass surfaces"
-        },
-        safety: {
-          title: "Safety First",
-          description: "Proper safety equipment and procedures for all glass cleaning tasks"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Specialized tools and eco-friendly solutions for superior results"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Consistent, dependable service you can count on"
-        }
-      },
-      process: {
-        title: "Glass Cleaning Process",
-        subtitle: "Professional window cleaning process ensures crystal clear results every time."
-      },
-      cta: {
-        title: "See the Difference Clear Windows Make",
-        description: "Transform your view with our professional glass and window cleaning services.",
-        getQuote: "Get Window Cleaning Quote"
-      }
-    },
-
-    // Solar Panel Cleaning Service
-    solarPanelCleaningService: {
-      hero: {
-        badge: "Solar Panel Maintenance",
-        title: "Solar Panel Cleaning",
-        subtitle: "Maximize your solar panel efficiency with professional cleaning services. Safe, effective cleaning to optimize energy production.",
-        getQuote: "Get Solar Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Maximize Solar Efficiency",
-        description: "Keep your solar panels operating at peak efficiency with our specialized cleaning services designed specifically for photovoltaic systems."
-      },
-      services: [
-        "Solar Panel Washing",
-        "Efficiency Assessment",
-        "Debris Removal",
-        "Panel Inspection",
-        "Inverter Cleaning",
-        "System Monitoring",
-        "Maintenance Planning",
-        "Performance Optimization"
-      ],
-      features: {
-        efficiency: {
-          title: "Maximize Efficiency",
-          description: "Clean panels can increase energy production by up to 25%"
-        },
-        specialized: {
-          title: "Specialized Service",
-          description: "Techniques and equipment designed specifically for solar panels"
-        },
-        safe: {
-          title: "Safe Methods",
-          description: "Gentle cleaning methods that won't damage sensitive panel surfaces"
-        },
-        maintenance: {
-          title: "Regular Maintenance",
-          description: "Scheduled cleaning to maintain optimal performance year-round"
-        }
-      },
-      process: {
-        title: "Solar Panel Cleaning Process",
-        subtitle: "Specialized process designed to safely and effectively clean photovoltaic systems."
-      },
-      cta: {
-        title: "Boost Your Solar Performance",
-        description: "Maximize your solar investment with professional panel cleaning and maintenance services.",
-        getQuote: "Get Solar Cleaning Quote"
-      }
-    },
-
-    // Housekeeping Service
-    housekeepingService: {
-      hero: {
-        badge: "Professional Housekeeping",
-        title: "Housekeeping Services",
-        subtitle: "Regular housekeeping services to maintain a clean, organized home. Flexible scheduling and personalized service plans.",
-        getQuote: "Get Housekeeping Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Regular Housekeeping Excellence",
-        description: "Maintain a consistently clean and organized home with our professional housekeeping services tailored to your lifestyle and preferences."
-      },
-      services: [
-        "Regular Housekeeping",
-        "Laundry Services",
-        "Bed Making & Linen Care",
-        "Kitchen Maintenance",
-        "Bathroom Upkeep",
-        "Organization Services",
-        "Light Meal Preparation",
-        "Pet Care Assistance"
-      ],
-      features: {
-        regular: {
-          title: "Regular Schedule",
-          description: "Consistent housekeeping service to maintain your home's cleanliness"
-        },
-        trustworthy: {
-          title: "Trustworthy Staff",
-          description: "Background-checked, reliable housekeepers you can trust in your home"
-        },
-        customized: {
-          title: "Customized Service",
-          description: "Personalized housekeeping plans tailored to your specific needs"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Dependable service you can count on week after week"
-        }
-      },
-      process: {
-        title: "Housekeeping Process",
-        subtitle: "Personalized housekeeping service designed around your lifestyle and preferences."
-      },
-      cta: {
-        title: "Enjoy a Well-Maintained Home",
-        description: "Free up your time with professional housekeeping services tailored to your needs.",
-        getQuote: "Get Housekeeping Quote"
-      }
-    },
-
-    // Painting Service
-    paintingService: {
-      hero: {
-        badge: "Professional Painting Services",
-        title: "Painting Services",
-        subtitle: "Interior and exterior painting services with premium paints and expert application. Transform your space with professional results.",
-        getQuote: "Get Painting Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Painting Excellence",
-        description: "Transform your home or business with our professional painting services using premium paints and expert techniques for beautiful, lasting results."
-      },
-      services: [
-        "Interior Painting",
-        "Exterior Painting",
-        "Wall Preparation",
-        "Trim & Detail Work",
-        "Ceiling Painting",
-        "Color Consultation",
-        "Wallpaper Removal",
-        "Surface Repair"
-      ],
-      features: {
-        quality: {
-          title: "Premium Quality Paints",
-          description: "High-quality paints and materials for beautiful, long-lasting results"
-        },
-        color: {
-          title: "Color Expertise",
-          description: "Professional color consultation to achieve your perfect look"
-        },
-        preparation: {
-          title: "Thorough Preparation",
-          description: "Proper surface preparation ensures optimal paint adhesion and finish"
-        },
-        cleanup: {
-          title: "Complete Cleanup",
-          description: "Thorough cleanup leaves your space ready to enjoy immediately"
-        }
-      },
-      process: {
-        title: "Painting Process",
-        subtitle: "Professional painting process ensures beautiful results that stand the test of time."
-      },
-      cta: {
-        title: "Ready to Transform Your Space?",
-        description: "Give your home or business a fresh new look with our professional painting services.",
-        getQuote: "Get Painting Quote"
-      }
-    },
-
-    // Renovations Service
-    renovationsService: {
-      hero: {
-        badge: "Complete Renovations",
-        title: "Home & Office Renovations",
-        subtitle: "Complete renovation services for homes and businesses. From concept to completion with quality craftsmanship and attention to detail.",
-        getQuote: "Get Renovation Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Renovation Services",
-        description: "Transform your space with our comprehensive renovation services covering everything from design planning to final finishing touches."
-      },
-      services: [
-        "Complete Home Renovations",
-        "Office Renovations",
-        "Room Additions",
-        "Structural Modifications",
-        "Design & Planning",
-        "Permit Assistance",
-        "Project Management",
-        "Final Finishing"
-      ],
-      features: {
-        comprehensive: {
-          title: "Comprehensive Service",
-          description: "Complete renovation services from initial design to final walkthrough"
-        },
-        design: {
-          title: "Design Expertise",
-          description: "Professional design services to maximize your space's potential"
-        },
-        quality: {
-          title: "Quality Craftsmanship",
-          description: "Skilled craftsmen dedicated to delivering superior results"
-        },
-        timeline: {
-          title: "Timeline Management",
-          description: "Efficient project management keeps renovations on schedule and budget"
-        }
-      },
-      process: {
-        title: "Renovation Process",
-        subtitle: "Systematic approach ensures your renovation project exceeds expectations."
-      },
-      cta: {
-        title: "Ready to Renovate?",
-        description: "Transform your space with our comprehensive renovation services. Contact us to discuss your project.",
-        getQuote: "Get Renovation Quote"
-      }
-    },
-
-    // Construction Work Helpers Service
-    constructionWorkHelpersService: {
-      hero: {
-        badge: "Construction Support",
-        title: "Construction Work Helpers",
-        subtitle: "Skilled construction helpers and laborers for your projects. Reliable support for contractors and construction teams.",
-        getQuote: "Get Helper Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Skilled Construction Support",
-        description: "Supplement your construction team with our skilled helpers and laborers. Flexible staffing solutions for projects of any size."
-      },
-      services: [
-        "General Labor",
-        "Material Handling",
-        "Site Cleanup",
-        "Tool & Equipment Support",
-        "Demolition Assistance",
-        "Installation Support",
-        "Safety Compliance",
-        "Project Assistance"
-      ],
-      features: {
-        skilled: {
-          title: "Skilled Workers",
-          description: "Experienced construction helpers with relevant skills and training"
-        },
-        flexible: {
-          title: "Flexible Staffing",
-          description: "Short-term or long-term staffing solutions to meet project needs"
-        },
-        reliable: {
-          title: "Reliable Service",
-          description: "Dependable workers who show up on time and ready to work"
-        },
-        safety: {
-          title: "Safety Focused",
-          description: "All workers trained in construction safety protocols and procedures"
-        }
-      },
-      process: {
-        title: "Helper Placement Process",
-        subtitle: "Quick, efficient process to get skilled helpers on your construction site."
-      },
-      cta: {
-        title: "Need Construction Support?",
-        description: "Get the skilled help you need for your construction projects. Reliable workers when you need them.",
-        getQuote: "Get Construction Help Quote"
-      }
-    },
-
-    // Student Moves Service
-    studentMovesService: {
-      hero: {
-        badge: "Student Moving Services",
-        title: "Student Moves",
-        subtitle: "Affordable moving services designed for students. Flexible, budget-friendly solutions for dorm, apartment, and seasonal moves.",
-        getQuote: "Get Student Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Student Moving Solutions",
-        description: "Specialized moving services for students with flexible scheduling, affordable rates, and understanding of student needs and budgets."
-      },
-      services: [
-        "Dorm Room Moves",
-        "Apartment Relocations",
-        "Seasonal Storage",
-        "Summer Break Moves",
-        "Study Abroad Storage",
-        "Shared Moving Services",
-        "Last-Minute Moves",
-        "Budget Moving Options"
-      ],
-      features: {
-        affordable: {
-          title: "Student-Friendly Pricing",
-          description: "Budget-conscious pricing designed for student finances"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Scheduling that works around academic calendars and student needs"
-        },
-        understanding: {
-          title: "Student Understanding",
-          description: "We understand the unique challenges and needs of student moves"
-        },
-        storage: {
-          title: "Storage Solutions",
-          description: "Affordable storage options for seasonal and study abroad needs"
-        }
-      },
-      process: {
-        title: "Student Move Process",
-        subtitle: "Streamlined moving process designed specifically for student needs and schedules."
-      },
-      cta: {
-        title: "Moving Made Easy for Students",
-        description: "Focus on your studies while we handle your move. Affordable, reliable service for students.",
-        getQuote: "Get Student Moving Quote"
-      }
-    },
-
-    // Senior Relocation Service
-    seniorRelocationService: {
-      hero: {
-        badge: "Senior Moving Specialists",
-        title: "Senior Relocation Services",
-        subtitle: "Compassionate moving services for seniors with comprehensive support, careful handling, and understanding of unique needs.",
-        getQuote: "Get Senior Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Compassionate Senior Moving",
-        description: "Specialized moving services for seniors with extra care, patience, and comprehensive support throughout the entire relocation process."
-      },
-      services: [
-        "Complete Relocation Management",
-        "Downsizing Assistance",
-        "Packing & Unpacking",
-        "Estate Sale Coordination",
-        "Donation Management",
-        "Setup & Organization",
-        "Family Coordination",
-        "Emotional Support"
-      ],
-      features: {
-        compassionate: {
-          title: "Compassionate Service",
-          description: "Understanding and patient approach to senior moving needs"
-        },
-        comprehensive: {
-          title: "Comprehensive Support",
-          description: "Full-service support from planning through final setup"
-        },
-        experienced: {
-          title: "Senior Experience",
-          description: "Specialized experience in senior relocation challenges and needs"
-        },
-        support: {
-          title: "Family Support",
-          description: "Support and communication with family members throughout the process"
-        }
-      },
-      process: {
-        title: "Senior Relocation Process",
-        subtitle: "Caring, comprehensive process designed specifically for senior moving needs."
-      },
-      cta: {
-        title: "Caring Support for Senior Moves",
-        description: "Make the transition easier with our compassionate senior relocation services.",
-        getQuote: "Get Senior Moving Quote"
-      }
-    },
-
-    // Packing Services
-    packingService: {
-      hero: {
-        badge: "Professional Packing",
-        title: "Packing & Furniture Services",
-        subtitle: "Expert packing services and furniture handling for moves and storage. Protect your belongings with professional packing techniques.",
-        getQuote: "Get Packing Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Packing Excellence",
-        description: "Protect your valuable belongings with our expert packing services using quality materials and proven techniques for safe transport and storage."
-      },
-      services: [
-        "Complete Packing Service",
-        "Fragile Item Packing",
-        "Furniture Wrapping",
-        "Custom Crating",
-        "Unpacking Services",
-        "Furniture Assembly",
-        "Picture & Art Packing",
-        "Electronics Packing"
-      ],
-      features: {
-        professional: {
-          title: "Professional Techniques",
-          description: "Expert packing methods to ensure maximum protection during transport"
-        },
-        materials: {
-          title: "Quality Materials",
-          description: "Premium packing materials for optimal protection of your belongings"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick, systematic packing that saves you time and stress"
-        },
-        careful: {
-          title: "Careful Handling",
-          description: "Special attention to fragile and valuable items throughout the process"
-        }
-      },
-      process: {
-        title: "Packing Process",
-        subtitle: "Systematic packing approach ensures your belongings are protected every step of the way."
-      },
-      cta: {
-        title: "Protect Your Belongings",
-        description: "Ensure safe transport of your valuable items with our professional packing services.",
-        getQuote: "Get Packing Quote"
-      }
-    },
-
-    // Tiling Service
-    tilingService: {
-      hero: {
-        badge: "Professional Tiling Services",
-        title: "Tiling Services",
-        subtitle: "Expert tile installation for bathrooms, kitchens, floors, and walls with precision and quality craftsmanship.",
-        getQuote: "Get Tiling Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Tile Installation",
-        description: "Transform your space with our expert tiling services. We specialize in ceramic, porcelain, natural stone, and mosaic tile installation for residential and commercial properties."
-      },
-      services: [
-        "Bathroom Tiling",
-        "Kitchen Backsplashes",
-        "Floor Tiling",
-        "Wall Tiling",
-        "Natural Stone Installation",
-        "Mosaic Tiling",
-        "Tile Repair & Replacement",
-        "Waterproofing"
-      ],
-      features: {
-        quality: {
-          title: "Premium Quality Materials",
-          description: "We use only the highest quality tiles and adhesives for lasting results"
-        },
-        materials: {
-          title: "Wide Range of Materials",
-          description: "Ceramic, porcelain, natural stone, and specialty tiles available"
-        },
-        precision: {
-          title: "Precise Installation",
-          description: "Meticulous attention to detail ensures perfect alignment and finish"
-        },
-        warranty: {
-          title: "Workmanship Warranty",
-          description: "All tile installations come with our comprehensive warranty"
-        }
-      },
-      process: {
-        title: "Our Tiling Process",
-        subtitle: "From surface preparation to final sealing, we ensure perfect tile installation every time."
-      },
-      cta: {
-        title: "Ready for Beautiful New Tiles?",
-        description: "Contact us today for a free consultation and detailed quote for your tiling project.",
-        getQuote: "Get Free Tiling Quote"
-      }
-    },
-
-    // Kitchen Renovation Service
-    kitchenRenovationService: {
-      hero: {
-        badge: "Kitchen Renovation Experts",
-        title: "Kitchen Renovation",
-        subtitle: "Transform your kitchen with our complete renovation services. Modern designs, quality materials, and expert craftsmanship.",
-        getQuote: "Get Kitchen Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Kitchen Transformation",
-        description: "Create the kitchen of your dreams with our full renovation services. From design consultation to final installation, we handle every aspect of your kitchen renovation project."
-      },
-      services: [
-        "Kitchen Design & Planning",
-        "Cabinet Installation",
-        "Countertop Installation",
-        "Appliance Integration",
-        "Plumbing & Electrical",
-        "Flooring Installation",
-        "Backsplash Tiling",
-        "Lighting Design"
-      ],
-      features: {
-        custom: {
-          title: "Custom Design Solutions",
-          description: "Tailored kitchen designs that match your lifestyle and preferences"
-        },
-        quality: {
-          title: "Quality Craftsmanship",
-          description: "Expert installation using premium materials and proven techniques"
-        },
-        timeline: {
-          title: "Efficient Timeline",
-          description: "Projects completed on schedule with minimal disruption to your home"
-        },
-        warranty: {
-          title: "Comprehensive Warranty",
-          description: "Full warranty coverage on all materials and workmanship"
-        }
-      },
-      process: {
-        title: "Kitchen Renovation Process",
-        subtitle: "Our systematic approach ensures your kitchen renovation is completed to perfection."
-      },
-      cta: {
-        title: "Ready for Your Dream Kitchen?",
-        description: "Start your kitchen transformation today with a free design consultation and detailed quote.",
-        getQuote: "Get Free Kitchen Quote"
-      }
-    },
-
-    // Bathroom Remodel Service
-    bathroomRemodelService: {
-      hero: {
-        badge: "Bathroom Remodeling Specialists",
-        title: "Bathroom Remodeling",
-        subtitle: "Complete bathroom renovations with modern fixtures, quality materials, and expert installation throughout the Netherlands.",
-        getQuote: "Get Bathroom Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Bathroom Renovation",
-        description: "Transform your bathroom into a modern, functional space with our comprehensive remodeling services. We handle everything from design to final installation."
-      },
-      services: [
-        "Bathroom Design & Layout",
-        "Plumbing & Electrical",
-        "Tile Installation",
-        "Fixture Installation",
-        "Vanity & Storage Solutions",
-        "Shower & Bath Installation",
-        "Waterproofing",
-        "Ventilation Systems"
-      ],
-      features: {
-        modern: {
-          title: "Modern Design Solutions",
-          description: "Contemporary bathroom designs with the latest fixtures and finishes"
-        },
-        plumbing: {
-          title: "Complete Plumbing Services",
-          description: "Full plumbing installation and updates by certified professionals"
-        },
-        waterproof: {
-          title: "Waterproofing Expertise",
-          description: "Proper waterproofing to prevent moisture damage and ensure longevity"
-        },
-        fixtures: {
-          title: "Quality Fixtures",
-          description: "Premium bathroom fixtures and accessories for lasting performance"
-        }
-      },
-      process: {
-        title: "Bathroom Remodeling Process",
-        subtitle: "Our proven process ensures your bathroom renovation meets your expectations and timeline."
-      },
-      cta: {
-        title: "Ready for a New Bathroom?",
-        description: "Transform your bathroom with our expert remodeling services. Contact us for a free consultation.",
-        getQuote: "Get Free Bathroom Quote"
-      }
-    },
-
-    // House Cleaning Service
-    houseCleaningService: {
-      hero: {
-        badge: "Professional House Cleaning",
-        title: "House Cleaning Services",
-        subtitle: "Reliable residential cleaning services to keep your home spotless. Regular, deep cleaning, and move-in/out services available.",
-        getQuote: "Get Cleaning Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Residential Cleaning Excellence",
-        description: "Keep your home clean and healthy with our professional house cleaning services. We offer flexible scheduling and customized cleaning plans for every household."
-      },
-      services: [
-        "Regular House Cleaning",
-        "Deep Cleaning Services",
-        "Kitchen Cleaning",
-        "Bathroom Sanitization",
-        "Bedroom & Living Areas",
-        "Window Cleaning",
-        "Floor Care & Vacuuming",
-        "Dusting & Polishing"
-      ],
-      features: {
-        thorough: {
-          title: "Thorough Cleaning",
-          description: "Comprehensive cleaning checklist ensures no area is overlooked"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Weekly, bi-weekly, monthly, or one-time cleaning services available"
-        },
-        trusted: {
-          title: "Trusted & Insured",
-          description: "Background-checked staff with full insurance coverage"
-        },
-        supplies: {
-          title: "Eco-Friendly Supplies",
-          description: "Safe, non-toxic cleaning products that are gentle on your family and pets"
-        }
-      },
-      process: {
-        title: "Our House Cleaning Process",
-        subtitle: "Systematic approach to ensure consistent, high-quality cleaning results every visit."
-      },
-      cta: {
-        title: "Ready for a Spotless Home?",
-        description: "Experience the convenience of professional house cleaning. Book your service today.",
-        getQuote: "Schedule House Cleaning"
-      }
-    },
-
-    // Office Cleaning Service
-    officeCleaningService: {
-      hero: {
-        badge: "Commercial Office Cleaning",
-        title: "Office Cleaning Services",
-        subtitle: "Professional commercial cleaning services for offices, retail spaces, and business facilities across the Netherlands.",
-        getQuote: "Get Office Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Office Cleaning",
-        description: "Maintain a clean, healthy work environment with our comprehensive office cleaning services. We provide flexible scheduling to minimize disruption to your business operations."
-      },
-      services: [
-        "Daily Office Cleaning",
-        "Restroom Sanitization",
-        "Floor Care & Maintenance",
-        "Desk & Workstation Cleaning",
-        "Kitchen & Break Room",
-        "Trash & Recycling",
-        "Window & Glass Cleaning",
-        "Carpet Cleaning"
-      ],
-      features: {
-        professional: {
-          title: "Professional Standards",
-          description: "Trained cleaning staff following strict commercial cleaning protocols"
-        },
-        schedule: {
-          title: "Flexible Scheduling",
-          description: "Cleaning services during off-hours to avoid business disruption"
-        },
-        health: {
-          title: "Health & Safety Focus",
-          description: "Sanitization and disinfection protocols to maintain workplace health"
-        },
-        customized: {
-          title: "Customized Service Plans",
-          description: "Tailored cleaning programs to meet your specific business needs"
-        }
-      },
-      process: {
-        title: "Office Cleaning Process",
-        subtitle: "Systematic commercial cleaning approach ensures consistent results and professional standards."
-      },
-      cta: {
-        title: "Ready for a Cleaner Workspace?",
-        description: "Improve your workplace environment with our professional office cleaning services.",
-        getQuote: "Get Office Cleaning Quote"
-      }
-    },
-
-    // Garden Design Service
-    gardenDesignService: {
-      hero: {
-        badge: "Creative Garden Design",
-        title: "Garden Design Services",
-        subtitle: "Transform your outdoor space with custom garden design and landscaping solutions tailored to the Dutch climate and your vision.",
-        getQuote: "Get Design Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Custom Garden Design",
-        description: "Create beautiful, functional outdoor spaces with our professional garden design services. We combine creativity, sustainability, and practicality to design gardens that thrive in the Netherlands."
-      },
-      services: [
-        "Garden Design & Planning",
-        "Plant Selection & Layout",
-        "Hardscape Design",
-        "Irrigation Planning",
-        "Seasonal Garden Design",
-        "Sustainable Landscaping",
-        "Garden Installation",
-        "Maintenance Planning"
-      ],
-      features: {
-        creative: {
-          title: "Creative Design Solutions",
-          description: "Unique garden designs that reflect your personality and enhance your property"
-        },
-        sustainable: {
-          title: "Sustainable Practices",
-          description: "Eco-friendly designs using native plants and water-efficient methods"
-        },
-        maintenance: {
-          title: "Low-Maintenance Options",
-          description: "Beautiful gardens designed for easy care and long-term sustainability"
-        },
-        consultation: {
-          title: "Expert Consultation",
-          description: "Professional advice on plant selection, soil conditions, and garden care"
-        }
-      },
-      process: {
-        title: "Garden Design Process",
-        subtitle: "From initial consultation to final installation, we guide you through every step of creating your perfect garden."
-      },
-      cta: {
-        title: "Ready to Transform Your Garden?",
-        description: "Start creating your dream outdoor space with our professional garden design services.",
-        getQuote: "Get Free Design Consultation"
-      }
-    },
-
-    // Garden Maintenance Service
-    gardenMaintenanceService: {
-      hero: {
-        badge: "Professional Garden Care",
-        title: "Garden Maintenance",
-        subtitle: "Keep your garden beautiful year-round with our comprehensive maintenance services including pruning, planting, and seasonal care.",
-        getQuote: "Get Maintenance Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Garden Care",
-        description: "Maintain the beauty and health of your garden with our professional maintenance services. Regular care ensures your outdoor space remains vibrant throughout the seasons."
-      },
-      services: [
-        "Lawn Care & Mowing",
-        "Pruning & Trimming",
-        "Weeding & Pest Control",
-        "Fertilization Programs",
-        "Seasonal Planting",
-        "Irrigation Maintenance",
-        "Garden Cleanup",
-        "Tree & Shrub Care"
-      ],
-      features: {
-        regular: {
-          title: "Regular Maintenance Plans",
-          description: "Scheduled visits to keep your garden healthy and beautiful year-round"
-        },
-        seasonal: {
-          title: "Seasonal Care Programs",
-          description: "Specialized treatments for spring preparation, summer care, and winter protection"
-        },
-        equipment: {
-          title: "Professional Equipment",
-          description: "Commercial-grade tools and equipment for efficient, quality results"
-        },
-        expertise: {
-          title: "Horticultural Expertise",
-          description: "Knowledgeable staff with extensive plant and garden care experience"
-        }
-      },
-      process: {
-        title: "Garden Maintenance Process",
-        subtitle: "Our systematic approach ensures your garden receives the right care at the right time."
-      },
-      cta: {
-        title: "Keep Your Garden Beautiful",
-        description: "Maintain your garden's beauty with our professional maintenance services.",
-        getQuote: "Start Maintenance Plan"
-      }
-    },
-
-    // Local Residential Moves Service
-    localResidentialMovesService: {
-      hero: {
-        badge: "Local Moving Specialists",
-        title: "Local Residential Moves",
-        subtitle: "Stress-free local moving services for homes and apartments within the Netherlands. Professional, careful, and efficient relocations.",
-        getQuote: "Get Moving Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Local Moving Excellence",
-        description: "Make your local move smooth and stress-free with our professional residential moving services. We handle everything from packing to unpacking in your new home."
-      },
-      services: [
-        "Local Home Moving",
-        "Apartment Relocations",
-        "Packing & Unpacking",
-        "Furniture Protection",
-        "Loading & Unloading",
-        "Short-Distance Transport",
-        "Same-Day Moving",
-        "Storage Solutions"
-      ],
-      features: {
-        local: {
-          title: "Local Area Expertise",
-          description: "Extensive knowledge of local areas, traffic patterns, and best routes"
-        },
-        careful: {
-          title: "Careful Handling",
-          description: "Professional techniques to protect your furniture and belongings"
-        },
-        efficient: {
-          title: "Efficient Service",
-          description: "Quick, organized moves that minimize time and disruption"
-        },
-        affordable: {
-          title: "Transparent Pricing",
-          description: "Clear, upfront pricing with no hidden fees or surprises"
-        }
-      },
-      process: {
-        title: "Local Moving Process",
-        subtitle: "Our streamlined process ensures your local move is completed efficiently and safely."
-      },
-      cta: {
-        title: "Ready for Your Local Move?",
-        description: "Make your next move stress-free with our professional local moving services.",
-        getQuote: "Get Free Moving Quote"
-      }
-    },
-
-    // Office Business Relocations Service
-    officeBusinessRelocationsService: {
-      hero: {
-        badge: "Commercial Relocation Experts",
-        title: "Office & Business Relocations",
-        subtitle: "Professional commercial moving services for offices, retail stores, and businesses with minimal downtime and maximum efficiency.",
-        getQuote: "Get Business Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Business Relocation Specialists",
-        description: "Relocate your business with confidence. Our commercial moving services are designed to minimize downtime and ensure your business operations resume quickly in your new location."
-      },
-      services: [
-        "Office Relocations",
-        "Retail Store Moving",
-        "Equipment Transportation",
-        "Furniture Disassembly/Assembly",
-        "IT Equipment Moving",
-        "File & Document Transport",
-        "Weekend & After-Hours Moving",
-        "Storage & Logistics"
-      ],
-      features: {
-        minimal: {
-          title: "Minimal Downtime",
-          description: "Strategic planning to minimize business interruption during the move"
-        },
-        secure: {
-          title: "Secure Handling",
-          description: "Special care for sensitive equipment, documents, and valuable assets"
-        },
-        coordination: {
-          title: "Project Coordination",
-          description: "Dedicated move coordinator to manage every aspect of your relocation"
-        },
-        setup: {
-          title: "Quick Setup",
-          description: "Efficient unpacking and setup to get your business operational quickly"
-        }
-      },
-      process: {
-        title: "Business Relocation Process",
-        subtitle: "Our proven process ensures your business move is executed smoothly with minimal disruption."
-      },
-      cta: {
-        title: "Planning a Business Move?",
-        description: "Trust our commercial relocation experts for a seamless business move.",
-        getQuote: "Get Business Moving Quote"
-      }
-    },
-
-    // Moving service specific translations
-    movingProcess: "Our Moving Process",
-    movingProcessDesc: "We follow a systematic approach to ensure your move is stress-free and efficient.",
-    assessment: "Assessment",
-    assessmentDesc: "We evaluate your moving needs and provide a detailed plan.",
-    packing: "Packing",
-    packingDesc: "Professional packing using quality materials to protect your belongings.",
-    movingDesc: "Safe transportation of your items to the new location.",
-    setup: "Setup",
-    setupDesc: "Unpacking and arranging your belongings in your new space.",
-    readyToMove: "Ready to Move?",
-    movingQuoteDesc: "Contact us today for a personalized moving quote and consultation.",
-    freeMovingQuote: "Get Free Moving Quote",
-
-    // Landscaping service specific translations
-    yearRoundCare: "Year-Round Garden Care",
-    seasonalMaintenance: "Seasonal Maintenance Programs",
-    spring: "Spring",
-    gardenCleanup: "Garden Cleanup",
-    plantingPrep: "Planting Preparation",
-    fertilization: "Fertilization",
-    summer: "Summer",
-    irrigationSetup: "Irrigation Setup",
-    lawnCare: "Lawn Care",
-    pestControl: "Pest Control",
-    fall: "Fall",
-    leafRemoval: "Leaf Removal",
-    plantProtection: "Plant Protection",
-    winterPrep: "Winter Preparation",
-    winter: "Winter",
-    treeCare: "Tree Care",
-    gardenPlanning: "Garden Planning",
-    hardscapeMaintenance: "Hardscape Maintenance",
-    transformOutdoorSpace: "Transform Your Outdoor Space",
-    landscapingConsultation: "Contact us today for expert landscaping consultation and design services.",
-    freeConsultation: "Get Free Consultation",
-
-    // Service Pages Translations
-    tilingService: {
-      hero: {
-        badge: "Professional Tiling Services",
-        title: "Tiling Services",
-        subtitle: "Expert tile installation for bathrooms, kitchens, floors, and walls with precision and quality craftsmanship.",
-        getQuote: "Get Tiling Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Tile Installation",
-        description: "Transform your space with our expert tiling services. We specialize in ceramic, porcelain, natural stone, and mosaic tile installation for residential and commercial properties."
-      },
-      services: [
-        "Bathroom Tiling",
-        "Kitchen Backsplashes",
-        "Floor Tiling",
-        "Wall Tiling",
-        "Natural Stone Installation",
-        "Mosaic Tiling",
-        "Tile Repair & Replacement",
-        "Waterproofing"
-      ],
-      features: {
-        quality: {
-          title: "Premium Quality Materials",
-          description: "We use only the highest quality tiles and adhesives for lasting results"
-        },
-        materials: {
-          title: "Wide Range of Materials",
-          description: "Ceramic, porcelain, natural stone, and specialty tiles available"
-        },
-        precision: {
-          title: "Precise Installation",
-          description: "Meticulous attention to detail ensures perfect alignment and finish"
-        },
-        warranty: {
-          title: "Workmanship Warranty",
-          description: "All tile installations come with our comprehensive warranty"
-        }
-      },
-      process: {
-        title: "Our Tiling Process",
-        subtitle: "From surface preparation to final sealing, we ensure perfect tile installation every time."
-      },
-      cta: {
-        title: "Ready for Beautiful New Tiles?",
-        description: "Contact us today for a free consultation and detailed quote for your tiling project.",
-        getQuote: "Get Free Tiling Quote"
-      }
-    },
-
-    kitchenRenovationService: {
-      hero: {
-        badge: "Kitchen Renovation Experts",
-        title: "Kitchen Renovation",
-        subtitle: "Transform your kitchen with our complete renovation services. Modern designs, quality materials, and expert craftsmanship.",
-        getQuote: "Get Kitchen Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Kitchen Transformation",
-        description: "Create the kitchen of your dreams with our full renovation services. From design consultation to final installation, we handle every aspect of your kitchen renovation project."
-      },
-      services: [
-        "Kitchen Design & Planning",
-        "Cabinet Installation",
-        "Countertop Installation",
-        "Appliance Integration",
-        "Plumbing & Electrical",
-        "Flooring Installation",
-        "Backsplash Tiling",
-        "Lighting Design"
-      ],
-      features: {
-        custom: {
-          title: "Custom Design Solutions",
-          description: "Tailored kitchen designs that match your lifestyle and preferences"
-        },
-        quality: {
-          title: "Quality Craftsmanship",
-          description: "Expert installation using premium materials and proven techniques"
-        },
-        timeline: {
-          title: "Efficient Timeline",
-          description: "Projects completed on schedule with minimal disruption to your home"
-        },
-        warranty: {
-          title: "Comprehensive Warranty",
-          description: "Full warranty coverage on all materials and workmanship"
-        }
-      },
-      process: {
-        title: "Kitchen Renovation Process",
-        subtitle: "Our systematic approach ensures your kitchen renovation is completed to perfection."
-      },
-      cta: {
-        title: "Ready for Your Dream Kitchen?",
-        description: "Start your kitchen transformation today with a free design consultation and detailed quote.",
-        getQuote: "Get Free Kitchen Quote"
-      }
-    },
-
-    bathroomRemodelService: {
-      hero: {
-        badge: "Bathroom Remodeling Specialists",
-        title: "Bathroom Remodeling",
-        subtitle: "Complete bathroom renovations with modern fixtures, quality materials, and expert installation throughout the Netherlands.",
-        getQuote: "Get Bathroom Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Complete Bathroom Renovation",
-        description: "Transform your bathroom into a modern, functional space with our comprehensive remodeling services. We handle everything from design to final installation."
-      },
-      services: [
-        "Bathroom Design & Layout",
-        "Plumbing & Electrical",
-        "Tile Installation",
-        "Fixture Installation",
-        "Vanity & Storage Solutions",
-        "Shower & Bath Installation",
-        "Waterproofing",
-        "Ventilation Systems"
-      ],
-      features: {
-        modern: {
-          title: "Modern Design Solutions",
-          description: "Contemporary bathroom designs with the latest fixtures and finishes"
-        },
-        plumbing: {
-          title: "Complete Plumbing Services",
-          description: "Full plumbing installation and updates by certified professionals"
-        },
-        waterproof: {
-          title: "Waterproofing Expertise",
-          description: "Proper waterproofing to prevent moisture damage and ensure longevity"
-        },
-        fixtures: {
-          title: "Quality Fixtures",
-          description: "Premium bathroom fixtures and accessories for lasting performance"
-        }
-      },
-      process: {
-        title: "Bathroom Remodeling Process",
-        subtitle: "Our proven process ensures your bathroom renovation meets your expectations and timeline."
-      },
-      cta: {
-        title: "Ready for a New Bathroom?",
-        description: "Transform your bathroom with our expert remodeling services. Contact us for a free consultation.",
-        getQuote: "Get Free Bathroom Quote"
-      }
-    },
-
-    houseCleaningService: {
-      hero: {
-        badge: "Professional House Cleaning",
-        title: "House Cleaning Services",
-        subtitle: "Reliable residential cleaning services to keep your home spotless. Regular, deep cleaning, and move-in/out services available.",
-        getQuote: "Get Cleaning Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Residential Cleaning Excellence",
-        description: "Keep your home clean and healthy with our professional house cleaning services. We offer flexible scheduling and customized cleaning plans for every household."
-      },
-      services: [
-        "Regular House Cleaning",
-        "Deep Cleaning Services",
-        "Kitchen Cleaning",
-        "Bathroom Sanitization",
-        "Bedroom & Living Areas",
-        "Window Cleaning",
-        "Floor Care & Vacuuming",
-        "Dusting & Polishing"
-      ],
-      features: {
-        thorough: {
-          title: "Thorough Cleaning",
-          description: "Comprehensive cleaning checklist ensures no area is overlooked"
-        },
-        flexible: {
-          title: "Flexible Scheduling",
-          description: "Weekly, bi-weekly, monthly, or one-time cleaning services available"
-        },
-        trusted: {
-          title: "Trusted & Insured",
-          description: "Background-checked staff with full insurance coverage"
-        },
-        supplies: {
-          title: "Eco-Friendly Supplies",
-          description: "Safe, non-toxic cleaning products that are gentle on your family and pets"
-        }
-      },
-      process: {
-        title: "Our House Cleaning Process",
-        subtitle: "Systematic approach to ensure consistent, high-quality cleaning results every visit."
-      },
-      cta: {
-        title: "Ready for a Spotless Home?",
-        description: "Experience the convenience of professional house cleaning. Book your service today.",
-        getQuote: "Schedule House Cleaning"
-      }
-    },
-
-    officeCleaningService: {
-      hero: {
-        badge: "Commercial Office Cleaning",
-        title: "Office Cleaning Services",
-        subtitle: "Professional commercial cleaning services for offices, retail spaces, and business facilities across the Netherlands.",
-        getQuote: "Get Office Quote",
-        callNow: "Call Now"
-      },
-      overview: {
-        title: "Professional Office Cleaning",
-        description: "Maintain a clean, healthy work environment with our comprehensive office cleaning services. We provide flexible scheduling to minimize disruption to your business operations."
-      },
-      services: [
-        "Daily Office Cleaning",
-        "Restroom Sanitization",
-        "Floor Care & Maintenance",
-        "Desk & Workstation Cleaning",
-        "Kitchen & Break Room",
-        "Trash & Recycling",
-        "Window & Glass Cleaning",
-        "Carpet Cleaning"
-      ],
-      features: {
-        professional: {
-          title: "Professional Standards",
-          description: "Trained cleaning staff following strict commercial cleaning protocols"
-        },
-        schedule: {
-          title: "Flexible Scheduling",
-          description: "Cleaning services during off-hours to avoid business disruption"
-        },
-        health: {
-          title: "Health & Safety Focus",
-          description: "Sanitization and disinfection protocols to maintain workplace health"
-        },
-        customized: {
-          title: "Customized Service Plans",
-          description: "Tailored cleaning programs to meet your specific business needs"
-        }
-      },
-      process: {
-        title: "Office Cleaning Process",
-        subtitle: "Systematic commercial cleaning approach ensures consistent results and professional standards."
-      },
-      cta: {
-        title: "Ready for a Cleaner Workspace?",
-        description: "Improve your workplace environment with our professional office cleaning services.",
-        getQuote: "Get Office Cleaning Quote"
+        title: "Specialized Services",
+        description: "Custom specialized cleaning services tailored to your unique requirements and specific cleaning challenges"
       }
     },
 
@@ -5906,30 +3659,46 @@ export const translations: Record<string, TranslationStrings> = {
           description: "Every decision we make is centered around providing exceptional value and service to our clients."
         },
         innovation: {
-          title: "Innovation",
-          description: "We embrace new technologies and methods to deliver better, more efficient solutions."
+          title: "Innovatie",
+          description: "We omarmen nieuwe technologieën en methoden om betere, efficiëntere oplossingen te leveren."
         }
       },
       team: {
-        title: "Meet Our Team",
-        subtitle: "The experienced professionals who make Clentra B.V. your trusted partner for all your service needs.",
+        title: "Ontmoet Ons Team",
+        subtitle: "De ervaren professionals die Clentra B.V. uw vertrouwde partner maken voor al uw dienstverlening.",
         founder: {
-          role: "Founder & CEO",
-          description: "With over 15 years in the industry, Jan leads our team with a vision for excellence and customer satisfaction."
+          role: "Oprichter & CEO",
+          description: "Met meer dan 15 jaar ervaring in de branche leidt Jan ons team met een visie voor excellentie en klanttevredenheid."
         },
         operations: {
           role: "Operations Manager",
-          description: "Maria ensures smooth operations across all our services, maintaining quality and efficiency."
+          description: "Maria zorgt voor soepele operaties in al onze diensten, waarbij kwaliteit en efficiëntie worden gehandhaafd."
         },
         construction: {
-          role: "Construction Manager",
-          description: "Pieter brings 20+ years of construction expertise, leading our building and renovation projects."
+          role: "Bouwmanager",
+          description: "Pieter brengt 20+ jaar bouwexpertise mee en leidt onze bouw- en renovatieprojecten."
         }
       },
       cta: {
-        title: "Ready to Work Together?",
-        description: "Join the 200+ satisfied clients who trust Clentra B.V. for their service needs.",
-        services: "View Services"
+        title: "Klaar om Samen te Werken?",
+        description: "Sluit u aan bij de 200+ tevreden klanten die Clentra B.V. vertrouwen voor hun dienstverlening.",
+        services: "Bekijk Diensten"
+      },
+      whyChoose: {
+        title: "Waarom Kiezen voor Clentra B.V.?",
+        subtitle: "Wij zijn uw vertrouwde partner voor uitgebreide multiservice oplossingen in heel Nederland",
+        licensed: {
+          title: "Gelicentieerd & Verzekerd",
+          description: "Volledig gelicentieerde aannemer met uitgebreide verzekeringsdekking voor volledige gemoedsrust"
+        },
+        expertTeam: {
+          title: "Vakkundig Team",
+          description: "Vakkundige professionals met jarenlange ervaring in bouw, schoonmaak, tuinarchitectuur en verhuisservices"
+        },
+        qualityGuarantee: {
+          title: "Kwaliteitsgarantie",
+          description: "100% tevredenheidsgarantie op al onze diensten met transparante prijzen en betrouwbare levering"
+        }
       }
     }
   },
@@ -5952,6 +3721,8 @@ export const translations: Record<string, TranslationStrings> = {
     servicesTitle: "Onze Professionele Diensten",
     servicesSubtitle: "Uitgebreide oplossingen in vier belangrijke sectoren, geleverd met expertise en betrouwbaarheid waar u op kunt vertrouwen.",
     learnMore: "Meer Informatie",
+    
+
 
     construction: {
       title: "Bouw",
@@ -6066,6 +3837,10 @@ export const translations: Record<string, TranslationStrings> = {
 
     // Contact Page Sections - Dutch
     contactPage: {
+      servicesOverview: {
+        title: "Onze Professionele Diensten",
+        subtitle: "Krijg deskundige service in bouw, schoonmaak, tuinonderhoud en verhuizen"
+      },
       contactMethods: {
         callUs: {
           title: "Bel Ons Nu",
@@ -6159,7 +3934,8 @@ export const translations: Record<string, TranslationStrings> = {
     urgentService: {
       title: "Directe Service Nodig?",
       description: "Voor urgente verzoeken of spoeddiensten, bel ons direct. We zijn er om te helpen!",
-      callNow: "Bel Nu"
+      callNow: "Bel Nu",
+      emailUs: "E-mail Ons"
     },
 
     companyDescription: "Clentra B.V. is uw vertrouwde Nederlandse multidienst aannemer, die premium oplossingen levert voor bouw, schoonmaak, tuinonderhoud en verhuisdiensten. Professioneel, betrouwbaar en uitgebreid.",
@@ -6483,6 +4259,97 @@ export const translations: Record<string, TranslationStrings> = {
       }
     },
 
+    constructionService: {
+      hero: {
+        badge: "Professionele Bouwdiensten",
+        title: "Bouwdiensten",
+        subtitle: "Complete bouw- en renovatieoplossingen voor residentiële en commerciële projecten door heel Nederland.",
+        getQuote: "Gratis Offerte",
+        callNow: "Bel Nu"
+      },
+      overview: {
+        title: "Kwaliteitsbouwoplossingen",
+        description: "Van keukenrenovaties tot complete woningverbouwingen, leveren we hoogwaardige bouwdiensten met deskundig vakmanschap en aandacht voor detail."
+      },
+      services: [
+        "Keukenrenovaties",
+        "Badkamerverbouwing",
+        "Woninguitbreidingen",
+        "Dakwerk & Reparaties",
+        "Vloerinstallatie",
+        "Interieurverf",
+        "Elektrisch Werk",
+        "Loodgietersdiensten"
+      ],
+      projectGallery: {
+        modernKitchen: {
+          title: "Moderne Keukenrenovatie",
+          description: "Complete keukentransformatie met moderne apparaten"
+        },
+        bathroomRemodel: {
+          title: "Badkamerverbouwing",
+          description: "Luxe badkamerrenovatie met premium armaturen"
+        },
+        homeExtension: {
+          title: "Woninguitbreiding",
+          description: "Mooie woninguitbreiding voor extra woonruimte"
+        },
+        commercialProject: {
+          title: "Commercieel Project",
+          description: "Professioneel kantoorrenovatieproject"
+        }
+      },
+      features: {
+        licensed: {
+          title: "Gelicentieerd & Verzekerd",
+          description: "Volledig gelicentieerde aannemers met uitgebreide verzekeringsdekking"
+        },
+        quality: {
+          title: "Kwaliteit Gegarandeerd",
+          description: "We staan achter ons werk met een tevredenheidsgarantie"
+        },
+        onTime: {
+          title: "Op Tijd Voltooid",
+          description: "Projecten voltooid volgens schema en binnen budget"
+        },
+        expertTeam: {
+          title: "Deskundig Team",
+          description: "Vakkundige ambachtslieden met jarenlange ervaring"
+        }
+      },
+      process: {
+        title: "Onze Professionele Diensten",
+        subtitle: "Ons gestroomlijnde proces zorgt voor kwaliteitsresultaten van begin tot eind",
+        steps: {
+          consultation: {
+            step: "01",
+            title: "Consultatie",
+            description: "Gratis consultatie en projectbeoordeling"
+          },
+          planning: {
+            step: "02", 
+            title: "Planning",
+            description: "Gedetailleerde planning en ontwerpfase"
+          },
+          construction: {
+            step: "03",
+            title: "Bouw", 
+            description: "Professionele bouwuitvoering"
+          },
+          completion: {
+            step: "04",
+            title: "Voltooiing",
+            description: "Definitieve inspectie en projectoverdracht"
+          }
+        }
+      },
+      cta: {
+        title: "Klaar om uw bouwproject te starten?",
+        description: "Krijg een gratis consultatie en offerte voor uw bouwbehoeften",
+        getQuote: "Gratis Offerte"
+      }
+    },
+
     movingService: {
       hero: {
         badge: "Professionele Verhuisdiensten",
@@ -6622,12 +4489,55 @@ export const translations: Record<string, TranslationStrings> = {
       },
       process: {
         title: "Ons Bouwproces",
-        subtitle: "Van eerste consultatie tot projectafronding, volgen we een bewezen proces om uitzonderlijke resultaten te garanderen."
+        subtitle: "Van eerste consultatie tot projectafronding, volgen we een bewezen proces om uitzonderlijke resultaten te garanderen.",
+        steps: {
+          consultation: { step: "01", title: "Consultatie", description: "Gratis consultatie en projectbeoordeling" },
+          planning: { step: "02", title: "Planning", description: "Gedetailleerde planning en ontwerpfase" },
+          construction: { step: "03", title: "Bouw", description: "Professionele bouwuitvoering" },
+          completion: { step: "04", title: "Voltooiing", description: "Definitieve inspectie en projectoverdracht" }
+        }
       },
       cta: {
         title: "Klaar om Uw Bouwproject te Starten?",
         description: "Neem vandaag contact met ons op voor een gratis consultatie en gedetailleerde offerte voor uw bouwbehoeften.",
         getQuote: "Krijg Gratis Bouwofferte"
+      },
+      serviceCards: {
+        constructionWorkHelpers: {
+          title: "Bouwhulpen",
+          description: "Bekwame bouwassistenten en arbeiders voor alle soorten bouwprojecten met deskundig vakmanschap",
+          badge: "Expert Team"
+        },
+        renovations: {
+          title: "Renovaties",
+          description: "Complete woning- en kantoorrenovatiediensten met moderne ontwerpoplossingen en premium afwerkingen",
+          badge: "Complete Transformatie"
+        },
+        bathroomRemodel: {
+          title: "Badkamerverbouwing",
+          description: "Transformeer uw badkamer met luxe armaturen, eigentijds ontwerp en spa-achtige ervaringen",
+          badge: "Luxe Ontwerp"
+        },
+        kitchenRenovation: {
+          title: "Keukenrenovatie",
+          description: "Aangepaste keukenontwerp en renovatie met premium apparaten, slimme opslag en elegante afwerkingen",
+          badge: "Premium Kwaliteit"
+        },
+        painting: {
+          title: "Schilderwerk",
+          description: "Professionele binnen- en buitenschilderdiensten met premium materialen en perfecte afwerkingen",
+          badge: "Artistieke Touch"
+        },
+        tiling: {
+          title: "Tegelwerk",
+          description: "Deskundige keramische, porselein, steen en luxe tegelinstallatie voor vloeren, muren en speciale gebieden",
+          badge: "Precisiewerk"
+        },
+        othersOnRequest: {
+          title: "Anderen op Verzoek",
+          description: "Aangepaste bouwdiensten inclusief elektrisch werk, loodgieterswerk, timmerwerk en gespecialiseerd aannemerswerk",
+          badge: "Aangepaste Oplossingen"
+        }
       }
     },
 
@@ -6774,49 +4684,49 @@ export const translations: Record<string, TranslationStrings> = {
     },
 
     servicesPage: {
-      title: "Our Professional Services",
-      subtitle: "Comprehensive solutions across four key sectors, delivered with expertise and reliability you can trust.",
-      availableServices: "Available Services",
-      keyFeatures: "Key Features",
+      title: "Onze Professionele Diensten",
+      subtitle: "Uitgebreide oplossingen in vier belangrijke sectoren, geleverd met expertise en betrouwbaarheid waarop u kunt vertrouwen.",
+      availableServices: "Beschikbare Diensten",
+      keyFeatures: "Belangrijkste Kenmerken",
       construction: {
-        description: "Professional construction services from skilled craftsmen with years of experience in residential and commercial projects.",
+        description: "Professionele bouwdiensten van vakmensen met jarenlange ervaring in residentiële en commerciële projecten.",
         features: [
-          "Certified construction professionals",
-          "Quality materials and workmanship",
-          "Project management from start to finish",
-          "Fully insured and licensed work"
+          "Gecertificeerde bouwprofessionals",
+          "Kwalitatieve materialen en vakmanschap",
+          "Projectmanagement van begin tot eind",
+          "Volledig verzekerd en gelicentieerd werk"
         ]
       },
       cleaning: {
-        description: "Comprehensive cleaning solutions for homes, offices, and specialized surfaces with eco-friendly products.",
+        description: "Uitgebreide schoonmaakoplossingen voor woningen, kantoren en gespecialiseerde oppervlakken met milieuvriendelijke producten.",
         features: [
-          "Eco-friendly cleaning products",
-          "Flexible scheduling options",
-          "Trained and insured staff",
-          "Satisfaction guarantee"
+          "Milieuvriendelijke schoonmaakproducten",
+          "Flexibele planningsopties",
+          "Getraind en verzekerd personeel",
+          "Tevredenheidsgarantie"
         ]
       },
       landscaping: {
-        description: "Transform your outdoor spaces with our expert landscaping and garden maintenance services.",
+        description: "Transformeer uw buitenruimtes met onze deskundige tuinarchitectuur en tuinonderhoudsdiensten.",
         features: [
-          "Custom garden design",
-          "Seasonal maintenance programs",
-          "Sustainable practices",
-          "Plant care expertise"
+          "Maatwerk tuinontwerp",
+          "Seizoensgebonden onderhoudsprogramma's",
+          "Duurzame werkwijzen",
+          "Expertise in plantverzorging"
         ]
       },
       moving: {
-        description: "Stress-free relocation services with careful handling of your belongings and professional packing.",
+        description: "Stressvrije verhuisdiensten met zorgvuldige behandeling van uw bezittingen en professionele inpakservice.",
         features: [
-          "Professional packing materials",
-          "Careful handling of valuables",
-          "Storage solutions available",
-          "Timely and reliable service"
+          "Professionele inpakmaterialen",
+          "Zorgvuldige behandeling van waardevolle spullen",
+          "Opslagoplossingen beschikbaar",
+          "Tijdige en betrouwbare service"
         ]
       },
       cta: {
-        title: "Ready to Get Started?",
-        description: "Contact us today for a free consultation and personalized quote for your project."
+        title: "Klaar om te beginnen?",
+        description: "Neem vandaag nog contact met ons op voor een gratis consult en een persoonlijke offerte."
       }
     },
 
@@ -7267,68 +5177,280 @@ export const translations: Record<string, TranslationStrings> = {
       }
     },
 
-    // About Page
-    aboutPage: {
-      title: "About Clentra B.V.",
-      subtitle: "Your trusted Dutch multiservice contractor with a commitment to excellence, reliability, and customer satisfaction.",
-      experience: "Years of Experience",
-      badges: {
-        certified: "Certified Professional",
-        insured: "Fully Insured",
-        rated: "5-Star Rated"
+    // Projects Page
+    projectsPage: {
+      hero: {
+        badge: "Ons Werk Portfolio",
+        title: "Onze Projecten",
+        subtitle: "Ontdek ons uitgebreide portfolio van succesvolle projecten in bouw, schoonmaak, tuinonderhoud en verhuisservices"
       },
-      story: {
-        title: "Our Story",
-        paragraph1: "Founded in the heart of Amsterdam, Clentra B.V. was born from a simple vision: to provide comprehensive, reliable services that meet all of our clients' needs under one roof. What started as a small team of dedicated professionals has grown into a trusted multiservice contractor serving clients throughout the Netherlands.",
-        paragraph2: "Our journey began with construction services, but we quickly recognized the need for integrated solutions. Today, we offer construction, cleaning, landscaping, and moving services, all delivered with the same commitment to quality and customer satisfaction that has defined us from the beginning.",
-        paragraph3: "With over 500 completed projects and 200+ satisfied clients, we've built our reputation on trust, quality, and reliability. Every member of our team shares our commitment to excellence, ensuring that every project, regardless of size, receives the attention and expertise it deserves.",
-        cta: "Partner With Us"
-      },
-      achievements: {
-        title: "Our Achievements",
-        subtitle: "Numbers that speak to our commitment to excellence and customer satisfaction.",
-        satisfaction: "Customer Satisfaction"
-      },
-      values: {
-        title: "Our Core Values",
-        subtitle: "The principles that guide every aspect of our work and define who we are as a company.",
-        excellence: {
-          title: "Professional Excellence",
-          description: "We maintain the highest standards in every project, using quality materials and proven techniques."
+      categories: {
+        title: "Project Categorieën",
+        subtitle: "Door de jaren heen hebben we honderden projecten voltooid in onze vier hoofddienstgebieden",
+        construction: {
+          title: "Bouwprojecten",
+          count: "150+",
+          description: "Residentiële en commerciële bouwprojecten"
         },
-        reliability: {
-          title: "Trust & Reliability",
-          description: "Our clients count on us to deliver on time, within budget, and to their exact specifications."
+        cleaning: {
+          title: "Schoonmaakdiensten",
+          count: "500+",
+          description: "Commerciële en residentiële schoonmaakcontracten"
         },
-        customer: {
-          title: "Customer Focus",
-          description: "Every decision we make is centered around providing exceptional value and service to our clients."
+        landscaping: {
+          title: "Tuinprojecten",
+          count: "200+",
+          description: "Tuinontwerp en onderhoudsprojecten"
         },
-        innovation: {
-          title: "Innovation",
-          description: "We embrace new technologies and methods to deliver better, more efficient solutions."
+        moving: {
+          title: "Verhuisservices",
+          count: "300+",
+          description: "Residentiële en kantoorverhuizingen"
         }
       },
-      team: {
-        title: "Meet Our Team",
-        subtitle: "The experienced professionals who make Clentra B.V. your trusted partner for all your service needs.",
-        founder: {
-          role: "Founder & CEO",
-          description: "With over 15 years in the industry, Jan leads our team with a vision for excellence and customer satisfaction."
-        },
-        operations: {
-          role: "Operations Manager",
-          description: "Maria ensures smooth operations across all our services, maintaining quality and efficiency."
-        },
-        construction: {
-          role: "Construction Manager",
-          description: "Pieter brings 20+ years of construction expertise, leading our building and renovation projects."
+      featured: {
+        title: "Uitgelichte Projecten",
+        subtitle: "Ontdek enkele van onze meest succesvolle en impactvolle projecten die onze expertise en toewijding aan excellentie tonen",
+        projects: {
+          officeRenovation: {
+            title: "Moderne Kantoorcomplex Renovatie",
+            category: "Bouw",
+            location: "Amsterdam",
+            description: "Complete renovatie van een 5-verdiepingen kantoorgebouw inclusief modern interieurontwerp, HVAC-systemen en duurzame materialen.",
+            services: ["Bouw", "Interieurontwerp", "Projectmanagement"]
+          },
+          gardenDesign: {
+            title: "Luxe Residentiële Tuinontwerp",
+            category: "Tuinonderhoud",
+            location: "Utrecht",
+            description: "Ontwerp en installatie van een premium tuinruimte met duurzaam tuinontwerp en geautomatiseerde irrigatiesystemen.",
+            services: ["Tuinontwerp", "Irrigatie", "Onderhoud"]
+          },
+          relocation: {
+            title: "Hoofdkantoor Verhuizing",
+            category: "Verhuizen",
+            location: "Den Haag",
+            description: "Naadloze verhuizing van een 200-medewerker hoofdkantoor met minimale downtime en veilige behandeling van gevoelige apparatuur.",
+            services: ["Kantoorverhuizing", "Apparatuurbehandeling", "Setup"]
+          },
+          hospitalCleaning: {
+            title: "Ziekenhuis Grondige Reiniging Project",
+            category: "Schoonmaak",
+            location: "Rotterdam",
+            description: "Uitgebreide grondige reiniging en sanitatie van een groot ziekenhuis met gespecialiseerde medische procedures.",
+            services: ["Grondige Reiniging", "Sanitatie", "Medische Standaarden"]
+          },
+          residential: {
+            title: "Residentieel Complex Bouw",
+            category: "Bouw",
+            location: "Almere",
+            description: "Nieuw residentieel complex met 50 eenheden met energie-efficiënt ontwerp en moderne voorzieningen.",
+            services: ["Nieuwe Bouw", "Energie-efficiëntie", "Modern Ontwerp"]
+          },
+          shopping: {
+            title: "Winkelcentrum Onderhoud",
+            category: "Schoonmaak",
+            location: "Eindhoven",
+            description: "Doorlopende onderhouds- en schoonmaakdiensten voor een groot winkelcentrum met veel verkeer.",
+            services: ["Dagelijkse Reiniging", "Onderhoud", "Vloerverzorging"]
+          }
         }
       },
       cta: {
-        title: "Ready to Work Together?",
-        description: "Join the 200+ satisfied clients who trust Clentra B.V. for their service needs.",
-        services: "View Services"
+        title: "Klaar om Uw Project te Starten?",
+        description: "Sluit u aan bij honderden tevreden klanten die Clentra B.V. vertrouwen voor hun bouw-, schoonmaak-, tuinonderhoud- en verhuisbehoeften.",
+        startProject: "Start Uw Project",
+        viewServices: "Bekijk Alle Diensten"
+      }
+    },
+
+    // About Page
+    aboutPage: {
+      title: "Over Clentra B.V.",
+      subtitle: "Uw vertrouwde Nederlandse multidienst aannemer met een toewijding aan excellentie, betrouwbaarheid en klanttevredenheid.",
+      experience: "Jaren Ervaring",
+      badges: {
+        certified: "Gecertificeerd Professional",
+        insured: "Volledig Verzekerd",
+        rated: "5-Sterren Beoordeeld"
+      },
+      story: {
+        title: "Ons Verhaal",
+        paragraph1: "Opgericht in het hart van Amsterdam, werd Clentra B.V. geboren uit een eenvoudige visie: het leveren van uitgebreide, betrouwbare diensten die aan alle behoeften van onze klanten voldoen onder één dak. Wat begon als een klein team van toegewijde professionals is uitgegroeid tot een vertrouwde multidienst aannemer die klanten in heel Nederland bedient.",
+        paragraph2: "Onze reis begon met bouwdiensten, maar we erkenden snel de behoefte aan geïntegreerde oplossingen. Tegenwoordig bieden we bouw-, schoonmaak-, tuinonderhoud- en verhuisdiensten, allemaal geleverd met dezelfde toewijding aan kwaliteit en klanttevredenheid die ons vanaf het begin heeft gedefinieerd.",
+        paragraph3: "Met meer dan 500 voltooide projecten en 200+ tevreden klanten hebben we onze reputatie opgebouwd op vertrouwen, kwaliteit en betrouwbaarheid. Elk lid van ons team deelt onze toewijding aan excellentie, ervoor zorgend dat elk project, ongeacht de grootte, de aandacht en expertise krijgt die het verdient.",
+        cta: "Samenwerken Met Ons"
+      },
+      achievements: {
+        title: "Onze Prestaties",
+        subtitle: "Cijfers die spreken over onze toewijding aan excellentie en klanttevredenheid.",
+        satisfaction: "Klanttevredenheid"
+      },
+      values: {
+        title: "Onze Kernwaarden",
+        subtitle: "De principes die elk aspect van ons werk begeleiden en definiëren wie we zijn als bedrijf.",
+        excellence: {
+          title: "Professionele Excellentie",
+          description: "We handhaven de hoogste standaarden in elk project, gebruikmakend van kwaliteitsmaterialen en bewezen technieken."
+        },
+        reliability: {
+          title: "Vertrouwen & Betrouwbaarheid",
+          description: "Onze klanten rekenen op ons om op tijd, binnen budget en volgens hun exacte specificaties te leveren."
+        },
+        customer: {
+          title: "Klantgerichtheid",
+          description: "Elke beslissing die we nemen is gericht op het leveren van uitzonderlijke waarde en service aan onze klanten."
+        },
+        innovation: {
+          title: "Innovatie",
+          description: "We omarmen nieuwe technologieën en methoden om betere, efficiëntere oplossingen te leveren."
+        }
+      },
+      team: {
+        title: "Ontmoet Ons Team",
+        subtitle: "De ervaren professionals die Clentra B.V. uw vertrouwde partner maken voor al uw dienstverlening.",
+        founder: {
+          role: "Oprichter & CEO",
+          description: "Met meer dan 15 jaar ervaring in de branche leidt Jan ons team met een visie voor excellentie en klanttevredenheid."
+        },
+        operations: {
+          role: "Operations Manager",
+          description: "Maria zorgt voor soepele operaties in al onze diensten, waarbij kwaliteit en efficiëntie worden gehandhaafd."
+        },
+        construction: {
+          role: "Bouwmanager",
+          description: "Pieter brengt 20+ jaar bouwexpertise mee en leidt onze bouw- en renovatieprojecten."
+        }
+      },
+      cta: {
+        title: "Klaar om Samen te Werken?",
+        description: "Sluit u aan bij de 200+ tevreden klanten die Clentra B.V. vertrouwen voor hun dienstverlening.",
+        services: "Bekijk Diensten"
+      },
+      whyChoose: {
+        title: "Waarom Kiezen voor Clentra B.V.?",
+        subtitle: "Wij zijn uw vertrouwde partner voor uitgebreide multiservice oplossingen in heel Nederland",
+        licensed: {
+          title: "Gelicentieerd & Verzekerd",
+          description: "Volledig gelicentieerde aannemer met uitgebreide verzekeringsdekking voor volledige gemoedsrust"
+        },
+        expertTeam: {
+          title: "Vakkundig Team",
+          description: "Vakkundige professionals met jarenlange ervaring in bouw, schoonmaak, tuinarchitectuur en verhuisservices"
+        },
+        qualityGuarantee: {
+          title: "Kwaliteitsgarantie",
+          description: "100% tevredenheidsgarantie op al onze diensten met transparante prijzen en betrouwbare levering"
+        }
+      }
+    },
+
+    // Cleaning Services - Dutch Translations
+    glassWashingService: {
+      hero: {
+        badge: "Kristalhelder",
+        title: "Glaswassen",
+        subtitle: "Kristalheldere ramen en glasoppervlakken met streeploze, professionele resultaten."
+      },
+      overview: {
+        title: "Glas- en Ramenreiniging",
+        description: "Kristalheldere ramen en glasoppervlakken met streeploze professionele resultaten en milieuvriendelijke oplossingen."
+      }
+    },
+
+    solarPanelCleaningService: {
+      hero: {
+        badge: "Zonnepanelen Onderhoud",
+        title: "Zonnepaneelreiniging",
+        subtitle: "Maximaliseer de efficiëntie van uw zonnepanelen met professionele, veilige reiniging."
+      },
+      overview: {
+        title: "Reiniging van Zonnepanelen",
+        description: "Gespecialiseerde, milieuvriendelijke reiniging om maximale energieopbrengst en prestaties te behouden."
+      }
+    },
+
+    officeCleaningService: {
+      hero: {
+        badge: "Professionele Kwaliteit",
+        title: "Kantoorreiniging",
+        subtitle: "Uitgebreide commerciële kantoorruimte schoonmaakoplossingen met flexibele planning en professionele standaarden."
+      },
+      overview: {
+        title: "Professionele Kantoorreiniging",
+        description: "Uitgebreide commerciële kantoorruimte schoonmaakoplossingen met flexibele planning en professionele standaarden."
+      }
+    },
+
+    disinfectingService: {
+      hero: {
+        badge: "Gezondheid Eerst",
+        title: "Desinfectie",
+        subtitle: "Geavanceerde professionele desinfectie en sanering voor optimale gezondheid, veiligheid en gemoedsrust."
+      },
+      overview: {
+        title: "Professionele Desinfectie",
+        description: "Geavanceerde professionele desinfectie en sanering voor optimale gezondheid, veiligheid en gemoedsrust."
+      }
+    },
+
+    housekeepingService: {
+      hero: {
+        badge: "Thuiszorg",
+        title: "Huishoudelijke Hulp",
+        subtitle: "Regelmatige uitgebreide huishoudelijke hulp en onderhoudsdiensten ontworpen voor drukke gezinnen en professionals."
+      },
+      overview: {
+        title: "Huishoudelijke Diensten",
+        description: "Regelmatige uitgebreide huishoudelijke hulp en onderhoudsdiensten ontworpen voor drukke gezinnen en professionals."
+      }
+    },
+
+    schoolCleaningService: {
+      hero: {
+        badge: "Onderwijsfocus",
+        title: "Schoolreiniging",
+        subtitle: "Gespecialiseerde schoonmaak en onderhoud voor onderwijsfaciliteiten en veilige leeromgevingen voor studenten."
+      },
+      overview: {
+        title: "Schoonmaak van Scholen",
+        description: "Gespecialiseerde schoonmaak en onderhoud voor onderwijsfaciliteiten en veilige leeromgevingen voor studenten."
+      }
+    },
+
+    floorCleaningService: {
+      hero: {
+        badge: "Oppervlakte-expert",
+        title: "Vloerreiniging",
+        subtitle: "Expert vloerreiniging, polijsten en onderhoud voor alle oppervlaktetypen, materialen en commerciële ruimtes."
+      },
+      overview: {
+        title: "Professionele Vloerreiniging",
+        description: "Expert vloerreiniging, polijsten en onderhoud voor alle oppervlaktetypen, materialen en commerciële ruimtes."
+      }
+    },
+
+    moveInMoveOutCleaningService: {
+      hero: {
+        badge: "Frisse Start",
+        title: "In-/Uit Verhuis Schoonmaak",
+        subtitle: "Uitgebreide grondige schoonmaak voor naadloze woningoverdracht en nieuwe beginvoorbereidingen."
+      },
+      overview: {
+        title: "In-/Uit Verhuis Schoonmaak",
+        description: "Uitgebreide grondige schoonmaak voor naadloze woningoverdracht en nieuwe beginvoorbereidingen."
+      }
+    },
+
+    cleaningOthersService: {
+      hero: {
+        badge: "Maatwerk Oplossingen",
+        title: "Anderen op Aanvraag",
+        subtitle: "Aangepaste gespecialiseerde schoonmaakdiensten afgestemd op uw unieke vereisten en specifieke schoonmaakuitdagingen."
+      },
+      overview: {
+        title: "Specialistische Diensten",
+        description: "Aangepaste gespecialiseerde schoonmaakdiensten afgestemd op uw unieke vereisten en specifieke schoonmaakuitdagingen."
       }
     }
   }

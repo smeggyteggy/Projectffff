@@ -60,13 +60,13 @@ export default function KitchenRenovationService() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
                 <Button size="lg" className="btn-primary px-8 py-4 font-semibold">
-                  <span className="font-semibold">Get Kitchen Quote</span>
+                  <span className="font-semibold">{t.kitchenRenovationService?.hero?.getQuote || t.getQuote}</span>
                   <ArrowRight className="h-5 w-5 ml-2 text-white" />
                 </Button>
               </Link>
               <Button size="lg" variant="outline" className="btn-secondary px-8 py-4 font-semibold">
                 <Phone className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Call Now</span>
+                <span className="font-semibold">{t.commonButtons?.callNow || "Call Now"}</span>
               </Button>
             </div>
           </div>
@@ -79,10 +79,10 @@ export default function KitchenRenovationService() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-6">
-                Complete Kitchen Renovation
+                {t.kitchenRenovationService?.overview?.title || "Complete Kitchen Renovation"}
               </h2>
               <p className="text-lg text-gray-700 mb-8">
-                Our kitchen renovation service includes everything from design consultation to final installation, creating your dream kitchen with modern functionality and style.
+                {t.kitchenRenovationService?.overview?.description || "Our kitchen renovation service includes everything from design consultation to final installation, creating your dream kitchen with modern functionality and style."}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {[
@@ -104,12 +104,12 @@ export default function KitchenRenovationService() {
               <div className="flex gap-4">
                 <Link href="/contact">
                   <Button className="btn-primary font-semibold">
-                    <span className="font-semibold">Start Renovation</span>
+                   <span className="font-semibold">{t.commonButtons?.getStarted || "Start Renovation"}</span>
                   </Button>
                 </Link>
                 <Link href="/services/construction">
                   <Button variant="outline" className="btn-secondary font-semibold">
-                    <span className="font-semibold">Back to Construction</span>
+                    <span className="font-semibold">{t.commonButtons?.viewServices || "Back to Construction"}</span>
                   </Button>
                 </Link>
               </div>
@@ -125,7 +125,7 @@ export default function KitchenRenovationService() {
                   <Star className="h-5 w-5 text-yellow-500 fill-current" />
                   <span className="font-bold text-2xl text-clentra-navy">4.9</span>
                 </div>
-                <div className="text-sm text-gray-600">Client Rating</div>
+                <div className="text-sm text-gray-600">{t.rating || "Client Rating"}</div>
               </div>
             </div>
           </div>
@@ -137,10 +137,10 @@ export default function KitchenRenovationService() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Why Choose Our Kitchen Renovation?
+              {t.homePage?.whyChoose?.title || "Why Choose Our Kitchen Renovation?"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Professional kitchen renovation with modern design and quality craftsmanship
+              {t.features?.excellence?.description || "Professional kitchen renovation with modern design and quality craftsmanship"}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

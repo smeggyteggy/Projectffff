@@ -61,7 +61,7 @@ export default function Contact() {
                 className="bg-white text-clentra-navy border-2 border-white hover:bg-gray-100 px-8 py-4 font-semibold"
               >
                 <Mail className="h-5 w-5 mr-2" />
-                <span className="font-semibold">Email Us</span>
+                <span className="font-semibold">{t.commonButtons?.emailUs || "Email Us"}</span>
               </Button>
             </div>
           </div>
@@ -88,7 +88,7 @@ export default function Contact() {
                         <Phone className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-clentra-navy">Call Us Now</h3>
+                        <h3 className="font-semibold text-clentra-navy">{t.contactPage?.contactMethods?.callUs?.title || "Call Us Now"}</h3>
                         <p className="text-gray-700 text-lg">{t.contactInfo.phone}</p>
                       </div>
                     </div>
@@ -103,7 +103,7 @@ export default function Contact() {
                         <Mail className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-clentra-navy">Email Us</h3>
+                        <h3 className="font-semibold text-clentra-navy">{t.contactPage?.contactMethods?.emailUs?.title || t.commonButtons?.emailUs || "Email Us"}</h3>
                         <p className="text-gray-700 text-lg">{t.contactInfo.email}</p>
                       </div>
                     </div>
@@ -117,7 +117,7 @@ export default function Contact() {
                         <MapPin className="h-6 w-6 text-clentra-navy" />
                       </div>
                       <div>
-                        <h3 className="font-semibold text-clentra-navy">Our Location</h3>
+                        <h3 className="font-semibold text-clentra-navy">{t.contactPage?.contactMethods?.location?.title || "Our Location"}</h3>
                         <p className="text-gray-700 text-lg">{t.contactInfo.location}</p>
                       </div>
                     </div>
@@ -147,32 +147,32 @@ export default function Contact() {
             <div>
               <h2 className="text-4xl font-bold text-clentra-navy mb-8 flex items-center gap-2">
                 <span className="text-green-500">✅</span>
-                Why Choose Clentra?
+                {t.homePage?.whyChoose?.title || "Why Choose Clentra?"}
               </h2>
               
               <div className="space-y-4 mb-8">
                 <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
                   <span className="text-2xl">🧰</span>
-                  <span className="text-gray-700 font-medium">One contractor for all essential facility & property needs</span>
+                  <span className="text-gray-700 font-medium">{t.features?.oneStop?.description || "One contractor for all essential facility & property needs"}</span>
                 </div>
                 <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
                   <span className="text-2xl">🤝</span>
-                  <span className="text-gray-700 font-medium">Trusted partner for private clients, landlords, and companies</span>
+                  <span className="text-gray-700 font-medium">{t.features?.trusted?.description || "Trusted partner for private clients, landlords, and companies"}</span>
                 </div>
                 <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
                   <span className="text-2xl">📍</span>
-                  <span className="text-gray-700 font-medium">Operating throughout the Netherlands</span>
+                  <span className="text-gray-700 font-medium">{t.homePage?.trustedPartner?.subtitle || "Operating throughout the Netherlands"}</span>
                 </div>
                 <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:shadow-md transition-shadow">
                   <span className="text-2xl">🧑‍🔧</span>
-                  <span className="text-gray-700 font-medium">Flexible team, competitive pricing, and on-request customization</span>
+                  <span className="text-gray-700 font-medium">{t.aboutPage?.values?.subtitle || "Flexible team, competitive pricing, and on-request customization"}</span>
                 </div>
               </div>
 
               <div className="mt-8">
                 <Link href="/services">
                   <Button size="lg" className="w-full bg-clentra-accent hover:bg-clentra-accent/90 text-white">
-                    View Our Services
+                    {t.commonButtons?.viewServices || "View Our Services"}
                   </Button>
                 </Link>
               </div>
@@ -208,10 +208,10 @@ export default function Contact() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-clentra-navy mb-4">
-              Our Professional Services
+              {t.contactPage?.servicesOverview?.title || "Our Professional Services"}
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Get expert service across construction, cleaning, landscaping, and moving
+              {t.contactPage?.servicesOverview?.subtitle || "Get expert service across construction, cleaning, landscaping, and moving"}
             </p>
           </div>
           
